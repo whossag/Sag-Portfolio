@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09080d">
+  <title>Contacto | Who'sSag</title>
+  <link rel="icon" type="image/png" href="../Media/favicon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <main class="hero about-page contact-page" aria-label="Contacto">
+    <div class="ambient-backdrop" aria-hidden="true"></div>
+    <div class="side-vignette" aria-hidden="true"></div>
+    <div class="edge-gradient" id="edge-gradient" aria-hidden="true"></div>
+    <div class="bottom-gradient" aria-hidden="true"></div>
+
+    <a class="control-button about-button" href="../index.html">Inicio</a>
+
+    <nav class="top-controls" aria-label="Navegación principal">
+      <a class="control-button" href="about.html">Sobre mí</a>
+      <div class="portfolio-control">
+        <button
+          class="control-button"
+          id="portfolio-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="portfolio-options"
+        >
+          Portfolio
+          <span class="control-button__chevron" aria-hidden="true"></span>
+        </button>
+        <div class="portfolio-options" id="portfolio-options" hidden>
+          <button class="option-button option-button--video" type="button">
+            <span class="option-button__title">Video</span>
+            <img class="option-button__image" src="../Media/VideosWebP.webp" alt="">
+          </button>
+          <button class="option-button option-button--photo" type="button">
+            <span class="option-button__title">Fotografía</span>
+            <img class="option-button__image" src="../Media/Fotos.png" alt="">
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <section class="contact-content" aria-labelledby="contact-title">
+      <header class="contact-intro">
+        <h1 class="contact-intro__title" id="contact-title">CONTACTO</h1>
+        <p class="contact-intro__subtitle">Platícame tu idea mediante cualquiera de los siguientes medios:</p>
+      </header>
+
+      <div class="contact-options">
+        <article class="contact-card">
+          <a class="contact-card__destination" href="mailto:ahayomai@gmail.com">
+            <svg class="contact-card__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <rect x="5" y="9" width="38" height="30" rx="4" />
+              <path d="m7 13 17 13 17-13" />
+            </svg>
+            <h2 class="contact-card__title">E-MAIL</h2>
+          </a>
+          <p class="contact-card__description">
+            Ideal para explicarme a detalle tu proyecto, compartirme moodboards, guiones, y todo lo necesario para empezar a darle forma juntos.
+          </p>
+          <hr class="contact-card__divider">
+          <button
+            class="contact-card__copy"
+            type="button"
+            aria-labelledby="email-copy-value email-copy-label"
+          >
+            <span class="contact-card__copy-value" id="email-copy-value">ahayomai@gmail.com</span>
+            <svg class="contact-card__copy-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="8" y="8" width="12" height="12" rx="2" />
+              <path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" />
+            </svg>
+            <span class="visually-hidden" id="email-copy-label">Copiar correo</span>
+          </button>
+          <p class="contact-card__copy-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+          <a class="contact-card__action control-button" href="mailto:ahayomai@gmail.com">Escríbeme</a>
+        </article>
+
+        <article class="contact-card">
+          <a
+            class="contact-card__destination"
+            href="https://www.instagram.com/whossag/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="contact-card__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <rect x="7" y="7" width="34" height="34" rx="10" />
+              <circle cx="24" cy="24" r="8" />
+              <circle class="contact-card__icon-dot" cx="34.5" cy="13.5" r="1.5" />
+            </svg>
+            <h2 class="contact-card__title">INSTAGRAM</h2>
+          </a>
+          <p class="contact-card__description">
+            Una buena opción para una plática rápida, dudas sencillas, y dar seguimiento a tu proyecto.
+          </p>
+          <hr class="contact-card__divider">
+          <button
+            class="contact-card__copy"
+            type="button"
+            aria-labelledby="instagram-copy-value instagram-copy-label"
+          >
+            <span class="contact-card__copy-value" id="instagram-copy-value">@whossag</span>
+            <svg class="contact-card__copy-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="8" y="8" width="12" height="12" rx="2" />
+              <path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" />
+            </svg>
+            <span class="visually-hidden" id="instagram-copy-label">Copiar usuario de Instagram</span>
+          </button>
+          <p class="contact-card__copy-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+          <a
+            class="contact-card__action control-button"
+            href="https://www.instagram.com/whossag/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visita mi perfil
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

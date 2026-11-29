@@ -168,6 +168,57 @@ portfolioToggle.addEventListener("click", () => {
   syncPortfolioMenu();
 });
 
+document.querySelectorAll(".contact-card__copy").forEach((button) => {
+  const feedback = button.closest(".contact-card").querySelector(".contact-card__copy-feedback");
+  let feedbackTimeout;
+  let clearFeedbackTimeout;
+  let copyAttempt = 0;
+
+  button.addEventListener("click", async () => {
+    const value = button.querySelector(".contact-card__copy-value").textContent.trim();
+    const currentAttempt = ++copyAttempt;
+
+    window.clearTimeout(feedbackTimeout);
+    window.clearTimeout(clearFeedbackTimeout);
+    feedback.classList.remove("is-visible");
+    feedback.textContent = "";
+
+    let message;
+
+    try {
+      if (!navigator.clipboard || typeof navigator.clipboard.writeText !== "function") {
+        throw new Error("Clipboard API is unavailable");
+      }
+
+      await navigator.clipboard.writeText(value);
+      message = "Copiado al portapapeles.";
+    } catch (error) {
+      console.error("No se pudo copiar el dato de contacto.", error);
+      message = "No se pudo copiar. Selecciona y copia el texto manualmente.";
+    }
+
+    if (currentAttempt !== copyAttempt) {
+      return;
+    }
+
+    feedback.textContent = message;
+    feedback.classList.add("is-visible");
+
+    feedbackTimeout = window.setTimeout(() => {
+      if (currentAttempt !== copyAttempt) {
+        return;
+      }
+
+      feedback.classList.remove("is-visible");
+      clearFeedbackTimeout = window.setTimeout(() => {
+        if (currentAttempt === copyAttempt) {
+          feedback.textContent = "";
+        }
+      }, 350);
+    }, 2000);
+  });
+});
+
 if (motionToggle && motionState) {
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
