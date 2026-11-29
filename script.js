@@ -110,6 +110,8 @@ const motionState = document.querySelector("#motion-state");
 let portfolioOpen = false;
 let previousScrollY = window.scrollY;
 const scrollControlsPortfolio = Boolean(mosaic);
+let animationSpeed = 1;
+let speedTransitionFrame = 0;
 
 function createPhotoGroup(imageIds) {
   const group = document.createElement("div");
@@ -169,15 +171,59 @@ portfolioToggle.addEventListener("click", () => {
 if (motionToggle && motionState) {
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-  function setAnimationsEnabled(enabled) {
+  function setAnimationSpeed(enabled, immediate = false) {
+    if (!mosaic) {
+      return;
+    }
+
+    if (speedTransitionFrame) {
+      cancelAnimationFrame(speedTransitionFrame);
+      speedTransitionFrame = 0;
+    }
+
+    const animations = Array.from(mosaic.querySelectorAll(".photo-column__track"))
+      .flatMap((track) => track.getAnimations());
+    const targetSpeed = enabled ? 1 : 0;
+
+    if (immediate) {
+      animationSpeed = targetSpeed;
+      animations.forEach((animation) => {
+        animation.playbackRate = animationSpeed;
+      });
+      return;
+    }
+
+    const startSpeed = animationSpeed;
+    const startTime = performance.now();
+
+    function transitionSpeed(currentTime) {
+      const progress = Math.min((currentTime - startTime) / 1000, 1);
+      const easedProgress = progress * progress * (3 - 2 * progress);
+      animationSpeed = startSpeed + (targetSpeed - startSpeed) * easedProgress;
+      animations.forEach((animation) => {
+        animation.playbackRate = animationSpeed;
+      });
+
+      if (progress < 1) {
+        speedTransitionFrame = requestAnimationFrame(transitionSpeed);
+      } else {
+        speedTransitionFrame = 0;
+      }
+    }
+
+    speedTransitionFrame = requestAnimationFrame(transitionSpeed);
+  }
+
+  function setAnimationsEnabled(enabled, immediate = false) {
     hero.dataset.animations = enabled ? "on" : "off";
     motionToggle.setAttribute("aria-pressed", String(enabled));
     motionState.textContent = enabled ? "ON" : "OFF";
+    setAnimationSpeed(enabled, immediate);
   }
 
   function syncReducedMotionPreference() {
     motionToggle.disabled = reducedMotion.matches;
-    setAnimationsEnabled(!reducedMotion.matches);
+    setAnimationsEnabled(!reducedMotion.matches, reducedMotion.matches);
   }
 
   motionToggle.addEventListener("click", () => {
