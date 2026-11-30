@@ -16,10 +16,21 @@
     <div class="edge-gradient" id="edge-gradient" aria-hidden="true"></div>
     <div class="bottom-gradient" aria-hidden="true"></div>
 
-    <a class="control-button about-button" href="../index.html">Inicio</a>
+    <a class="control-button about-button" href="../index.html">
+      <svg class="control-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m3 10 9-7 9 7" />
+        <path d="M5 9v12h14V9M9 21v-7h6v7" />
+      </svg>
+      <span class="control-button__label">Inicio</span>
+    </a>
 
     <nav class="top-controls" aria-label="Navegación principal">
-      <a class="control-button" href="contact.html">Contacto</a>
+      <a class="control-button" href="contact.html">
+        <svg class="control-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z" />
+        </svg>
+        <span class="control-button__label">Contacto</span>
+      </a>
       <div class="portfolio-control">
         <button
           class="control-button"
@@ -28,7 +39,11 @@
           aria-expanded="false"
           aria-controls="portfolio-options"
         >
-          Portfolio
+          <svg class="control-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14.5 4h-5L8 7H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-1.5-3z" />
+            <circle cx="12" cy="13" r="3" />
+          </svg>
+          <span class="control-button__label">Portfolio</span>
           <span class="control-button__chevron" aria-hidden="true"></span>
         </button>
         <div class="portfolio-options" id="portfolio-options" hidden>
@@ -36,10 +51,10 @@
             <span class="option-button__title">Video</span>
             <img class="option-button__image" src="../Media/VideosWebP.webp" alt="">
           </button>
-          <button class="option-button option-button--photo" type="button">
+          <a class="option-button option-button--photo" href="photo-portfolio.html">
             <span class="option-button__title">Fotografía</span>
             <img class="option-button__image" src="../Media/Fotos.png" alt="">
-          </button>
+          </a>
         </div>
       </div>
     </nav>

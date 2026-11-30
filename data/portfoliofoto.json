@@ -1,0 +1,10 @@
+{
+  "categories": [
+    { "id": "moda", "label": "Moda" },
+    { "id": "producto", "label": "Producto" },
+    { "id": "paisaje", "label": "Paisaje" },
+    { "id": "editorial", "label": "Editorial" }
+  ],
+  "projects": [],
+  "photos": []
+}

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09080d">
+  <title>Fotografía | Who'sSag</title>
+  <link rel="icon" type="image/png" href="../Media/favicon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+  <script src="photo-portfolio.js" defer></script>
+</head>
+<body>
+  <main class="hero about-page photo-portfolio-page" aria-label="Portfolio de fotografía">
+    <div class="ambient-backdrop" aria-hidden="true"></div>
+    <div class="side-vignette" aria-hidden="true"></div>
+    <div class="edge-gradient" id="edge-gradient" aria-hidden="true"></div>
+    <div class="bottom-gradient" aria-hidden="true"></div>
+
+    <nav class="left-controls" aria-label="Navegación secundaria">
+      <a
+        class="control-button home-icon-button is-icon-only"
+        href="../index.html"
+        aria-label="Inicio"
+      >
+        <svg class="control-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m3 10 9-7 9 7" />
+          <path d="M5 9v12h14V9M9 21v-7h6v7" />
+        </svg>
+      </a>
+      <a class="control-button about-button" href="about.html">
+        <svg class="control-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M20 21a8 8 0 0 0-16 0" />
+        </svg>
+        <span class="control-button__label">Sobre mí</span>
+      </a>
+    </nav>
+
+    <nav class="top-controls" aria-label="Navegación principal">
+      <a class="control-button" href="contact.html">
+        <svg class="control-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z" />
+        </svg>
+        <span class="control-button__label">Contacto</span>
+      </a>
+      <div class="portfolio-control">
+        <button
+          class="control-button"
+          id="portfolio-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="portfolio-options"
+        >
+          <svg class="control-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14.5 4h-5L8 7H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-1.5-3z" />
+            <circle cx="12" cy="13" r="3" />
+          </svg>
+          <span class="control-button__label">Portfolio</span>
+          <span class="control-button__chevron" aria-hidden="true"></span>
+        </button>
+        <div class="portfolio-options" id="portfolio-options" hidden>
+          <button class="option-button option-button--video" type="button">
+            <span class="option-button__title">Video</span>
+            <img class="option-button__image" src="../Media/VideosWebP.webp" alt="">
+          </button>
+          <button
+            class="option-button option-button--photo"
+            type="button"
+            aria-current="page"
+          >
+            <span class="option-button__title">Fotografía</span>
+            <img class="option-button__image" src="../Media/Fotos.png" alt="">
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <section class="photo-portfolio-content" aria-labelledby="photo-portfolio-title">
+      <header class="contact-intro">
+        <h1 class="contact-intro__title" id="photo-portfolio-title">FOTOGRAFÍA</h1>
+        <p class="contact-intro__subtitle">Revisa mi trabajo en foto fija, puedes verlo ya sea por proyecto, o por categoría</p>
+      </header>
+
+      <div class="photo-browser">
+        <div class="photo-view-switch" role="group" aria-label="Forma de explorar las fotografías">
+          <button class="photo-view-button" type="button" data-view="projects" aria-pressed="true">
+            Por proyecto
+          </button>
+          <button class="photo-view-button" type="button" data-view="categories" aria-pressed="false">
+            Por categoría
+          </button>
+        </div>
+
+        <div
+          class="photo-category-filters"
+          id="photo-category-filters"
+          role="group"
+          aria-label="Filtrar fotografías por categoría"
+          hidden
+        ></div>
+
+        <div class="photo-results" id="photo-results" aria-live="polite" aria-busy="true">
+          <p class="photo-empty-state">Cargando fotografías…</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="photo-lightbox" id="photo-lightbox" aria-labelledby="photo-lightbox-caption">
+    <button class="photo-lightbox__close" type="button" aria-label="Cerrar fotografía ampliada">
+      <span aria-hidden="true">&times;</span>
+    </button>
+    <figure class="photo-lightbox__figure">
+      <img class="photo-lightbox__image" id="photo-lightbox-image" alt="">
+      <figcaption class="photo-lightbox__caption" id="photo-lightbox-caption"></figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>

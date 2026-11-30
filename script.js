@@ -103,6 +103,13 @@ const photoColumns = [
 
 const hero = document.querySelector(".hero");
 const mosaic = document.querySelector("#photo-mosaic");
+const pageControls = document.querySelector(".about-page");
+const topControls = document.querySelector(".top-controls");
+const leftControls = document.querySelector(".left-controls");
+const cornerControl = document.querySelector(".about-button");
+const linktreeLink = document.querySelector(".linktree-link");
+const currentPhotoOption = document.querySelector(".photo-portfolio-page .option-button--photo");
+const identity = document.querySelector(".identity");
 const portfolioToggle = document.querySelector("#portfolio-toggle");
 const portfolioOptions = document.querySelector("#portfolio-options");
 const motionToggle = document.querySelector("#motion-toggle");
@@ -152,6 +159,67 @@ function syncPortfolioMenu() {
   portfolioOptions.hidden = !portfolioOpen;
 }
 
+function elementsOverlap(first, second) {
+  const firstRect = first.getBoundingClientRect();
+  const secondRect = second.getBoundingClientRect();
+
+  return firstRect.left < secondRect.right
+    && firstRect.right > secondRect.left
+    && firstRect.top < secondRect.bottom
+    && firstRect.bottom > secondRect.top;
+}
+
+function syncResponsiveButtons() {
+  const navigationButtons = topControls
+    ? Array.from(topControls.querySelectorAll(".control-button"))
+    : [];
+
+  navigationButtons.forEach((button) => button.classList.remove("is-icon-only"));
+  cornerControl?.classList.remove("is-icon-only");
+  linktreeLink?.classList.remove("is-icon-only");
+  motionToggle?.classList.remove("is-icon-only");
+
+  const navigationOverflows = navigationButtons.some((button) => {
+    const rect = button.getBoundingClientRect();
+    return rect.left < 0 || rect.right > window.innerWidth;
+  });
+  const leftControlArea = leftControls || cornerControl;
+  const collidesWithCorner = leftControlArea
+    && navigationButtons.some((button) => elementsOverlap(button, leftControlArea));
+
+  if (leftControls && (navigationOverflows || collidesWithCorner)) {
+    cornerControl?.classList.add("is-icon-only");
+
+    const navigationStillOverflows = navigationButtons.some((button) => {
+      const rect = button.getBoundingClientRect();
+      return rect.left < 0 || rect.right > window.innerWidth;
+    });
+    const stillCollidesWithLeft = navigationButtons
+      .some((button) => elementsOverlap(button, leftControls));
+
+    if (navigationStillOverflows || stillCollidesWithLeft) {
+      navigationButtons.forEach((button) => button.classList.add("is-icon-only"));
+    }
+  } else if (navigationOverflows || collidesWithCorner) {
+    navigationButtons.forEach((button) => button.classList.add("is-icon-only"));
+
+    if (
+      cornerControl?.querySelector(".control-button__icon")
+      && navigationButtons.some((button) => elementsOverlap(button, cornerControl))
+    ) {
+      cornerControl.classList.add("is-icon-only");
+    }
+  }
+
+  if (motionToggle && identity && elementsOverlap(motionToggle, identity)) {
+    motionToggle.classList.add("is-icon-only");
+  }
+
+  if (linktreeLink && identity && elementsOverlap(linktreeLink, identity)) {
+    linktreeLink.classList.add("is-icon-only");
+  }
+}
+
 function handleScroll() {
   const currentScrollY = window.scrollY;
 
@@ -159,13 +227,26 @@ function handleScroll() {
     portfolioOpen = currentScrollY > previousScrollY;
   }
 
+  if (pageControls) {
+    pageControls.dataset.scrolled = String(currentScrollY > 0);
+  }
+
   previousScrollY = currentScrollY;
   syncPortfolioMenu();
 }
 
-portfolioToggle.addEventListener("click", () => {
+function togglePortfolioMenu() {
   portfolioOpen = !portfolioOpen;
   syncPortfolioMenu();
+}
+
+portfolioToggle.addEventListener("click", togglePortfolioMenu);
+
+currentPhotoOption?.addEventListener("click", () => {
+  if (portfolioOpen) {
+    togglePortfolioMenu();
+    portfolioToggle.focus();
+  }
 });
 
 document.querySelectorAll(".contact-card__copy").forEach((button) => {
@@ -293,4 +374,22 @@ if (motionToggle && motionState) {
 }
 
 window.addEventListener("scroll", handleScroll, { passive: true });
-syncPortfolioMenu();
+window.addEventListener("scroll", syncResponsiveButtons, { passive: true });
+
+function scheduleResponsiveButtonsSync() {
+  requestAnimationFrame(() => {
+    requestAnimationFrame(syncResponsiveButtons);
+  });
+}
+
+window.addEventListener("resize", scheduleResponsiveButtonsSync);
+window.addEventListener("pageshow", scheduleResponsiveButtonsSync);
+window.addEventListener("load", scheduleResponsiveButtonsSync);
+
+if (document.fonts) {
+  document.fonts.ready.then(scheduleResponsiveButtonsSync);
+}
+
+syncResponsiveButtons();
+scheduleResponsiveButtonsSync();
+handleScroll();
