@@ -50,8 +50,8 @@ button {
   inset: 0;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 18% 82%, rgba(92, 122, 255, 0.38), transparent 46%),
-    radial-gradient(ellipse at 82% 18%, rgb(84 230 225 / 28%), transparent 40%),
+    radial-gradient(ellipse rgba(92, 122, 255, 0.38), transparent 46%),
+    radial-gradient(ellipse at 82% at 18% 82%, 18%, rgb(84 230 225 / 28%), transparent 40%),
     radial-gradient(ellipse at 72% 88%, rgba(99, 255, 229, 0.18), transparent 34%),
     #09080d;
 }
@@ -200,10 +200,10 @@ button {
   gap: clamp(1.5rem, 4vw, 4rem);
   width: min(70rem, 100%);
   padding: clamp(1.25rem, 4vw, 3rem);
-  border: 1px solid rgb(155 92 255 / 38%);
+  border: 1px solid rgb(84 230 225 / 38%);
   border-radius: 2rem;
   background: rgb(9 8 13 / 72%);
-  box-shadow: 0 0 32px rgb(155 92 255 / 14%), 0 0 28px rgb(84 230 225 / 6%), inset 0 0 28px rgb(84 230 225 / 4%);
+  box-shadow: 0 0 32px rgb(84 230 225 / 14%), 0 0 28px rgb(84 230 225 / 6%), inset 0 0 28px rgb(84 230 225 / 4%);
   backdrop-filter: blur(12px);
 }
 
@@ -219,7 +219,7 @@ button {
 
 .about-card__subtitle {
   margin: 1rem 0 0;
-  color: #e8dafa;
+  color: rgb(255 255 255 / 88%);
   font-size: clamp(0.7rem, 1vw, 0.85rem);
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -287,7 +287,7 @@ button {
 
 .contact-intro__subtitle {
   margin: 1rem 0 0;
-  color: #e8dafa;
+  color: rgb(255 255 255 / 88%);
   font-size: clamp(0.75rem, 1.2vw, 0.9rem);
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -379,7 +379,7 @@ button {
 .photo-empty-state {
   margin: 0;
   padding: 3rem 1rem;
-  border: 1px solid rgb(155 92 255 / 28%);
+  border: 1px solid rgb(84 230 225 / 28%);
   border-radius: 1.25rem;
   background: rgb(9 8 13 / 68%);
   color: #e8dafa;
@@ -398,7 +398,7 @@ button {
   min-width: 0;
   padding: 1rem;
   overflow: hidden;
-  border: 1px solid rgb(155 92 255 / 32%);
+  border: 1px solid rgb(84 230 225 / 32%);
   border-radius: 1.5rem;
   background: rgb(9 8 13 / 72%);
   box-shadow: 0 0 24px rgb(84 230 225 / 7%);
@@ -626,10 +626,10 @@ button {
   flex-direction: column;
   align-items: center;
   padding: clamp(1.5rem, 4vw, 2.5rem);
-  border: 1px solid rgb(155 92 255 / 38%);
+  border: 1px solid rgb(84 230 225 / 38%);
   border-radius: 2rem;
   background: rgb(9 8 13 / 72%);
-  box-shadow: 0 0 32px rgb(155 92 255 / 14%), 0 0 28px rgb(84 230 225 / 6%), inset 0 0 28px rgb(84 230 225 / 4%);
+  box-shadow: 0 0 32px rgb(84 230 225 / 14%), 0 0 28px rgb(84 230 225 / 6%), inset 0 0 28px rgb(84 230 225 / 4%);
   backdrop-filter: blur(12px);
   text-align: center;
 }
@@ -991,9 +991,10 @@ button {
   background: linear-gradient(
     90deg,
     rgb(var(--option-color) / 1) 0%,
-    rgb(var(--option-color) / 0.92) 38%,
-    rgb(var(--option-color) / 0.42) 72%,
-    transparent 100%
+    rgb(var(--option-color) / 0.96) 24.7%,
+    rgb(var(--option-color) / 0.88) 42.25%,
+    rgb(var(--option-color) / 0.48) 53.3%,
+    transparent 65%
   );
   content: "";
   pointer-events: none;
@@ -1003,10 +1004,14 @@ button {
   position: relative;
   z-index: 2;
   max-width: 62%;
+  color: #fff;
+
   font-size: clamp(1.35rem, 3vw, 2.35rem);
   font-weight: 900;
   letter-spacing: 0.035em;
   line-height: 0.95;
+
+  text-shadow: 0 2px 5px rgba(9, 8, 13, 0.295);
 }
 
 .option-button:hover {
@@ -1016,16 +1021,16 @@ button {
 }
 
 .option-button--video {
-  --option-color: 84 230 225;
+  --option-color: 99 255 247;
 }
 
 .option-button--photo {
-  --option-color: 255 99 195;
+  --option-color: 84 176 230;
 }
 
 .photo-portfolio-page .option-button--photo {
-  --option-color: 214 216 222;
-  box-shadow: 0 0 16px rgba(0, 110, 255, 0.548), 0 12px 32px rgb(0 0 0 / 35%);
+  --option-color: 84 176 230;
+  box-shadow: 0 0 16px rgb(84 230 225 / 30%), 0 12px 32px rgb(0 0 0 / 35%);
 }
 
 .photo-portfolio-page .option-button--photo .option-button__image {
