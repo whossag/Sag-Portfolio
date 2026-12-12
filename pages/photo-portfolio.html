@@ -76,6 +76,77 @@
       </div>
     </nav>
 
+    <div
+      class="photo-sticky-controls photo-scroll-control"
+      id="photo-sticky-controls"
+      data-visible="false"
+      aria-hidden="true"
+    >
+      <div class="photo-sticky-view-switch" role="group" aria-label="Cambiar forma de explorar">
+        <button
+          class="photo-floating-view-button"
+          type="button"
+          data-view="projects"
+          aria-label="Por proyecto"
+          aria-pressed="true"
+        >
+          <svg class="photo-view-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="4" y="5" width="13" height="14" rx="2" />
+            <path d="M8 3h10a2 2 0 0 1 2 2v10" />
+          </svg>
+        </button>
+        <button
+          class="photo-floating-view-button"
+          type="button"
+          data-view="categories"
+          aria-label="Por categoría"
+          aria-pressed="false"
+        >
+          <svg class="photo-view-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 13 13 20 4 11V4h7l9 9Z" />
+            <circle cx="8" cy="8" r="1" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div
+      class="photo-sticky-category-picker photo-scroll-control"
+      id="photo-sticky-category-picker"
+      data-visible="false"
+      aria-hidden="true"
+    >
+      <button
+        class="photo-filter-button photo-sticky-category-toggle"
+        id="photo-sticky-category-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="photo-category-menu"
+      >
+        <svg class="photo-filter-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 13 13 20 4 11V4h7l9 9Z" />
+          <circle cx="8" cy="8" r="1" />
+        </svg>
+        <span>Cambiar categoría</span>
+      </button>
+      <div
+        class="photo-category-menu"
+        id="photo-category-menu"
+        role="group"
+        aria-label="Elegir categoría"
+        hidden
+      ></div>
+    </div>
+    <button
+      class="photo-sticky-back-button photo-scroll-control"
+      id="photo-sticky-back-button"
+      type="button"
+      aria-label="Todos los proyectos"
+      data-visible="false"
+      aria-hidden="true"
+    >
+      <span aria-hidden="true">←</span>
+    </button>
+
     <section class="photo-portfolio-content" aria-labelledby="photo-portfolio-title">
       <header class="contact-intro">
         <h1 class="contact-intro__title" id="photo-portfolio-title">FOTOGRAFÍA</h1>
@@ -85,9 +156,17 @@
       <div class="photo-browser">
         <div class="photo-view-switch" role="group" aria-label="Forma de explorar las fotografías">
           <button class="photo-view-button" type="button" data-view="projects" aria-pressed="true">
+            <svg class="photo-view-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="5" width="13" height="14" rx="2" />
+              <path d="M8 3h10a2 2 0 0 1 2 2v10" />
+            </svg>
             Por proyecto
           </button>
           <button class="photo-view-button" type="button" data-view="categories" aria-pressed="false">
+            <svg class="photo-view-button__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 13 13 20 4 11V4h7l9 9Z" />
+              <circle cx="8" cy="8" r="1" />
+            </svg>
             Por categoría
           </button>
         </div>
@@ -109,11 +188,38 @@
 
   <dialog class="photo-lightbox" id="photo-lightbox" aria-labelledby="photo-lightbox-caption">
     <button class="photo-lightbox__close" type="button" aria-label="Cerrar fotografía ampliada">
-      <span aria-hidden="true">&times;</span>
+      <svg class="photo-lightbox__close-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m7 7 10 10M17 7 7 17" />
+      </svg>
     </button>
     <figure class="photo-lightbox__figure">
-      <img class="photo-lightbox__image" id="photo-lightbox-image" alt="">
+      <div class="photo-lightbox__stage">
+        <button
+          class="photo-lightbox__nav photo-lightbox__nav--previous"
+          id="photo-lightbox-previous"
+          type="button"
+          aria-label="Fotografía anterior"
+          hidden
+        >
+          <svg class="photo-lightbox__nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+        </button>
+        <img class="photo-lightbox__image" id="photo-lightbox-image" alt="">
+        <button
+          class="photo-lightbox__nav photo-lightbox__nav--next"
+          id="photo-lightbox-next"
+          type="button"
+          aria-label="Fotografía siguiente"
+          hidden
+        >
+          <svg class="photo-lightbox__nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </button>
+      </div>
       <figcaption class="photo-lightbox__caption" id="photo-lightbox-caption"></figcaption>
+      <p class="photo-lightbox__counter" id="photo-lightbox-counter" aria-live="polite" aria-atomic="true" hidden></p>
     </figure>
   </dialog>
 </body>

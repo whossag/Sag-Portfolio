@@ -1,10 +1,190 @@
 {
   "categories": [
-    { "id": "moda", "label": "Moda" },
-    { "id": "producto", "label": "Producto" },
-    { "id": "paisaje", "label": "Paisaje" },
-    { "id": "editorial", "label": "Editorial" }
+    {
+      "id": "moda",
+      "label": "Moda"
+    },
+    {
+      "id": "producto",
+      "label": "Producto"
+    },
+    {
+      "id": "paisaje",
+      "label": "Paisaje"
+    },
+    {
+      "id": "editorial",
+      "label": "Editorial"
+    }
   ],
-  "projects": [],
-  "photos": []
+  "projects": [
+    {
+      "id": "project-seven-023065be",
+      "title": "SEVEN",
+      "description": "Shoot en estudio para MERINO, con prendas representativas de los 7 pecados capitales.",
+      "year": 2026,
+      "coverPhotoId": "foto-28-37327f71"
+    },
+    {
+      "id": "project-sensorial-2026-36eab655",
+      "title": "Sensorial 2026",
+      "description": "Diseños de Elisa Jiménez, en el backstage de la pasarela anual de Trozmer",
+      "year": 2026,
+      "coverPhotoId": "foto-47-5477e7e6"
+    },
+    {
+      "id": "project-regina-milla-heaven-333-997977e9",
+      "title": "Regina Milla - HEAVEN 333",
+      "description": "Shoot para la marca de joyería HEAVEN 333, con Regina Milla como modelo.",
+      "year": 2025,
+      "coverPhotoId": "foto-56-65107b96"
+    }
+  ],
+  "photos": [
+    {
+      "id": "foto-27-d9930a9e",
+      "src": "../Media/Portfolio/Foto/foto-27-d9930a9e.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-28-37327f71",
+      "src": "../Media/Portfolio/Foto/foto-28-37327f71.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-29-08db161e",
+      "src": "../Media/Portfolio/Foto/foto-29-08db161e.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-62-6058dd10",
+      "src": "../Media/Portfolio/Foto/foto-62-6058dd10.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-63-9bf0418a",
+      "src": "../Media/Portfolio/Foto/foto-63-9bf0418a.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-1-4c2a8369",
+      "src": "../Media/Portfolio/Foto/foto-1-4c2a8369.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-35-3dcf3ab4",
+      "src": "../Media/Portfolio/Foto/foto-35-3dcf3ab4.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-47-5477e7e6",
+      "src": "../Media/Portfolio/Foto/foto-47-5477e7e6.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-49-0d6950b6",
+      "src": "../Media/Portfolio/Foto/foto-49-0d6950b6.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-50-827da75b",
+      "src": "../Media/Portfolio/Foto/foto-50-827da75b.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-51-20367453",
+      "src": "../Media/Portfolio/Foto/foto-51-20367453.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-53-39beba3b",
+      "src": "../Media/Portfolio/Foto/foto-53-39beba3b.webp",
+      "projectId": "project-regina-milla-heaven-333-997977e9",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-56-65107b96",
+      "src": "../Media/Portfolio/Foto/foto-56-65107b96.webp",
+      "projectId": "project-regina-milla-heaven-333-997977e9",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    }
+  ]
 }
