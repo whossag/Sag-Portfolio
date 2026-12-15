@@ -319,12 +319,12 @@ button {
 .photo-sticky-controls {
   position: fixed;
   z-index: 4;
-  top: calc(clamp(1rem, 3.5vh, 2.5rem) + 4.15rem);
-  right: clamp(1rem, 4vw, 3.5rem);
+  top: calc(max(5rem, clamp(1rem, 3.5vh, 2.5rem) + 3.3rem) + 0.75rem);
+  right: 0;
+  left: 0;
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.55rem;
+  justify-content: center;
+  pointer-events: none;
 }
 
 .photo-scroll-control {
@@ -346,13 +346,22 @@ button {
   visibility: visible;
 }
 
+.photo-sticky-controls[data-visible="true"] {
+  pointer-events: none;
+}
+
+.photo-sticky-controls[data-visible="true"] .photo-sticky-view-switch {
+  pointer-events: auto;
+}
+
 .photo-sticky-view-switch {
   display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.3rem;
   border: 1px solid rgb(84 176 230 / 38%);
   border-radius: 999px;
-  padding: 0.3rem;
+  padding: 0.24rem;
   background: rgb(17 16 22 / 92%);
   box-shadow: 0 8px 24px rgb(0 0 0 / 35%);
   backdrop-filter: blur(12px);
@@ -360,8 +369,8 @@ button {
 
 .photo-floating-view-button {
   display: grid;
-  width: 2.55rem;
-  height: 2.55rem;
+  width: 2.35rem;
+  height: 2.35rem;
   place-items: center;
   padding: 0;
   border: 1px solid transparent;
@@ -397,7 +406,7 @@ button {
 
 .photo-sticky-category-toggle {
   white-space: nowrap;
-  box-shadow: 0 8px 24px rgb(0 0 0 / 35%);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 35%), 0 0 18px rgb(84 230 225 / 14%);
 }
 
 .photo-category-menu {
@@ -411,11 +420,11 @@ button {
   gap: 0.35rem;
   overflow-y: auto;
   overscroll-behavior: contain;
-  border: 1px solid rgb(84 176 230 / 42%);
+  border: 1px solid rgb(84 230 225 / 42%);
   border-radius: 1rem;
   padding: 0.55rem;
   background: rgb(17 16 22 / 96%);
-  box-shadow: 0 16px 38px rgb(0 0 0 / 48%);
+  box-shadow: 0 16px 38px rgb(0 0 0 / 48%), 0 0 24px rgb(84 230 225 / 12%);
   backdrop-filter: blur(16px);
 }
 
@@ -425,8 +434,22 @@ button {
 
 .photo-category-menu .photo-filter-button {
   width: 100%;
+  flex-direction: row;
   justify-content: flex-start;
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
   text-align: left;
+}
+
+.photo-category-menu .photo-filter-button__icon {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: 0 0 1.15rem;
+}
+
+.photo-category-menu .photo-filter-button__label {
+  font-size: 0.65rem;
+  opacity: 0.95;
 }
 
 .photo-sticky-back-button {
@@ -500,42 +523,107 @@ button {
   gap: 0.45rem;
   min-height: 2.35rem;
   padding: 0.6rem 1rem;
+  border-color: rgb(84 230 225 / 38%);
+  background: rgb(9 8 13 / 74%);
+  box-shadow: 0 0 20px rgb(84 230 225 / 12%), inset 0 0 14px rgb(84 230 225 / 5%);
+  color: rgb(232 218 250 / 88%);
   font-size: 0.65rem;
+  backdrop-filter: blur(10px);
+  transition: border-color 180ms ease, background 180ms ease, box-shadow 180ms ease, color 180ms ease, transform 180ms ease;
 }
 
 .photo-filter-button__icon {
-  width: 1rem;
-  height: 1rem;
-  flex: 0 0 1rem;
+  width: 1.05rem;
+  height: 1.05rem;
+  flex: 0 0 1.05rem;
   fill: none;
-  stroke: currentColor;
+  stroke: var(--pink);
   stroke-linecap: round;
   stroke-linejoin: round;
-  stroke-width: 1.8;
+  stroke-width: 1.7;
+  transition: stroke 180ms ease, transform 180ms ease;
 }
 
-.photo-view-button[aria-pressed="true"],
-.photo-filter-button[aria-pressed="true"] {
+.photo-category-filters .photo-filter-button {
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 5.15rem;
+  min-height: 4.35rem;
+  padding: 0.72rem 0.78rem 0.58rem;
+  border-radius: 1rem;
+}
+
+.photo-category-filters .photo-filter-button__icon {
+  width: 1.65rem;
+  height: 1.65rem;
+  flex: 0 0 1.65rem;
+  stroke-width: 1.65;
+}
+
+.photo-category-filters .photo-filter-button__label {
+  font-size: 0.54rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.15;
+  opacity: 0.78;
+  transition: opacity 180ms ease;
+}
+
+.photo-view-button[aria-pressed="true"] {
   border-color: var(--cyan);
   background: var(--cyan);
   color: var(--graphite);
 }
 
+.photo-filter-button[aria-pressed="true"] {
+  border-color: var(--pink);
+  background: rgb(84 230 225);
+  box-shadow: 0 0 24px rgb(84 230 225 / 32%), 0 0 12px rgb(99 255 247 / 22%);
+  color: var(--graphite);
+}
+
+.photo-filter-button[aria-pressed="true"] .photo-filter-button__icon {
+  stroke: var(--graphite);
+}
+
+.photo-filter-button[aria-pressed="true"] .photo-filter-button__label,
+.photo-filter-button:hover .photo-filter-button__label {
+  opacity: 1;
+}
+
 .photo-view-button:hover,
-.photo-filter-button:hover,
 .photo-back-button:hover,
 .photo-lightbox__close:hover {
   transform: translateY(-2px);
   border-color: var(--cyan);
 }
 
+.photo-filter-button:hover {
+  transform: translateY(-2px);
+  border-color: rgb(84 230 225 / 86%);
+  box-shadow: 0 0 24px rgb(84 230 225 / 24%), inset 0 0 16px rgb(84 230 225 / 10%);
+  color: #fff;
+}
+
+.photo-filter-button[aria-pressed="true"]:hover {
+  color: var(--graphite);
+}
+
+.photo-filter-button:hover .photo-filter-button__icon {
+  transform: scale(1.06);
+}
+
 .photo-view-button:focus-visible,
-.photo-filter-button:focus-visible,
 .photo-back-button:focus-visible,
 .photo-project-card:focus-visible,
 .photo-tile:focus-visible,
 .photo-lightbox__close:focus-visible {
   outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+.photo-filter-button:focus-visible {
+  outline: 2px solid var(--pink);
   outline-offset: 3px;
 }
 
@@ -732,6 +820,26 @@ button {
   font-weight: 700;
   letter-spacing: 0.03em;
   line-height: 1.6;
+}
+
+.photo-mention-link {
+  color: var(--cyan);
+  text-decoration: underline;
+  text-decoration-color: rgb(84 176 230 / 48%);
+  text-underline-offset: 0.2em;
+  transition: color 180ms ease, text-decoration-color 180ms ease;
+}
+
+.photo-mention-link:hover,
+.photo-mention-link:focus-visible {
+  color: var(--pink);
+  text-decoration-color: var(--pink);
+}
+
+.photo-mention-link:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+  border-radius: 0.2rem;
 }
 
 .photo-section-heading {
@@ -1813,6 +1921,25 @@ button {
   .photo-filter-button {
     padding-inline: 0.75rem;
     font-size: 0.58rem;
+  }
+
+  .photo-category-filters .photo-filter-button {
+    gap: 0.3rem;
+    min-width: 4.15rem;
+    min-height: 3.65rem;
+    padding: 0.55rem 0.5rem 0.45rem;
+    border-radius: 0.85rem;
+  }
+
+  .photo-category-filters .photo-filter-button__icon {
+    width: 1.35rem;
+    height: 1.35rem;
+    flex: 0 0 1.35rem;
+  }
+
+  .photo-category-filters .photo-filter-button__label {
+    font-size: 0.48rem;
+    letter-spacing: 0.06em;
   }
 
   .photo-section-heading {

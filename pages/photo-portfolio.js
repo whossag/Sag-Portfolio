@@ -66,11 +66,16 @@ const categoryIconShapes = {
     { tagName: "path", attributes: { d: "M4 20 8 4M20 20 16 4" } },
     { tagName: "path", attributes: { d: "M12 5v2.5M12 11v3M12 17.5V20" } },
   ],
+  "beauty-makeup": [
+    { tagName: "path", attributes: { d: "m12 3 1.7 4.8L18.5 9.5l-4.8 1.7L12 16l-1.7-4.8-4.8-1.7 4.8-1.7L12 3Z" } },
+    { tagName: "path", attributes: { d: "M18.5 15.5v3M17 17h3M5.5 16v2.5M4.25 17.25h2.5" } },
+  ],
 };
 
 let portfolio;
 let photosById;
 let projectsById;
+let shuffledCatalogPhotos = [];
 let activeView = "projects";
 let activeCategoryId = null;
 let activeProjectId = null;
@@ -81,6 +86,7 @@ let lightboxEntranceAnimation;
 let lightboxEntranceTimer;
 let pinboardResizeObserver;
 let pinboardLayoutFrame = 0;
+let deferredImageTimers = [];
 const viewStates = {
   projects: { scrollY: 0, projectId: null },
   categories: { scrollY: 0, categoryId: null },
@@ -285,7 +291,135 @@ function photoUrl(photo) {
   return new URL(photo.src, portfolioDataUrl).href;
 }
 
-function createPhotoButton(photo, galleryPhotos, isProjectGallery = false) {
+function setImageFetchPriority(image, priority) {
+  image.fetchPriority = priority;
+  image.setAttribute("fetchpriority", priority);
+}
+
+function clearDeferredImageTimers() {
+  deferredImageTimers.forEach((timerId) => window.clearTimeout(timerId));
+  deferredImageTimers = [];
+}
+
+function scheduleDeferredTask(callback, delayMs) {
+  const timerId = window.setTimeout(() => {
+    deferredImageTimers = deferredImageTimers.filter((id) => id !== timerId);
+    callback();
+  }, delayMs);
+  deferredImageTimers.push(timerId);
+  return timerId;
+}
+
+function estimateGalleryColumnCount(gallery) {
+  const styles = window.getComputedStyle(gallery);
+  const maxCols = Number.parseInt(styles.columnCount, 10) || 5;
+  const minColWidth = Number.parseFloat(styles.columnWidth) || 160;
+  const gap = Number.parseFloat(styles.columnGap) || 10;
+  const width = gallery.clientWidth;
+  if (width <= 0) {
+    return maxCols;
+  }
+
+  return Math.max(1, Math.min(maxCols, Math.floor((width + gap) / (minColWidth + gap))));
+}
+
+function startPrioritizedGalleryLoad(gallery, entries, prioritizedIds = null) {
+  if (!gallery || !gallery.isConnected || entries.length === 0) {
+    return;
+  }
+
+  const cols = estimateGalleryColumnCount(gallery);
+  const itemsPerCol = Math.max(1, Math.ceil(entries.length / cols));
+
+  const ranked = entries.map((entry) => {
+    const rowInCol = entry.index % itemsPerCol;
+    const colIndex = Math.floor(entry.index / itemsPerCol);
+    const isBoosted = Boolean(prioritizedIds && prioritizedIds.has(entry.photo.id));
+    return {
+      ...entry,
+      rowInCol,
+      colIndex,
+      isBoosted,
+    };
+  });
+
+  ranked.sort((first, second) => {
+    if (first.isBoosted !== second.isBoosted) {
+      return Number(second.isBoosted) - Number(first.isBoosted);
+    }
+    if (first.rowInCol !== second.rowInCol) {
+      return first.rowInCol - second.rowInCol;
+    }
+    return first.colIndex - second.colIndex;
+  });
+
+  const highWave = [];
+  const midWave = [];
+  const lowWave = [];
+
+  ranked.forEach((entry) => {
+    if (entry.isBoosted || entry.rowInCol <= 1) {
+      highWave.push(entry);
+    } else if (entry.rowInCol <= 3) {
+      midWave.push(entry);
+    } else {
+      lowWave.push(entry);
+    }
+  });
+
+  const assignEntry = (entry, loading, priority) => {
+    if (!gallery.isConnected || entry.image.getAttribute("src")) {
+      return;
+    }
+    entry.image.loading = loading;
+    setImageFetchPriority(entry.image, priority);
+    entry.image.src = photoUrl(entry.photo);
+  };
+
+  let remainingHigh = highWave.length;
+  let midStarted = false;
+  let lowStarted = false;
+
+  const startLowWave = () => {
+    if (lowStarted || !gallery.isConnected) {
+      return;
+    }
+    lowStarted = true;
+    lowWave.forEach((entry) => assignEntry(entry, "lazy", "low"));
+  };
+
+  const startMidWave = () => {
+    if (midStarted || !gallery.isConnected) {
+      return;
+    }
+    midStarted = true;
+    midWave.forEach((entry) => assignEntry(entry, "eager", "auto"));
+    scheduleDeferredTask(startLowWave, 140);
+  };
+
+  if (highWave.length === 0) {
+    startMidWave();
+    return;
+  }
+
+  const onHighSettled = () => {
+    remainingHigh -= 1;
+    if (remainingHigh <= 0) {
+      startMidWave();
+    }
+  };
+
+  highWave.forEach((entry) => {
+    entry.image.addEventListener("load", onHighSettled, { once: true });
+    entry.image.addEventListener("error", onHighSettled, { once: true });
+    assignEntry(entry, "eager", "high");
+  });
+
+  scheduleDeferredTask(startMidWave, 220);
+  scheduleDeferredTask(startLowWave, 420);
+}
+
+function createPhotoButton(photo, galleryPhotos, deferSrc = false) {
   const button = createElement("button", "photo-tile");
   button.type = "button";
   button.dataset.photoId = photo.id;
@@ -295,14 +429,15 @@ function createPhotoButton(photo, galleryPhotos, isProjectGallery = false) {
 
   const image = createElement("img", "photo-tile__image");
   image.alt = "";
-  image.loading = isProjectGallery ? "eager" : "lazy";
+  image.loading = deferSrc ? "lazy" : "eager";
   image.decoding = "async";
-  if (isProjectGallery) {
-    button.classList.add("is-image-loading");
-    image.addEventListener("load", () => button.classList.remove("is-image-loading"), { once: true });
-  }
+  button.classList.add("is-image-loading");
+  image.addEventListener("load", () => button.classList.remove("is-image-loading"), { once: true });
+  image.addEventListener("error", () => button.classList.remove("is-image-loading"), { once: true });
   button.append(image);
-  image.src = photoUrl(photo);
+  if (!deferSrc) {
+    image.src = photoUrl(photo);
+  }
 
   if (photo.featured) {
     button.append(createElement("span", "photo-tile__badge", "Destacada"));
@@ -317,7 +452,7 @@ function showLightboxPhoto(index, direction = 0) {
   const photo = lightboxPhotos[lightboxIndex];
   lightboxImage.src = photoUrl(photo);
   lightboxImage.alt = photo.alt;
-  lightboxCaption.textContent = photo.description;
+  renderTextWithInstagramMentions(lightboxCaption, photo.description);
   lightboxCounter.textContent = `${lightboxIndex + 1} / ${lightboxPhotos.length}`;
 
   if (lightboxEntranceAnimation) {
@@ -410,6 +545,7 @@ function moveLightboxPhoto(direction) {
 }
 
 function disconnectLayoutObservers() {
+  clearDeferredImageTimers();
   if (pinboardResizeObserver) {
     pinboardResizeObserver.disconnect();
     pinboardResizeObserver = null;
@@ -421,9 +557,77 @@ function showEmptyState(message) {
   results.replaceChildren(createElement("p", "photo-empty-state", message));
 }
 
+function photoFileName(photo) {
+  const normalized = photo.src.split(/[?#]/)[0];
+  const segments = normalized.split("/");
+  return segments[segments.length - 1] || photo.id;
+}
+
+function comparePhotosByFileName(first, second) {
+  return photoFileName(first).localeCompare(photoFileName(second), "es", {
+    numeric: true,
+    sensitivity: "base",
+  });
+}
+
+function getProjectPhotos(projectId) {
+  return portfolio.photos
+    .filter((photo) => photo.projectId === projectId)
+    .sort(comparePhotosByFileName);
+}
+
+function shufflePhotosByCatalogSeed(photos) {
+  const sortedById = [...photos].sort((first, second) => first.id.localeCompare(second.id, "en"));
+  const catalogSignature = sortedById.map((photo) => photo.id).join("|");
+  const rand = createSeededRandom(hashSeed(`catalog:${catalogSignature}`));
+  const shuffled = [...sortedById];
+
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(rand() * (index + 1));
+    [shuffled[index], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[index]];
+  }
+
+  return shuffled;
+}
+
+const instagramMentionPattern = /(^|[^A-Za-z0-9._@])@([A-Za-z0-9_](?:[A-Za-z0-9._]{0,28}[A-Za-z0-9_])?)(?=$|[^A-Za-z0-9_])/g;
+
+function renderTextWithInstagramMentions(container, text) {
+  container.replaceChildren();
+  if (!text) {
+    return;
+  }
+
+  let lastIndex = 0;
+  instagramMentionPattern.lastIndex = 0;
+
+  let match = instagramMentionPattern.exec(text);
+  while (match !== null) {
+    const [fullMatch, prefix, handle] = match;
+    const mentionStart = match.index + prefix.length;
+    if (mentionStart > lastIndex) {
+      container.append(document.createTextNode(text.slice(lastIndex, mentionStart)));
+    }
+
+    const link = createElement("a", "photo-mention-link", `@${handle}`);
+    link.href = `https://www.instagram.com/${encodeURIComponent(handle)}/`;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.setAttribute("aria-label", `Abrir perfil de Instagram de @${handle} en una nueva pestaña`);
+    container.append(link);
+
+    lastIndex = match.index + fullMatch.length;
+    match = instagramMentionPattern.exec(text);
+  }
+
+  if (lastIndex < text.length) {
+    container.append(document.createTextNode(text.slice(lastIndex)));
+  }
+}
+
 function renderProjectGallery(project) {
   disconnectLayoutObservers();
-  const projectPhotos = portfolio.photos.filter((photo) => photo.projectId === project.id);
+  const projectPhotos = getProjectPhotos(project.id);
   const heading = createElement("div", "photo-section-heading");
   const backButton = createElement("button", "photo-back-button");
   backButton.type = "button";
@@ -438,16 +642,25 @@ function renderProjectGallery(project) {
   titleRow.append(createElement("h2", "photo-section-title", project.title));
   titleRow.append(createElement("p", "photo-project-year", String(project.year)));
   titleGroup.append(titleRow);
-  titleGroup.append(createElement("p", "photo-section-description", project.description));
+  const description = createElement("p", "photo-section-description");
+  renderTextWithInstagramMentions(description, project.description);
+  titleGroup.append(description);
   heading.append(backButton, titleGroup);
 
   const gallery = createElement("div", "photo-gallery photo-gallery--project");
-  projectPhotos.forEach((photo) => gallery.append(createPhotoButton(photo, projectPhotos, true)));
+  const loadEntries = [];
+  projectPhotos.forEach((photo, index) => {
+    const tile = createPhotoButton(photo, projectPhotos, true);
+    gallery.append(tile);
+    loadEntries.push({ image: tile.querySelector(".photo-tile__image"), photo, index });
+  });
   results.replaceChildren(heading, gallery);
+  const previewIds = new Set(projectPreviewPhotos(project).map((photo) => photo.id));
+  startPrioritizedGalleryLoad(gallery, loadEntries, previewIds);
 }
 
 function projectPreviewPhotos(project) {
-  const projectPhotos = portfolio.photos.filter((photo) => photo.projectId === project.id);
+  const projectPhotos = getProjectPhotos(project.id);
   const cover = photosById.get(project.coverPhotoId);
   const otherPhotos = projectPhotos
     .filter((photo) => photo.id !== project.coverPhotoId)
@@ -462,8 +675,18 @@ function animateProjectGallery(gallery, previewRects) {
   }
 
   const tiles = Array.from(gallery.querySelectorAll(".photo-tile"));
-  tiles.forEach((tile, index) => {
-    const targetRect = tile.getBoundingClientRect();
+  const cols = estimateGalleryColumnCount(gallery);
+  const itemsPerCol = Math.max(1, Math.ceil(tiles.length / cols));
+
+  const measured = tiles.map((tile, index) => ({
+    tile,
+    index,
+    rect: tile.getBoundingClientRect(),
+    rowInCol: index % itemsPerCol,
+    colIndex: Math.floor(index / itemsPerCol),
+  }));
+
+  measured.forEach(({ tile, rect: targetRect, rowInCol, colIndex }) => {
     const preview = previewRects.get(tile.dataset.photoId);
 
     if (preview && preview.rect.width > 0 && preview.rect.height > 0 && targetRect.width > 0 && targetRect.height > 0) {
@@ -482,6 +705,7 @@ function animateProjectGallery(gallery, previewRects) {
       return;
     }
 
+    const verticalDelay = Math.min(200 + rowInCol * 68 + colIndex * 16, 860);
     tile.animate(
       [
         { opacity: 0, transform: "translateY(1.25rem) scale(0.94)" },
@@ -489,7 +713,7 @@ function animateProjectGallery(gallery, previewRects) {
       ],
       {
         duration: 390,
-        delay: Math.min(220 + index * 32, 900),
+        delay: verticalDelay,
         easing: "ease-out",
         fill: "backwards",
       },
@@ -550,6 +774,183 @@ function createCardPinboardStyle(project, index) {
   };
 }
 
+function buildHoneycombRows(count, maxCenterCols) {
+  if (count <= maxCenterCols) {
+    return [{ row: 0, count }];
+  }
+
+  // Choose the tightest center row width (up to maxCenterCols) that gives a balanced diamond/honeycomb taper
+  let centerCols = Math.min(maxCenterCols, count);
+  if (count <= 10 && maxCenterCols >= 4) {
+    // For 7..10 items, a 4-wide center yields crisp interlocked 2-4-2 / 3-4-2 / 3-4-3 diamond silhouettes
+    centerCols = count >= 8 ? 4 : Math.min(3, maxCenterCols);
+  }
+
+  const rowCounts = new Map([[0, centerCols]]);
+  let remaining = count - centerCols;
+  let ring = 1;
+
+  while (remaining > 0) {
+    const ringCapacity = Math.max(2, centerCols - (ring % 2 === 1 ? 1 : 0) - (ring >= 2 ? 1 : 0));
+    const upperCount = Math.min(ringCapacity, Math.ceil(remaining / 2));
+    const lowerCount = Math.min(ringCapacity, remaining - upperCount);
+
+    if (upperCount > 0) {
+      rowCounts.set(-ring, upperCount);
+      remaining -= upperCount;
+    }
+    if (lowerCount > 0) {
+      rowCounts.set(ring, lowerCount);
+      remaining -= lowerCount;
+    }
+    ring += 1;
+  }
+
+  // Order rows outward from the center so the main projects anchor the heart of the honeycomb
+  return Array.from(rowCounts.entries())
+    .map(([row, rowCount]) => ({ row, count: rowCount }))
+    .sort((first, second) => {
+      const distDiff = Math.abs(first.row) - Math.abs(second.row);
+      return distDiff !== 0 ? distDiff : first.row - second.row;
+    });
+}
+
+function layoutHoneycombPinboard(items, boardWidth, bandLeft, bandWidth, gapX, gapY, topPad) {
+  const bandRight = bandLeft + bandWidth;
+  const centerX = boardWidth / 2;
+  const avgWidth = items.reduce((sum, item) => sum + item.width, 0) / items.length;
+  const maxCenterCols = Math.max(2, Math.min(5, Math.floor((bandWidth + gapX) / (avgWidth + gapX + 4))));
+
+  const rowSpecs = buildHoneycombRows(items.length, maxCenterCols);
+  const rowsByIndex = new Map();
+  let cursor = 0;
+
+  rowSpecs.forEach(({ row, count }) => {
+    const rowItems = items.slice(cursor, cursor + count);
+    cursor += count;
+    // Place earlier items closer to the horizontal center of their row
+    const orderedRow = [];
+    rowItems.forEach((item, idx) => {
+      if (idx % 2 === 0) {
+        orderedRow.push(item);
+      } else {
+        orderedRow.unshift(item);
+      }
+    });
+    rowsByIndex.set(row, orderedRow);
+  });
+
+  // Pack each row around centerX with natural honeycomb interlock + pronounced organic horizontal offsets
+  const centerRowItems = rowsByIndex.get(0) || [];
+  const positionRowHorizontally = (rowItems, rowIndex) => {
+    const rowGaps = rowItems.slice(0, -1).map((item, idx) => {
+      const nextItem = rowItems[idx + 1];
+      const organicGap = ((item.jitterX + 0.5) * 0.6 + (nextItem.jitterY + 0.5) * 0.4) * 38;
+      return gapX + organicGap;
+    });
+    const totalRowWidth = rowItems.reduce((sum, item) => sum + item.width, 0)
+      + rowGaps.reduce((sum, spacing) => sum + spacing, 0);
+    // Slight organic row sway so stacked rows with equal counts still stay visibly interlocked
+    const sameParityAsCenter = rowIndex !== 0 && (rowItems.length % 2 === centerRowItems.length % 2);
+    const interlockNudge = sameParityAsCenter
+      ? (rowIndex < 0 ? -avgWidth * 0.24 : avgWidth * 0.24)
+      : 0;
+    const rowSway = rowItems.length > 0 ? rowItems[0].jitterX * 42 : 0;
+    let x = centerX - totalRowWidth / 2 + interlockNudge + rowSway;
+    if (x < bandLeft) {
+      x = bandLeft;
+    } else if (x + totalRowWidth > bandRight) {
+      x = Math.max(bandLeft, bandRight - totalRowWidth);
+    }
+
+    rowItems.forEach((item, idx) => {
+      item.x = x;
+      if (idx < rowGaps.length) {
+        x += item.width + rowGaps[idx];
+      }
+    });
+  };
+
+  rowsByIndex.forEach((rowItems, rowIndex) => {
+    positionRowHorizontally(rowItems, rowIndex);
+  });
+
+  // Position center row around baseline y=0 with expressive organic vertical stagger
+  const placed = [];
+  centerRowItems.forEach((item, idx) => {
+    const wave = (idx % 2 === 0 ? -1 : 1) * 28;
+    item.y = -item.height / 2 + wave + item.jitterY * 68;
+    placed.push(item);
+  });
+
+  // Pack upper rows (-1, -2, ...) snugly DOWN onto previously placed rows with expressive vertical offsets
+  const maxRing = Math.max(0, ...Array.from(rowsByIndex.keys()).map((row) => Math.abs(row)));
+  for (let ring = 1; ring <= maxRing; ring += 1) {
+    const upperRow = rowsByIndex.get(-ring) || [];
+    upperRow.forEach((item, idx) => {
+      let ceilingY = Infinity;
+      placed.forEach((other) => {
+        if (item.x < other.x + other.width + 2 && item.x + item.width + 2 > other.x) {
+          ceilingY = Math.min(ceilingY, other.y);
+        }
+      });
+      if (!Number.isFinite(ceilingY)) {
+        ceilingY = Math.min(...placed.map((other) => other.y));
+      }
+      const upperRhythm = [6, 54, 24][idx % 3];
+      const organicLift = upperRhythm + (item.jitterY + 0.5) * 44;
+      item.y = ceilingY - gapY - item.height - organicLift;
+    });
+    placed.push(...upperRow);
+
+    // Pack lower rows (+1, +2, ...) snugly UP against previously placed rows with expressive vertical offsets
+    const lowerRow = rowsByIndex.get(ring) || [];
+    lowerRow.forEach((item, idx) => {
+      let floorY = -Infinity;
+      placed.forEach((other) => {
+        if (item.x < other.x + other.width + 2 && item.x + item.width + 2 > other.x) {
+          floorY = Math.max(floorY, other.y + other.height);
+        }
+      });
+      if (!Number.isFinite(floorY)) {
+        floorY = Math.max(...placed.map((other) => other.y + other.height));
+      }
+      const lowerRhythm = [48, 6, 30][idx % 3];
+      const organicDrop = lowerRhythm + (item.jitterY + 0.5) * 44;
+      item.y = floorY + gapY + organicDrop;
+    });
+    placed.push(...lowerRow);
+  }
+
+  // Final light clearance pass in case of extreme aspect differences
+  for (let iteration = 0; iteration < 16; iteration += 1) {
+    let hadOverlap = false;
+    for (let firstIndex = 0; firstIndex < items.length; firstIndex += 1) {
+      const first = items[firstIndex];
+      for (let secondIndex = firstIndex + 1; secondIndex < items.length; secondIndex += 1) {
+        const second = items[secondIndex];
+        const minDistX = (first.width + second.width) / 2 + gapX;
+        const minDistY = (first.height + second.height) / 2 + gapY;
+        const deltaX = (second.x + second.width / 2) - (first.x + first.width / 2);
+        const deltaY = (second.y + second.height / 2) - (first.y + first.height / 2);
+        const overlapX = minDistX - Math.abs(deltaX);
+        const overlapY = minDistY - Math.abs(deltaY);
+
+        if (overlapX > 0.5 && overlapY > 0.5) {
+          hadOverlap = true;
+          const directionY = deltaY >= 0 ? 1 : -1;
+          const shiftY = overlapY * 0.52;
+          first.y -= directionY * shiftY;
+          second.y += directionY * shiftY;
+        }
+      }
+    }
+    if (!hadOverlap) {
+      break;
+    }
+  }
+}
+
 function layoutProjectPinboard(board) {
   if (!board || !board.isConnected) {
     return;
@@ -568,25 +969,25 @@ function layoutProjectPinboard(board) {
 
   const isCompact = boardWidth < 560;
   const isMedium = boardWidth >= 560 && boardWidth < 860;
-  const padX = isCompact ? 6 : 20;
-  const topPad = isCompact ? 10 : 18;
-  const bottomPad = isCompact ? 20 : 30;
+  const padX = isCompact ? 6 : 12;
+  const topPad = isCompact ? 10 : 14;
+  const bottomPad = isCompact ? 20 : 26;
   const usableWidth = Math.max(boardWidth - padX * 2, 160);
   const bandWidth = isCompact
     ? usableWidth
     : isMedium
-      ? Math.min(usableWidth, 640)
-      : Math.min(usableWidth, 860);
+      ? Math.min(usableWidth, 780)
+      : Math.min(usableWidth, 1120);
   const bandLeft = (boardWidth - bandWidth) / 2;
 
-  const gapX = isCompact ? 10 : isMedium ? 12 : 14;
-  const gapY = isCompact ? 12 : isMedium ? 14 : 15;
+  const gapX = isCompact ? 10 : isMedium ? 7 : 8;
+  const gapY = isCompact ? 12 : isMedium ? 8 : 8;
 
   const baseCardWidth = isCompact
     ? Math.min(Math.max((bandWidth - gapX) * 0.45, 118), 152)
     : isMedium
-      ? Math.min(Math.max(bandWidth * 0.295, 162), 196)
-      : Math.min(Math.max(bandWidth * 0.245, 185), 218);
+      ? Math.min(Math.max(bandWidth * 0.255, 152), 184)
+      : Math.min(Math.max(bandWidth * 0.185, 174), 202);
 
   const items = cards.map((card, index) => {
     const scale = Number(card.dataset.pinScale) || 1;
@@ -612,95 +1013,78 @@ function layoutProjectPinboard(board) {
     item.height = Math.max(item.card.offsetHeight, item.width * 0.72);
   });
 
-  const avgHeight = items.reduce((sum, item) => sum + item.height, 0) / items.length;
-  const stepY = isCompact
-    ? avgHeight * 0.52
-    : isMedium
-      ? avgHeight * 0.36
-      : avgHeight * 0.27;
+  if (!isCompact) {
+    layoutHoneycombPinboard(items, boardWidth, bandLeft, bandWidth, gapX, gapY, topPad);
+  } else {
+    const avgHeight = items.reduce((sum, item) => sum + item.height, 0) / items.length;
+    const stepY = avgHeight * 0.52;
 
-  // Place cards using a non-columnar golden-ratio horizontal weave + organic jitter
-  const goldenRatio = 0.61803398875;
-  const phaseOffset = 0.14;
-  items.forEach((item, index) => {
-    const maxCardX = Math.max(bandWidth - item.width, 0);
-    let normX;
-    if (isCompact) {
+    items.forEach((item, index) => {
+      const maxCardX = Math.max(bandWidth - item.width, 0);
       const side = index % 2 === 0 ? 0.04 : 0.96;
-      normX = side + item.jitterX * 0.14;
-    } else {
-      const goldenX = (phaseOffset + index * goldenRatio) % 1;
-      normX = 0.03 + goldenX * 0.94 + item.jitterX * 0.1;
-    }
-    normX = Math.min(Math.max(normX, 0), 1);
+      const normX = Math.min(Math.max(side + item.jitterX * 0.14, 0), 1);
 
-    item.x = bandLeft + normX * maxCardX;
-    item.y = topPad + index * stepY + item.jitterY * (isCompact ? 16 : 36);
-    if (item.y < topPad) {
-      item.y = topPad;
-    }
-  });
+      item.x = bandLeft + normX * maxCardX;
+      item.y = Math.max(topPad, topPad + index * stepY + item.jitterY * 16);
+    });
 
-  // Deterministic relaxation to prevent overlap and avoid flat horizontal rows
-  const bandRight = bandLeft + bandWidth;
-  const iterations = 48;
-  for (let iteration = 0; iteration < iterations; iteration += 1) {
-    let moved = false;
-    for (let firstIndex = 0; firstIndex < items.length; firstIndex += 1) {
-      const first = items[firstIndex];
-      for (let secondIndex = firstIndex + 1; secondIndex < items.length; secondIndex += 1) {
-        const second = items[secondIndex];
-        const firstCenterX = first.x + first.width / 2;
-        const firstCenterY = first.y + first.height / 2;
-        const secondCenterX = second.x + second.width / 2;
-        const secondCenterY = second.y + second.height / 2;
+    const bandRight = bandLeft + bandWidth;
+    const iterations = 48;
+    for (let iteration = 0; iteration < iterations; iteration += 1) {
+      let moved = false;
+      for (let firstIndex = 0; firstIndex < items.length; firstIndex += 1) {
+        const first = items[firstIndex];
+        for (let secondIndex = firstIndex + 1; secondIndex < items.length; secondIndex += 1) {
+          const second = items[secondIndex];
+          const firstCenterX = first.x + first.width / 2;
+          const firstCenterY = first.y + first.height / 2;
+          const secondCenterX = second.x + second.width / 2;
+          const secondCenterY = second.y + second.height / 2;
 
-        const minDistX = (first.width + second.width) / 2 + gapX;
-        const minDistY = (first.height + second.height) / 2 + gapY;
-        const deltaX = secondCenterX - firstCenterX;
-        const deltaY = secondCenterY - firstCenterY;
-        const overlapX = minDistX - Math.abs(deltaX);
-        const overlapY = minDistY - Math.abs(deltaY);
+          const minDistX = (first.width + second.width) / 2 + gapX;
+          const minDistY = (first.height + second.height) / 2 + gapY;
+          const deltaX = secondCenterX - firstCenterX;
+          const deltaY = secondCenterY - firstCenterY;
+          const overlapX = minDistX - Math.abs(deltaX);
+          const overlapY = minDistY - Math.abs(deltaY);
 
-        if (overlapX > 0 && overlapY > 0) {
-          moved = true;
-          const maxFirstX = Math.max(bandLeft, bandRight - first.width);
-          const maxSecondX = Math.max(bandLeft, bandRight - second.width);
-          const canSeparateHorizontally = iteration < 28 && overlapX < overlapY * 1.15;
+          if (overlapX > 0 && overlapY > 0) {
+            moved = true;
+            const maxFirstX = Math.max(bandLeft, bandRight - first.width);
+            const maxSecondX = Math.max(bandLeft, bandRight - second.width);
+            const canSeparateHorizontally = iteration < 28 && overlapX < overlapY * 1.15;
 
-          if (canSeparateHorizontally) {
-            const directionX = deltaX >= 0 ? 1 : -1;
-            const shiftX = overlapX * 0.54;
-            const prevFirstX = first.x;
-            const prevSecondX = second.x;
-            first.x = Math.min(Math.max(first.x - directionX * shiftX, bandLeft), maxFirstX);
-            second.x = Math.min(Math.max(second.x + directionX * shiftX, bandLeft), maxSecondX);
+            if (canSeparateHorizontally) {
+              const directionX = deltaX >= 0 ? 1 : -1;
+              const shiftX = overlapX * 0.54;
+              const prevFirstX = first.x;
+              const prevSecondX = second.x;
+              first.x = Math.min(Math.max(first.x - directionX * shiftX, bandLeft), maxFirstX);
+              second.x = Math.min(Math.max(second.x + directionX * shiftX, bandLeft), maxSecondX);
 
-            // If band clamping prevented sufficient horizontal clearance, separate vertically
-            const actualGainX = Math.abs(first.x - prevFirstX) + Math.abs(second.x - prevSecondX);
-            if (actualGainX < overlapX * 0.6) {
+              const actualGainX = Math.abs(first.x - prevFirstX) + Math.abs(second.x - prevSecondX);
+              if (actualGainX < overlapX * 0.6) {
+                const directionY = deltaY >= 0 ? 1 : -1;
+                const shiftY = overlapY * 0.58;
+                first.y = Math.max(topPad, first.y - directionY * shiftY * 0.25);
+                second.y = Math.max(topPad, second.y + directionY * shiftY * 0.75);
+              }
+            } else {
               const directionY = deltaY >= 0 ? 1 : -1;
               const shiftY = overlapY * 0.58;
               first.y = Math.max(topPad, first.y - directionY * shiftY * 0.25);
               second.y = Math.max(topPad, second.y + directionY * shiftY * 0.75);
             }
-          } else {
-            const directionY = deltaY >= 0 ? 1 : -1;
-            const shiftY = overlapY * 0.58;
-            first.y = Math.max(topPad, first.y - directionY * shiftY * 0.25);
-            second.y = Math.max(topPad, second.y + directionY * shiftY * 0.75);
+          } else if (iteration < 20 && Math.abs(deltaY) < 16 && Math.abs(deltaX) < minDistX * 1.65) {
+            const nudge = (16 - Math.abs(deltaY)) * 0.35;
+            const nudgeDir = (secondIndex % 2 === 0 ? 1 : -1);
+            second.y = Math.max(topPad, second.y + nudge * nudgeDir);
           }
-        } else if (iteration < 20 && Math.abs(deltaY) < (isCompact ? 16 : 22) && Math.abs(deltaX) < minDistX * 1.65) {
-          // Gently break accidental row alignment between side-by-side cards
-          const targetStagger = isCompact ? 16 : 22;
-          const nudge = (targetStagger - Math.abs(deltaY)) * 0.35;
-          const nudgeDir = (secondIndex % 2 === 0 ? 1 : -1);
-          second.y = Math.max(topPad, second.y + nudge * nudgeDir);
         }
       }
-    }
-    if (!moved) {
-      break;
+      if (!moved) {
+        break;
+      }
     }
   }
 
@@ -793,6 +1177,9 @@ function renderProjectCards() {
   }
 
   const grid = createElement("div", "photo-project-grid photo-project-board");
+  const coverLoadEntries = [];
+  const backLoadEntries = [];
+
   portfolio.projects.forEach((project, projectIndex) => {
     const card = createElement("button", "photo-project-card");
     const pinStyle = createCardPinboardStyle(project, projectIndex);
@@ -812,20 +1199,27 @@ function renderProjectCards() {
     projectPreviewPhotos(project).forEach((photo, index) => {
       const image = createElement("img", "photo-project-card__image");
       const photoOffset = pinStyle.photos[index] || pinStyle.photos[0];
+      const isCover = index === 0;
       image.alt = "";
-      image.loading = "lazy";
+      image.loading = isCover ? "eager" : "lazy";
       image.decoding = "async";
+      setImageFetchPriority(image, isCover ? "high" : "low");
       image.dataset.stackIndex = String(index);
       image.dataset.photoId = photo.id;
       image.style.setProperty("--stack-dx", `${photoOffset.dx.toFixed(1)}%`);
       image.style.setProperty("--stack-dy", `${photoOffset.dy.toFixed(1)}%`);
       image.style.setProperty("--stack-rotate", `${photoOffset.rotate.toFixed(2)}deg`);
       image.addEventListener("load", onPreviewLoad, { once: true });
-      image.src = photoUrl(photo);
       stack.append(image);
+
+      const entry = { image, url: photoUrl(photo), card, stackIndex: index };
+      if (isCover) {
+        coverLoadEntries.push(entry);
+      } else {
+        backLoadEntries.push(entry);
+      }
     });
     stack.append(pin);
-    syncProjectStackAspect(stack, grid);
 
     const copy = createElement("span", "photo-project-card__copy");
     copy.append(createElement("span", "photo-project-card__title", project.title));
@@ -851,6 +1245,52 @@ function renderProjectCards() {
   results.replaceChildren(grid);
   layoutProjectPinboard(grid);
   observePinboard(grid);
+
+  // Start cover images first (ordered top-to-bottom on the pinboard), then load behind-stack images
+  const sortByCardTop = (first, second) => {
+    const topDiff = (Number.parseFloat(first.card.style.top) || 0) - (Number.parseFloat(second.card.style.top) || 0);
+    return topDiff !== 0 ? topDiff : first.stackIndex - second.stackIndex;
+  };
+  coverLoadEntries.sort(sortByCardTop);
+  backLoadEntries.sort((first, second) => (
+    first.stackIndex !== second.stackIndex
+      ? first.stackIndex - second.stackIndex
+      : sortByCardTop(first, second)
+  ));
+
+  let backStarted = false;
+  const startBackImages = () => {
+    if (backStarted || !grid.isConnected) {
+      return;
+    }
+    backStarted = true;
+    backLoadEntries.forEach(({ image, url }) => {
+      if (!image.getAttribute("src")) {
+        image.src = url;
+      }
+    });
+  };
+
+  let remainingCovers = coverLoadEntries.length;
+  const onCoverSettled = () => {
+    remainingCovers -= 1;
+    if (remainingCovers <= 0) {
+      startBackImages();
+    }
+  };
+
+  coverLoadEntries.forEach(({ image, url }) => {
+    image.addEventListener("load", onCoverSettled, { once: true });
+    image.addEventListener("error", onCoverSettled, { once: true });
+    image.src = url;
+  });
+
+  if (coverLoadEntries.length === 0) {
+    startBackImages();
+  } else {
+    scheduleDeferredTask(startBackImages, 350);
+  }
+
   if (document.fonts && document.fonts.ready) {
     document.fonts.ready.then(() => {
       if (grid.isConnected) {
@@ -860,7 +1300,7 @@ function renderProjectCards() {
   }
 }
 
-function createCategoryFilterButton(category, count, isAll, isMenuItem) {
+function createCategoryFilterButton(category, isAll, isMenuItem) {
   const className = isMenuItem
     ? "photo-filter-button photo-category-menu__item"
     : "photo-filter-button";
@@ -870,7 +1310,7 @@ function createCategoryFilterButton(category, count, isAll, isMenuItem) {
   button.append(createElement(
     "span",
     "photo-filter-button__label",
-    isAll ? `Todas (${count})` : `${category.label} (${count})`,
+    isAll ? "Todas" : category.label,
   ));
   button.setAttribute("aria-pressed", String(isAll
     ? activeCategoryId === null
@@ -889,14 +1329,10 @@ function createCategoryFilterButton(category, count, isAll, isMenuItem) {
 function renderCategoryFilters() {
   const categories = [...portfolio.categories]
     .sort((first, second) => first.label.localeCompare(second.label, "es", { sensitivity: "base" }));
-  const categoryButtons = categories.map((category) => ({
-    category,
-    count: portfolio.photos.filter((photo) => photo.categoryIds.includes(category.id)).length,
-  }));
   const createButtons = (isMenuItem) => [
-    createCategoryFilterButton(null, portfolio.photos.length, true, isMenuItem),
-    ...categoryButtons.map(({ category, count }) => (
-      createCategoryFilterButton(category, count, false, isMenuItem)
+    createCategoryFilterButton(null, true, isMenuItem),
+    ...categories.map((category) => (
+      createCategoryFilterButton(category, false, isMenuItem)
     )),
   ];
 
@@ -908,8 +1344,8 @@ function renderCategoryGallery() {
   disconnectLayoutObservers();
   const category = portfolio.categories.find((item) => item.id === activeCategoryId);
   const photos = activeCategoryId === null
-    ? portfolio.photos
-    : portfolio.photos.filter((photo) => photo.categoryIds.includes(activeCategoryId));
+    ? shuffledCatalogPhotos
+    : shuffledCatalogPhotos.filter((photo) => photo.categoryIds.includes(activeCategoryId));
 
   if (photos.length === 0) {
     showEmptyState(category
@@ -925,8 +1361,14 @@ function renderCategoryGallery() {
     gallery.classList.add("photo-gallery--compact-count");
     gallery.style.setProperty("--category-columns", String(photos.length));
   }
-  photos.forEach((photo) => gallery.append(createPhotoButton(photo, photos)));
+  const loadEntries = [];
+  photos.forEach((photo, index) => {
+    const tile = createPhotoButton(photo, photos, true);
+    gallery.append(tile);
+    loadEntries.push({ image: tile.querySelector(".photo-tile__image"), photo, index });
+  });
   results.replaceChildren(heading, gallery);
+  startPrioritizedGalleryLoad(gallery, loadEntries);
 }
 
 function renderResults() {
@@ -1035,6 +1477,7 @@ async function loadPortfolio() {
     portfolio = data;
     photosById = new Map(data.photos.map((photo) => [photo.id, photo]));
     projectsById = new Map(data.projects.map((project) => [project.id, project]));
+    shuffledCatalogPhotos = shufflePhotosByCatalogSeed(data.photos);
     renderCategoryFilters();
     renderResults();
   } catch (error) {

@@ -26,7 +26,7 @@
     },
     {
       "id": "behind-the-scenes",
-      "label": "Behind the scenes"
+      "label": "BTS"
     },
     {
       "id": "evento",
@@ -45,28 +45,28 @@
     {
       "id": "project-seven-023065be",
       "title": "SEVEN",
-      "description": "Shoot en estudio para MERINO, con prendas representativas de los 7 pecados capitales.",
+      "description": "Shoot en estudio para @m_erino29, con prendas representativas de los 7 pecados capitales.",
       "year": 2026,
       "coverPhotoId": "foto-28-37327f71"
     },
     {
       "id": "project-sensorial-2026-36eab655",
-      "title": "Sensorial 2026",
-      "description": "Diseños de Elisa Jiménez, en el backstage de la pasarela anual de Trozmer",
+      "title": "ABISMO | Sensorial 2026",
+      "description": "Diseños de @abismoo.mx en el backstage de la pasarela anual de Trozmer",
       "year": 2026,
-      "coverPhotoId": "foto-47-5477e7e6"
+      "coverPhotoId": "foto-dsc09795-opt-2f7a13ed"
     },
     {
       "id": "project-heaven-333-regina-milla-35525d4e",
       "title": "HEAVEN 333 | Regina Milla",
-      "description": "Shoot para la marca de joyería HEAVEN 333, con Regina Milla como modelo. Aunque por temas del estudio se contaba con una sola luz, estoy bastante contento con los resultados.",
+      "description": "Shoot para @heaven.3.3.3, con @soyreginamilla como modelo. Aunque por temas del estudio se contaba con una sola luz, estoy bastante contento con los resultados.",
       "year": 2025,
       "coverPhotoId": "foto-img-9942-opt-758f5895"
     },
     {
       "id": "project-killing-zkr-e9ecc109",
       "title": "Killing ZKR",
-      "description": "En medio del caótico rodaje de los videoclips para el EP \"Missing\", tomé estas fotos que tanto a mi como a \"Killing\" nos gustaron bastante.",
+      "description": "En medio del caótico rodaje de los videoclips para el EP \"Missing\", tomé estas fotos que tanto a @killing.zkr como a mi, nos gustaron bastante.",
       "year": 2025,
       "coverPhotoId": "foto-img-9875-opt-304370b7"
     },
@@ -80,7 +80,7 @@
     {
       "id": "project-dreamfields-8ae3df95",
       "title": "Dreamfields",
-      "description": "Algunas fotos de Viko, Regina Pergutz, y otras cositas del festival de Dreamfields",
+      "description": "Algunas fotos de @___v__i__k__o___ , @reginapergutz , y otras cositas del festival de Dreamfields",
       "year": 2025,
       "coverPhotoId": "foto-img-9577-opt-673ec966"
     },
@@ -97,123 +97,27 @@
       "description": "Esto no es un proyecto en particular, es un popurrí de fotos casuales, de paisaje, de street, de gente...",
       "year": 2026,
       "coverPhotoId": "foto-img-6100-edit-opt-904c6620"
+    },
+    {
+      "id": "project-silencio-abismo-c2144bc2",
+      "title": "Silencio | ABISMO",
+      "description": "Fotos tomadas durante el scouting y el rodaje del Fashion Film \"Silencio\", de @la_lisa.six, para la marca de ropa ABISMO.",
+      "year": 2026,
+      "coverPhotoId": "foto-dsc07853-opt-6b509ac5"
+    },
+    {
+      "id": "project-ambientes-y-cosas-92ba0d56",
+      "title": "Ambientes y Cosas",
+      "description": "Fotos casuales que no encajaban dentro de \"Lugares\"",
+      "year": 2026,
+      "coverPhotoId": "foto-dsc07575-opt-0f6d87ab"
     }
   ],
   "photos": [
     {
-      "id": "foto-27-d9930a9e",
-      "src": "../Media/Portfolio/Foto/foto-27-d9930a9e.webp",
-      "projectId": "project-seven-023065be",
-      "categoryIds": [
-        "moda"
-      ],
-      "description": "",
-      "alt": "",
-      "featured": false
-    },
-    {
       "id": "foto-28-37327f71",
       "src": "../Media/Portfolio/Foto/foto-28-37327f71.webp",
       "projectId": "project-seven-023065be",
-      "categoryIds": [
-        "moda"
-      ],
-      "description": "",
-      "alt": "",
-      "featured": false
-    },
-    {
-      "id": "foto-29-08db161e",
-      "src": "../Media/Portfolio/Foto/foto-29-08db161e.webp",
-      "projectId": "project-seven-023065be",
-      "categoryIds": [
-        "moda"
-      ],
-      "description": "",
-      "alt": "",
-      "featured": false
-    },
-    {
-      "id": "foto-62-6058dd10",
-      "src": "../Media/Portfolio/Foto/foto-62-6058dd10.webp",
-      "projectId": "project-seven-023065be",
-      "categoryIds": [
-        "moda"
-      ],
-      "description": "",
-      "alt": "",
-      "featured": false
-    },
-    {
-      "id": "foto-63-9bf0418a",
-      "src": "../Media/Portfolio/Foto/foto-63-9bf0418a.webp",
-      "projectId": "project-seven-023065be",
-      "categoryIds": [
-        "moda"
-      ],
-      "description": "",
-      "alt": "",
-      "featured": false
-    },
-    {
-      "id": "foto-1-4c2a8369",
-      "src": "../Media/Portfolio/Foto/foto-1-4c2a8369.webp",
-      "projectId": "project-sensorial-2026-36eab655",
-      "categoryIds": [
-        "moda"
-      ],
-      "description": "",
-      "alt": "",
-      "featured": false
-    },
-    {
-      "id": "foto-35-3dcf3ab4",
-      "src": "../Media/Portfolio/Foto/foto-35-3dcf3ab4.webp",
-      "projectId": "project-sensorial-2026-36eab655",
-      "categoryIds": [
-        "moda"
-      ],
-      "description": "",
-      "alt": "",
-      "featured": false
-    },
-    {
-      "id": "foto-47-5477e7e6",
-      "src": "../Media/Portfolio/Foto/foto-47-5477e7e6.webp",
-      "projectId": "project-sensorial-2026-36eab655",
-      "categoryIds": [
-        "moda"
-      ],
-      "description": "",
-      "alt": "",
-      "featured": false
-    },
-    {
-      "id": "foto-49-0d6950b6",
-      "src": "../Media/Portfolio/Foto/foto-49-0d6950b6.webp",
-      "projectId": "project-sensorial-2026-36eab655",
-      "categoryIds": [
-        "moda"
-      ],
-      "description": "",
-      "alt": "",
-      "featured": false
-    },
-    {
-      "id": "foto-50-827da75b",
-      "src": "../Media/Portfolio/Foto/foto-50-827da75b.webp",
-      "projectId": "project-sensorial-2026-36eab655",
-      "categoryIds": [
-        "moda"
-      ],
-      "description": "",
-      "alt": "",
-      "featured": false
-    },
-    {
-      "id": "foto-51-20367453",
-      "src": "../Media/Portfolio/Foto/foto-51-20367453.webp",
-      "projectId": "project-sensorial-2026-36eab655",
       "categoryIds": [
         "moda"
       ],
@@ -298,8 +202,7 @@
       "src": "../Media/Portfolio/Foto/foto-img-9976-opt-15adaa24.webp",
       "projectId": "project-heaven-333-regina-milla-35525d4e",
       "categoryIds": [
-        "producto",
-        "editorial"
+        "producto"
       ],
       "description": "",
       "alt": "",
@@ -455,7 +358,9 @@
       "projectId": "project-heaven-333-regina-milla-35525d4e",
       "categoryIds": [
         "producto",
-        "editorial"
+        "editorial",
+        "retrato",
+        "beauty-makeup"
       ],
       "description": "",
       "alt": "",
@@ -536,18 +441,6 @@
     {
       "id": "foto-img-9678-enhanced-nr-opt-353d0174",
       "src": "../Media/Portfolio/Foto/foto-img-9678-enhanced-nr-opt-353d0174.webp",
-      "projectId": "project-heaven-333-regina-milla-35525d4e",
-      "categoryIds": [
-        "producto",
-        "editorial"
-      ],
-      "description": "",
-      "alt": "",
-      "featured": false
-    },
-    {
-      "id": "foto-img-9720-enhanced-nr-opt-a85d22a6",
-      "src": "../Media/Portfolio/Foto/foto-img-9720-enhanced-nr-opt-a85d22a6.webp",
       "projectId": "project-heaven-333-regina-milla-35525d4e",
       "categoryIds": [
         "producto",
@@ -659,7 +552,8 @@
       "projectId": "project-heaven-333-regina-milla-35525d4e",
       "categoryIds": [
         "producto",
-        "editorial"
+        "editorial",
+        "beauty-makeup"
       ],
       "description": "",
       "alt": "",
@@ -707,7 +601,8 @@
       "projectId": "project-heaven-333-regina-milla-35525d4e",
       "categoryIds": [
         "producto",
-        "editorial"
+        "editorial",
+        "beauty-makeup"
       ],
       "description": "",
       "alt": "",
@@ -778,8 +673,9 @@
       "src": "../Media/Portfolio/Foto/foto-img-9881-opt-a86d8c3a.webp",
       "projectId": "project-heaven-333-regina-milla-35525d4e",
       "categoryIds": [
-        "producto",
-        "editorial"
+        "editorial",
+        "beauty-makeup",
+        "producto"
       ],
       "description": "",
       "alt": "",
@@ -1599,6 +1495,2290 @@
       "projectId": "project-lugares-c08ad951",
       "categoryIds": [
         "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07570-opt-d849431f",
+      "src": "../Media/Portfolio/Foto/foto-dsc07570-opt-d849431f.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "street"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07575-opt-0f6d87ab",
+      "src": "../Media/Portfolio/Foto/foto-dsc07575-opt-0f6d87ab.webp",
+      "projectId": "project-ambientes-y-cosas-92ba0d56",
+      "categoryIds": [
+        "street"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07576-opt-ef127c54",
+      "src": "../Media/Portfolio/Foto/foto-dsc07576-opt-ef127c54.webp",
+      "projectId": "project-ambientes-y-cosas-92ba0d56",
+      "categoryIds": [
+        "paisaje",
+        "street"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07579-opt-f2a2a4fe",
+      "src": "../Media/Portfolio/Foto/foto-dsc07579-opt-f2a2a4fe.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07583-opt-1efb1769",
+      "src": "../Media/Portfolio/Foto/foto-dsc07583-opt-1efb1769.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "conceptual",
+        "retrato",
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07586-opt-087a10ef",
+      "src": "../Media/Portfolio/Foto/foto-dsc07586-opt-087a10ef.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07603-opt-54dd6389",
+      "src": "../Media/Portfolio/Foto/foto-dsc07603-opt-54dd6389.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07605-opt-541d769c",
+      "src": "../Media/Portfolio/Foto/foto-dsc07605-opt-541d769c.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07607-opt-71e7fe6c",
+      "src": "../Media/Portfolio/Foto/foto-dsc07607-opt-71e7fe6c.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": true
+    },
+    {
+      "id": "foto-dsc07612-opt-9461dbbc",
+      "src": "../Media/Portfolio/Foto/foto-dsc07612-opt-9461dbbc.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07613-opt-652ee50c",
+      "src": "../Media/Portfolio/Foto/foto-dsc07613-opt-652ee50c.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07616-opt-c99849b1",
+      "src": "../Media/Portfolio/Foto/foto-dsc07616-opt-c99849b1.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07620-opt-92bf171a",
+      "src": "../Media/Portfolio/Foto/foto-dsc07620-opt-92bf171a.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07621-opt-7b7482ea",
+      "src": "../Media/Portfolio/Foto/foto-dsc07621-opt-7b7482ea.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07639-opt-ac73afb2",
+      "src": "../Media/Portfolio/Foto/foto-dsc07639-opt-ac73afb2.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07665-opt-bacdb9f8",
+      "src": "../Media/Portfolio/Foto/foto-dsc07665-opt-bacdb9f8.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07670-opt-5374ba69",
+      "src": "../Media/Portfolio/Foto/foto-dsc07670-opt-5374ba69.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07788-opt-7cba50c5",
+      "src": "../Media/Portfolio/Foto/foto-dsc07788-opt-7cba50c5.webp",
+      "projectId": "project-silencio-abismo-c2144bc2",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07792-opt-0f981915",
+      "src": "../Media/Portfolio/Foto/foto-dsc07792-opt-0f981915.webp",
+      "projectId": "project-silencio-abismo-c2144bc2",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07795-opt-7392e734",
+      "src": "../Media/Portfolio/Foto/foto-dsc07795-opt-7392e734.webp",
+      "projectId": "project-silencio-abismo-c2144bc2",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07796-opt-e534c840",
+      "src": "../Media/Portfolio/Foto/foto-dsc07796-opt-e534c840.webp",
+      "projectId": "project-silencio-abismo-c2144bc2",
+      "categoryIds": [
+        "paisaje"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07797-opt-9f82c7ed",
+      "src": "../Media/Portfolio/Foto/foto-dsc07797-opt-9f82c7ed.webp",
+      "projectId": "project-silencio-abismo-c2144bc2",
+      "categoryIds": [
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07802-opt-6cbdf527",
+      "src": "../Media/Portfolio/Foto/foto-dsc07802-opt-6cbdf527.webp",
+      "projectId": "project-silencio-abismo-c2144bc2",
+      "categoryIds": [
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07850-opt-c2fa1aed",
+      "src": "../Media/Portfolio/Foto/foto-dsc07850-opt-c2fa1aed.webp",
+      "projectId": "project-silencio-abismo-c2144bc2",
+      "categoryIds": [
+        "paisaje",
+        "conceptual",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07852-opt-8628b8f3",
+      "src": "../Media/Portfolio/Foto/foto-dsc07852-opt-8628b8f3.webp",
+      "projectId": "project-silencio-abismo-c2144bc2",
+      "categoryIds": [
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07853-opt-6b509ac5",
+      "src": "../Media/Portfolio/Foto/foto-dsc07853-opt-6b509ac5.webp",
+      "projectId": "project-silencio-abismo-c2144bc2",
+      "categoryIds": [
+        "behind-the-scenes",
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07856-opt-9943443b",
+      "src": "../Media/Portfolio/Foto/foto-dsc07856-opt-9943443b.webp",
+      "projectId": "project-silencio-abismo-c2144bc2",
+      "categoryIds": [
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07568-opt-a3139fa2",
+      "src": "../Media/Portfolio/Foto/foto-dsc07568-opt-a3139fa2.webp",
+      "projectId": "project-ambientes-y-cosas-92ba0d56",
+      "categoryIds": [
+        "street"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09779-opt-5707ddbe",
+      "src": "../Media/Portfolio/Foto/foto-dsc09779-opt-5707ddbe.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09780-opt-8c85872f",
+      "src": "../Media/Portfolio/Foto/foto-dsc09780-opt-8c85872f.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09786-opt-8639d435",
+      "src": "../Media/Portfolio/Foto/foto-dsc09786-opt-8639d435.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09789-opt-cc16fcff",
+      "src": "../Media/Portfolio/Foto/foto-dsc09789-opt-cc16fcff.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09792-opt-7e453f3a",
+      "src": "../Media/Portfolio/Foto/foto-dsc09792-opt-7e453f3a.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09795-opt-2f7a13ed",
+      "src": "../Media/Portfolio/Foto/foto-dsc09795-opt-2f7a13ed.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": true
+    },
+    {
+      "id": "foto-dsc09800-opt-bc4629f7",
+      "src": "../Media/Portfolio/Foto/foto-dsc09800-opt-bc4629f7.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09801-opt-81aa3272",
+      "src": "../Media/Portfolio/Foto/foto-dsc09801-opt-81aa3272.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09802-opt-0313a210",
+      "src": "../Media/Portfolio/Foto/foto-dsc09802-opt-0313a210.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09804-opt-f0e42785",
+      "src": "../Media/Portfolio/Foto/foto-dsc09804-opt-f0e42785.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09812-opt-3a7f6bcc",
+      "src": "../Media/Portfolio/Foto/foto-dsc09812-opt-3a7f6bcc.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09813-opt-a5cf6e86",
+      "src": "../Media/Portfolio/Foto/foto-dsc09813-opt-a5cf6e86.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09814-opt-6eebbdf8",
+      "src": "../Media/Portfolio/Foto/foto-dsc09814-opt-6eebbdf8.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09815-opt-d5b6be41",
+      "src": "../Media/Portfolio/Foto/foto-dsc09815-opt-d5b6be41.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09816-opt-0b14460b",
+      "src": "../Media/Portfolio/Foto/foto-dsc09816-opt-0b14460b.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09817-opt-872f9c41",
+      "src": "../Media/Portfolio/Foto/foto-dsc09817-opt-872f9c41.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09818-opt-16b084c3",
+      "src": "../Media/Portfolio/Foto/foto-dsc09818-opt-16b084c3.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09820-opt-3396be5e",
+      "src": "../Media/Portfolio/Foto/foto-dsc09820-opt-3396be5e.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09825-opt-00b73798",
+      "src": "../Media/Portfolio/Foto/foto-dsc09825-opt-00b73798.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09831-opt-8997dbda",
+      "src": "../Media/Portfolio/Foto/foto-dsc09831-opt-8997dbda.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09833-opt-f91a1b0e",
+      "src": "../Media/Portfolio/Foto/foto-dsc09833-opt-f91a1b0e.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09836-opt-f905b783",
+      "src": "../Media/Portfolio/Foto/foto-dsc09836-opt-f905b783.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09839-opt-fd2860a0",
+      "src": "../Media/Portfolio/Foto/foto-dsc09839-opt-fd2860a0.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09841-opt-19bc722a",
+      "src": "../Media/Portfolio/Foto/foto-dsc09841-opt-19bc722a.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09845-opt-6d9105b9",
+      "src": "../Media/Portfolio/Foto/foto-dsc09845-opt-6d9105b9.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09846-opt-6a96a140",
+      "src": "../Media/Portfolio/Foto/foto-dsc09846-opt-6a96a140.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09968-opt-f8f22254",
+      "src": "../Media/Portfolio/Foto/foto-dsc09968-opt-f8f22254.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "behind-the-scenes",
+        "moda",
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09976-opt-5a15329d",
+      "src": "../Media/Portfolio/Foto/foto-dsc09976-opt-5a15329d.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes",
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09987-opt-4a3dc95d",
+      "src": "../Media/Portfolio/Foto/foto-dsc09987-opt-4a3dc95d.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes",
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09994-opt-97371053",
+      "src": "../Media/Portfolio/Foto/foto-dsc09994-opt-97371053.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes",
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09997-opt-019d8fc6",
+      "src": "../Media/Portfolio/Foto/foto-dsc09997-opt-019d8fc6.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes",
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc00017-opt-10120cc8",
+      "src": "../Media/Portfolio/Foto/foto-dsc00017-opt-10120cc8.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "behind-the-scenes",
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc00025-opt-a54c58d6",
+      "src": "../Media/Portfolio/Foto/foto-dsc00025-opt-a54c58d6.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc00026-opt-bc8002a1",
+      "src": "../Media/Portfolio/Foto/foto-dsc00026-opt-bc8002a1.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc00027-opt-6cf1fa12",
+      "src": "../Media/Portfolio/Foto/foto-dsc00027-opt-6cf1fa12.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc00028-opt-9f9c3ec3",
+      "src": "../Media/Portfolio/Foto/foto-dsc00028-opt-9f9c3ec3.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc00037-opt-a8024bec",
+      "src": "../Media/Portfolio/Foto/foto-dsc00037-opt-a8024bec.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": true
+    },
+    {
+      "id": "foto-dsc00038-opt-dfe69298",
+      "src": "../Media/Portfolio/Foto/foto-dsc00038-opt-dfe69298.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc00038-2-opt-4187d4ac",
+      "src": "../Media/Portfolio/Foto/foto-dsc00038-2-opt-4187d4ac.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc00039-opt-cefea208",
+      "src": "../Media/Portfolio/Foto/foto-dsc00039-opt-cefea208.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc00041-opt-31c97c1c",
+      "src": "../Media/Portfolio/Foto/foto-dsc00041-opt-31c97c1c.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc00045-opt-4ca43424",
+      "src": "../Media/Portfolio/Foto/foto-dsc00045-opt-4ca43424.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09778-opt-c273d703",
+      "src": "../Media/Portfolio/Foto/foto-dsc09778-opt-c273d703.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09847-opt-9655b018",
+      "src": "../Media/Portfolio/Foto/foto-dsc09847-opt-9655b018.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09848-opt-5167de88",
+      "src": "../Media/Portfolio/Foto/foto-dsc09848-opt-5167de88.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09849-opt-55179cf6",
+      "src": "../Media/Portfolio/Foto/foto-dsc09849-opt-55179cf6.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09851-opt-8d0c0137",
+      "src": "../Media/Portfolio/Foto/foto-dsc09851-opt-8d0c0137.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09854-opt-aa9b1e6d",
+      "src": "../Media/Portfolio/Foto/foto-dsc09854-opt-aa9b1e6d.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09856-opt-e56d90a3",
+      "src": "../Media/Portfolio/Foto/foto-dsc09856-opt-e56d90a3.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09857-opt-0171cd8b",
+      "src": "../Media/Portfolio/Foto/foto-dsc09857-opt-0171cd8b.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09860-opt-8f92a7ce",
+      "src": "../Media/Portfolio/Foto/foto-dsc09860-opt-8f92a7ce.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09865-opt-ae178688",
+      "src": "../Media/Portfolio/Foto/foto-dsc09865-opt-ae178688.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09867-opt-769801a0",
+      "src": "../Media/Portfolio/Foto/foto-dsc09867-opt-769801a0.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09868-opt-da1efeaf",
+      "src": "../Media/Portfolio/Foto/foto-dsc09868-opt-da1efeaf.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09870-opt-fc386fa8",
+      "src": "../Media/Portfolio/Foto/foto-dsc09870-opt-fc386fa8.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09876-opt-3e3653b3",
+      "src": "../Media/Portfolio/Foto/foto-dsc09876-opt-3e3653b3.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09877-opt-59fde5ac",
+      "src": "../Media/Portfolio/Foto/foto-dsc09877-opt-59fde5ac.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09890-opt-c3314e95",
+      "src": "../Media/Portfolio/Foto/foto-dsc09890-opt-c3314e95.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09892-opt-ead70f5b",
+      "src": "../Media/Portfolio/Foto/foto-dsc09892-opt-ead70f5b.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09897-opt-767f1fbc",
+      "src": "../Media/Portfolio/Foto/foto-dsc09897-opt-767f1fbc.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09899-opt-94ee974f",
+      "src": "../Media/Portfolio/Foto/foto-dsc09899-opt-94ee974f.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09907-opt-7e91dc8b",
+      "src": "../Media/Portfolio/Foto/foto-dsc09907-opt-7e91dc8b.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": true
+    },
+    {
+      "id": "foto-dsc09911-opt-4ddeef21",
+      "src": "../Media/Portfolio/Foto/foto-dsc09911-opt-4ddeef21.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09912-opt-a51cb2c7",
+      "src": "../Media/Portfolio/Foto/foto-dsc09912-opt-a51cb2c7.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09915-opt-7606b3ba",
+      "src": "../Media/Portfolio/Foto/foto-dsc09915-opt-7606b3ba.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09917-opt-839e9bf5",
+      "src": "../Media/Portfolio/Foto/foto-dsc09917-opt-839e9bf5.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09917-edit-2-opt-9bf6d4f2",
+      "src": "../Media/Portfolio/Foto/foto-dsc09917-edit-2-opt-9bf6d4f2.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09919-opt-72b25238",
+      "src": "../Media/Portfolio/Foto/foto-dsc09919-opt-72b25238.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09922-opt-52289193",
+      "src": "../Media/Portfolio/Foto/foto-dsc09922-opt-52289193.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09927-opt-7a14ddf7",
+      "src": "../Media/Portfolio/Foto/foto-dsc09927-opt-7a14ddf7.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09928-opt-b8e8c4d6",
+      "src": "../Media/Portfolio/Foto/foto-dsc09928-opt-b8e8c4d6.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09934-opt-862f023c",
+      "src": "../Media/Portfolio/Foto/foto-dsc09934-opt-862f023c.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09937-opt-d7679935",
+      "src": "../Media/Portfolio/Foto/foto-dsc09937-opt-d7679935.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09938-opt-8784cd98",
+      "src": "../Media/Portfolio/Foto/foto-dsc09938-opt-8784cd98.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "conceptual",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09941-opt-c8cc9e63",
+      "src": "../Media/Portfolio/Foto/foto-dsc09941-opt-c8cc9e63.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09953-opt-8bf88b17",
+      "src": "../Media/Portfolio/Foto/foto-dsc09953-opt-8bf88b17.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09885-opt-05351a87",
+      "src": "../Media/Portfolio/Foto/foto-dsc09885-opt-05351a87.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc09889-opt-d8a51d76",
+      "src": "../Media/Portfolio/Foto/foto-dsc09889-opt-d8a51d76.webp",
+      "projectId": "project-sensorial-2026-36eab655",
+      "categoryIds": [
+        "moda",
+        "behind-the-scenes",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02978-opt-8509917c",
+      "src": "../Media/Portfolio/Foto/foto-dsc02978-opt-8509917c.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02979-opt-542cfa96",
+      "src": "../Media/Portfolio/Foto/foto-dsc02979-opt-542cfa96.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02990-opt-de268ede",
+      "src": "../Media/Portfolio/Foto/foto-dsc02990-opt-de268ede.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc03015-edit-opt-4c91d513",
+      "src": "../Media/Portfolio/Foto/foto-dsc03015-edit-opt-4c91d513.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc03030-edit-opt-8e66694b",
+      "src": "../Media/Portfolio/Foto/foto-dsc03030-edit-opt-8e66694b.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc03036-edit-opt-fb605bd6",
+      "src": "../Media/Portfolio/Foto/foto-dsc03036-edit-opt-fb605bd6.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc03040-opt-d88cd880",
+      "src": "../Media/Portfolio/Foto/foto-dsc03040-opt-d88cd880.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc03080-opt-24ccede0",
+      "src": "../Media/Portfolio/Foto/foto-dsc03080-opt-24ccede0.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc03099-opt-a28ef13b",
+      "src": "../Media/Portfolio/Foto/foto-dsc03099-opt-a28ef13b.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc03101-opt-f04abb51",
+      "src": "../Media/Portfolio/Foto/foto-dsc03101-opt-f04abb51.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc03109-edit-opt-9cff5425",
+      "src": "../Media/Portfolio/Foto/foto-dsc03109-edit-opt-9cff5425.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc03116-edit-opt-de48877b",
+      "src": "../Media/Portfolio/Foto/foto-dsc03116-edit-opt-de48877b.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc03147-edit-opt-91c46e8e",
+      "src": "../Media/Portfolio/Foto/foto-dsc03147-edit-opt-91c46e8e.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc03167-edit-opt-48b678c3",
+      "src": "../Media/Portfolio/Foto/foto-dsc03167-edit-opt-48b678c3.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02269-edit-opt-d5efbdd3",
+      "src": "../Media/Portfolio/Foto/foto-dsc02269-edit-opt-d5efbdd3.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02281-edit-opt-9e12687f",
+      "src": "../Media/Portfolio/Foto/foto-dsc02281-edit-opt-9e12687f.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02288-edit-opt-5595b644",
+      "src": "../Media/Portfolio/Foto/foto-dsc02288-edit-opt-5595b644.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02290-edit-opt-f1b1aed4",
+      "src": "../Media/Portfolio/Foto/foto-dsc02290-edit-opt-f1b1aed4.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02301-opt-aae8fb04",
+      "src": "../Media/Portfolio/Foto/foto-dsc02301-opt-aae8fb04.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02319-edit-opt-e8732b69",
+      "src": "../Media/Portfolio/Foto/foto-dsc02319-edit-opt-e8732b69.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02322-opt-c42b8999",
+      "src": "../Media/Portfolio/Foto/foto-dsc02322-opt-c42b8999.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02327-edit-opt-55cf163a",
+      "src": "../Media/Portfolio/Foto/foto-dsc02327-edit-opt-55cf163a.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02332-opt-00875f21",
+      "src": "../Media/Portfolio/Foto/foto-dsc02332-opt-00875f21.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02334-opt-7ce8cd91",
+      "src": "../Media/Portfolio/Foto/foto-dsc02334-opt-7ce8cd91.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02349-opt-3803fd41",
+      "src": "../Media/Portfolio/Foto/foto-dsc02349-opt-3803fd41.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02357-opt-b45fee94",
+      "src": "../Media/Portfolio/Foto/foto-dsc02357-opt-b45fee94.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02382-opt-1e7e4264",
+      "src": "../Media/Portfolio/Foto/foto-dsc02382-opt-1e7e4264.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02388-edit-opt-e4f39f8c",
+      "src": "../Media/Portfolio/Foto/foto-dsc02388-edit-opt-e4f39f8c.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02393-opt-4efe5e95",
+      "src": "../Media/Portfolio/Foto/foto-dsc02393-opt-4efe5e95.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02396-edit-opt-cbb5f446",
+      "src": "../Media/Portfolio/Foto/foto-dsc02396-edit-opt-cbb5f446.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02409-edit-opt-f721a6b3",
+      "src": "../Media/Portfolio/Foto/foto-dsc02409-edit-opt-f721a6b3.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02416-edit-opt-f9fde2be",
+      "src": "../Media/Portfolio/Foto/foto-dsc02416-edit-opt-f9fde2be.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02419-edit-opt-2eb7999a",
+      "src": "../Media/Portfolio/Foto/foto-dsc02419-edit-opt-2eb7999a.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02423-opt-a0f5cbe1",
+      "src": "../Media/Portfolio/Foto/foto-dsc02423-opt-a0f5cbe1.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02424-opt-e682c587",
+      "src": "../Media/Portfolio/Foto/foto-dsc02424-opt-e682c587.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02432-opt-df575177",
+      "src": "../Media/Portfolio/Foto/foto-dsc02432-opt-df575177.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02438-edit-opt-312bc450",
+      "src": "../Media/Portfolio/Foto/foto-dsc02438-edit-opt-312bc450.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02440-opt-67cb9886",
+      "src": "../Media/Portfolio/Foto/foto-dsc02440-opt-67cb9886.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02453-edit-opt-9b943d8c",
+      "src": "../Media/Portfolio/Foto/foto-dsc02453-edit-opt-9b943d8c.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02472-edit-opt-7012451a",
+      "src": "../Media/Portfolio/Foto/foto-dsc02472-edit-opt-7012451a.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02805-edit-opt-cec515d0",
+      "src": "../Media/Portfolio/Foto/foto-dsc02805-edit-opt-cec515d0.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02808-opt-3cd87dd7",
+      "src": "../Media/Portfolio/Foto/foto-dsc02808-opt-3cd87dd7.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02838-edit-opt-5af32bda",
+      "src": "../Media/Portfolio/Foto/foto-dsc02838-edit-opt-5af32bda.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02844-opt-a8b5e7c3",
+      "src": "../Media/Portfolio/Foto/foto-dsc02844-opt-a8b5e7c3.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato",
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02848-edit-opt-d55ae4ad",
+      "src": "../Media/Portfolio/Foto/foto-dsc02848-edit-opt-d55ae4ad.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02855-edit-opt-3cf09733",
+      "src": "../Media/Portfolio/Foto/foto-dsc02855-edit-opt-3cf09733.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02867-opt-5e753875",
+      "src": "../Media/Portfolio/Foto/foto-dsc02867-opt-5e753875.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02871-opt-4b50927e",
+      "src": "../Media/Portfolio/Foto/foto-dsc02871-opt-4b50927e.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02874-opt-4961d1fe",
+      "src": "../Media/Portfolio/Foto/foto-dsc02874-opt-4961d1fe.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02888-edit-opt-b3e55d30",
+      "src": "../Media/Portfolio/Foto/foto-dsc02888-edit-opt-b3e55d30.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02892-opt-3fc3b525",
+      "src": "../Media/Portfolio/Foto/foto-dsc02892-opt-3fc3b525.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02905-opt-75030d10",
+      "src": "../Media/Portfolio/Foto/foto-dsc02905-opt-75030d10.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02907-edit-opt-a082c218",
+      "src": "../Media/Portfolio/Foto/foto-dsc02907-edit-opt-a082c218.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02926-edit-opt-927b1100",
+      "src": "../Media/Portfolio/Foto/foto-dsc02926-edit-opt-927b1100.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02929-edit-opt-befcfc16",
+      "src": "../Media/Portfolio/Foto/foto-dsc02929-edit-opt-befcfc16.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02951-edit-opt-e95b79a9",
+      "src": "../Media/Portfolio/Foto/foto-dsc02951-edit-opt-e95b79a9.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02963-edit-opt-b8f0e546",
+      "src": "../Media/Portfolio/Foto/foto-dsc02963-edit-opt-b8f0e546.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02966-edit-opt-c0a0e5c5",
+      "src": "../Media/Portfolio/Foto/foto-dsc02966-edit-opt-c0a0e5c5.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02971-opt-568e8542",
+      "src": "../Media/Portfolio/Foto/foto-dsc02971-opt-568e8542.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02973-edit-opt-25f5b036",
+      "src": "../Media/Portfolio/Foto/foto-dsc02973-edit-opt-25f5b036.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02975-opt-b90b16ec",
+      "src": "../Media/Portfolio/Foto/foto-dsc02975-opt-b90b16ec.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02475-opt-16ed6d9d",
+      "src": "../Media/Portfolio/Foto/foto-dsc02475-opt-16ed6d9d.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02477-opt-23e888d1",
+      "src": "../Media/Portfolio/Foto/foto-dsc02477-opt-23e888d1.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "behind-the-scenes",
+        "conceptual",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02502-opt-6929dd0d",
+      "src": "../Media/Portfolio/Foto/foto-dsc02502-opt-6929dd0d.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02505-opt-248ee0fb",
+      "src": "../Media/Portfolio/Foto/foto-dsc02505-opt-248ee0fb.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02513-opt-1c39c6b3",
+      "src": "../Media/Portfolio/Foto/foto-dsc02513-opt-1c39c6b3.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02519-opt-75ad74f5",
+      "src": "../Media/Portfolio/Foto/foto-dsc02519-opt-75ad74f5.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02538-edit-opt-35b89d66",
+      "src": "../Media/Portfolio/Foto/foto-dsc02538-edit-opt-35b89d66.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02547-opt-d3fc8002",
+      "src": "../Media/Portfolio/Foto/foto-dsc02547-opt-d3fc8002.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02551-opt-3bc3359b",
+      "src": "../Media/Portfolio/Foto/foto-dsc02551-opt-3bc3359b.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02562-edit-opt-1ef92928",
+      "src": "../Media/Portfolio/Foto/foto-dsc02562-edit-opt-1ef92928.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02565-edit-opt-ed5448d6",
+      "src": "../Media/Portfolio/Foto/foto-dsc02565-edit-opt-ed5448d6.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02612-edit-opt-d89912ad",
+      "src": "../Media/Portfolio/Foto/foto-dsc02612-edit-opt-d89912ad.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02617-edit-opt-1220126c",
+      "src": "../Media/Portfolio/Foto/foto-dsc02617-edit-opt-1220126c.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02626-edit-opt-a263d45f",
+      "src": "../Media/Portfolio/Foto/foto-dsc02626-edit-opt-a263d45f.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02628-edit-opt-a135890e",
+      "src": "../Media/Portfolio/Foto/foto-dsc02628-edit-opt-a135890e.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "conceptual",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02656-edit-opt-ae8db44f",
+      "src": "../Media/Portfolio/Foto/foto-dsc02656-edit-opt-ae8db44f.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02656-edit-edit-opt-f01aebc5",
+      "src": "../Media/Portfolio/Foto/foto-dsc02656-edit-edit-opt-f01aebc5.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "conceptual",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02662-opt-f6d114a0",
+      "src": "../Media/Portfolio/Foto/foto-dsc02662-opt-f6d114a0.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02668-opt-0fff4b1d",
+      "src": "../Media/Portfolio/Foto/foto-dsc02668-opt-0fff4b1d.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02668-edit-opt-45ef52d1",
+      "src": "../Media/Portfolio/Foto/foto-dsc02668-edit-opt-45ef52d1.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02714-edit-opt-d32434a1",
+      "src": "../Media/Portfolio/Foto/foto-dsc02714-edit-opt-d32434a1.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02717-opt-6e04267d",
+      "src": "../Media/Portfolio/Foto/foto-dsc02717-opt-6e04267d.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02722-opt-7bfb7009",
+      "src": "../Media/Portfolio/Foto/foto-dsc02722-opt-7bfb7009.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02729-opt-2ff71876",
+      "src": "../Media/Portfolio/Foto/foto-dsc02729-opt-2ff71876.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02738-opt-6b5d87ea",
+      "src": "../Media/Portfolio/Foto/foto-dsc02738-opt-6b5d87ea.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02756-opt-06d94d23",
+      "src": "../Media/Portfolio/Foto/foto-dsc02756-opt-06d94d23.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02766-opt-bd8f8b9d",
+      "src": "../Media/Portfolio/Foto/foto-dsc02766-opt-bd8f8b9d.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02776-opt-998735fa",
+      "src": "../Media/Portfolio/Foto/foto-dsc02776-opt-998735fa.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02789-edit-opt-51d6b0d4",
+      "src": "../Media/Portfolio/Foto/foto-dsc02789-edit-opt-51d6b0d4.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02792-edit-opt-7741bdc6",
+      "src": "../Media/Portfolio/Foto/foto-dsc02792-edit-opt-7741bdc6.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc02698-edit-opt-89869c93",
+      "src": "../Media/Portfolio/Foto/foto-dsc02698-edit-opt-89869c93.webp",
+      "projectId": "project-seven-023065be",
+      "categoryIds": [
+        "moda",
+        "conceptual"
       ],
       "description": "",
       "alt": "",
