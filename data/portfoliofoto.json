@@ -15,6 +15,30 @@
     {
       "id": "editorial",
       "label": "Editorial"
+    },
+    {
+      "id": "retrato",
+      "label": "Retrato"
+    },
+    {
+      "id": "conceptual",
+      "label": "Conceptual"
+    },
+    {
+      "id": "behind-the-scenes",
+      "label": "Behind the scenes"
+    },
+    {
+      "id": "evento",
+      "label": "Evento"
+    },
+    {
+      "id": "street",
+      "label": "Street"
+    },
+    {
+      "id": "beauty-makeup",
+      "label": "Beauty/Makeup"
     }
   ],
   "projects": [
@@ -33,11 +57,46 @@
       "coverPhotoId": "foto-47-5477e7e6"
     },
     {
-      "id": "project-regina-milla-heaven-333-997977e9",
-      "title": "Regina Milla - HEAVEN 333",
-      "description": "Shoot para la marca de joyería HEAVEN 333, con Regina Milla como modelo.",
+      "id": "project-heaven-333-regina-milla-35525d4e",
+      "title": "HEAVEN 333 | Regina Milla",
+      "description": "Shoot para la marca de joyería HEAVEN 333, con Regina Milla como modelo. Aunque por temas del estudio se contaba con una sola luz, estoy bastante contento con los resultados.",
       "year": 2025,
-      "coverPhotoId": "foto-56-65107b96"
+      "coverPhotoId": "foto-img-9942-opt-758f5895"
+    },
+    {
+      "id": "project-killing-zkr-e9ecc109",
+      "title": "Killing ZKR",
+      "description": "En medio del caótico rodaje de los videoclips para el EP \"Missing\", tomé estas fotos que tanto a mi como a \"Killing\" nos gustaron bastante.",
+      "year": 2025,
+      "coverPhotoId": "foto-img-9875-opt-304370b7"
+    },
+    {
+      "id": "project-asi-se-siente-2b3cefec",
+      "title": "Así Se Siente",
+      "description": "Terminando el rodaje de Así Se Siente, se tomaron algunas fotos casuales para promocionarlo, yo tomé estas pocas.",
+      "year": 2025,
+      "coverPhotoId": "foto-img-9900-opt-cd7c665e"
+    },
+    {
+      "id": "project-dreamfields-8ae3df95",
+      "title": "Dreamfields",
+      "description": "Algunas fotos de Viko, Regina Pergutz, y otras cositas del festival de Dreamfields",
+      "year": 2025,
+      "coverPhotoId": "foto-img-9577-opt-673ec966"
+    },
+    {
+      "id": "project-fashion-cup-a1c3137e",
+      "title": "Fashion Cup",
+      "description": "Fotos con @anni3_rock durante el rodaje de Fashion Cup.",
+      "year": 2026,
+      "coverPhotoId": "foto-dsc07558-opt-e8d0c7af"
+    },
+    {
+      "id": "project-lugares-c08ad951",
+      "title": "Lugares",
+      "description": "Esto no es un proyecto en particular, es un popurrí de fotos casuales, de paisaje, de street, de gente...",
+      "year": 2026,
+      "coverPhotoId": "foto-img-6100-edit-opt-904c6620"
     }
   ],
   "photos": [
@@ -163,9 +222,9 @@
       "featured": false
     },
     {
-      "id": "foto-53-39beba3b",
-      "src": "../Media/Portfolio/Foto/foto-53-39beba3b.webp",
-      "projectId": "project-regina-milla-heaven-333-997977e9",
+      "id": "foto-img-9919-edit-opt-1d3699b4",
+      "src": "../Media/Portfolio/Foto/foto-img-9919-edit-opt-1d3699b4.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
       "categoryIds": [
         "producto",
         "editorial"
@@ -175,12 +234,1371 @@
       "featured": false
     },
     {
-      "id": "foto-56-65107b96",
-      "src": "../Media/Portfolio/Foto/foto-56-65107b96.webp",
-      "projectId": "project-regina-milla-heaven-333-997977e9",
+      "id": "foto-img-9932-enhanced-nr-opt-fd1f60da",
+      "src": "../Media/Portfolio/Foto/foto-img-9932-enhanced-nr-opt-fd1f60da.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
       "categoryIds": [
         "producto",
         "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9942-opt-758f5895",
+      "src": "../Media/Portfolio/Foto/foto-img-9942-opt-758f5895.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9965-opt-ad50780d",
+      "src": "../Media/Portfolio/Foto/foto-img-9965-opt-ad50780d.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9967-opt-71daac01",
+      "src": "../Media/Portfolio/Foto/foto-img-9967-opt-71daac01.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9975-opt-39dec3ff",
+      "src": "../Media/Portfolio/Foto/foto-img-9975-opt-39dec3ff.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9976-opt-15adaa24",
+      "src": "../Media/Portfolio/Foto/foto-img-9976-opt-15adaa24.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9544-enhanced-nr-opt-9384d922",
+      "src": "../Media/Portfolio/Foto/foto-img-9544-enhanced-nr-opt-9384d922.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9553-enhanced-nr-opt-7543b6f6",
+      "src": "../Media/Portfolio/Foto/foto-img-9553-enhanced-nr-opt-7543b6f6.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9559-opt-471f1975",
+      "src": "../Media/Portfolio/Foto/foto-img-9559-opt-471f1975.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9575-enhanced-nr-opt-9a34bb92",
+      "src": "../Media/Portfolio/Foto/foto-img-9575-enhanced-nr-opt-9a34bb92.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9576-opt-2b0166c9",
+      "src": "../Media/Portfolio/Foto/foto-img-9576-opt-2b0166c9.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9579-edit-2-opt-0d3e70f0",
+      "src": "../Media/Portfolio/Foto/foto-img-9579-edit-2-opt-0d3e70f0.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9585-edit-opt-04539ab6",
+      "src": "../Media/Portfolio/Foto/foto-img-9585-edit-opt-04539ab6.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9592-enhanced-nr-opt-17c12357",
+      "src": "../Media/Portfolio/Foto/foto-img-9592-enhanced-nr-opt-17c12357.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9596-enhanced-nr-2-opt-44d7a3ab",
+      "src": "../Media/Portfolio/Foto/foto-img-9596-enhanced-nr-2-opt-44d7a3ab.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9597-enhanced-nr-opt-2a53964c",
+      "src": "../Media/Portfolio/Foto/foto-img-9597-enhanced-nr-opt-2a53964c.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9601-enhanced-nr-opt-92de8def",
+      "src": "../Media/Portfolio/Foto/foto-img-9601-enhanced-nr-opt-92de8def.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9614-opt-34645f27",
+      "src": "../Media/Portfolio/Foto/foto-img-9614-opt-34645f27.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9620-enhanced-nr-edit-opt-e0f6b129",
+      "src": "../Media/Portfolio/Foto/foto-img-9620-enhanced-nr-edit-opt-e0f6b129.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9637-opt-a1f13d03",
+      "src": "../Media/Portfolio/Foto/foto-img-9637-opt-a1f13d03.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9644-enhanced-nr-opt-22797d86",
+      "src": "../Media/Portfolio/Foto/foto-img-9644-enhanced-nr-opt-22797d86.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9645-opt-d3541a69",
+      "src": "../Media/Portfolio/Foto/foto-img-9645-opt-d3541a69.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9649-edit-edit-opt-7dc7a121",
+      "src": "../Media/Portfolio/Foto/foto-img-9649-edit-edit-opt-7dc7a121.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9658-opt-960b61b0",
+      "src": "../Media/Portfolio/Foto/foto-img-9658-opt-960b61b0.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9662-enhanced-nr-edit-opt-b8b1c06d",
+      "src": "../Media/Portfolio/Foto/foto-img-9662-enhanced-nr-edit-opt-b8b1c06d.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9678-enhanced-nr-opt-353d0174",
+      "src": "../Media/Portfolio/Foto/foto-img-9678-enhanced-nr-opt-353d0174.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9720-enhanced-nr-opt-a85d22a6",
+      "src": "../Media/Portfolio/Foto/foto-img-9720-enhanced-nr-opt-a85d22a6.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9724-enhanced-nr-opt-37ecfb5a",
+      "src": "../Media/Portfolio/Foto/foto-img-9724-enhanced-nr-opt-37ecfb5a.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9728-enhanced-nr-opt-4cd4c692",
+      "src": "../Media/Portfolio/Foto/foto-img-9728-enhanced-nr-opt-4cd4c692.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9733-enhanced-nr-opt-44b620b9",
+      "src": "../Media/Portfolio/Foto/foto-img-9733-enhanced-nr-opt-44b620b9.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9737-opt-147cde2d",
+      "src": "../Media/Portfolio/Foto/foto-img-9737-opt-147cde2d.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9767-opt-3488f23d",
+      "src": "../Media/Portfolio/Foto/foto-img-9767-opt-3488f23d.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9770-enhanced-nr-edit-opt-41601048",
+      "src": "../Media/Portfolio/Foto/foto-img-9770-enhanced-nr-edit-opt-41601048.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9774-enhanced-nr-opt-1ce68c5d",
+      "src": "../Media/Portfolio/Foto/foto-img-9774-enhanced-nr-opt-1ce68c5d.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9780-enhanced-nr-edit-opt-7099981c",
+      "src": "../Media/Portfolio/Foto/foto-img-9780-enhanced-nr-edit-opt-7099981c.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9786-enhanced-nr-opt-a067dfa6",
+      "src": "../Media/Portfolio/Foto/foto-img-9786-enhanced-nr-opt-a067dfa6.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9795-opt-d2cbd654",
+      "src": "../Media/Portfolio/Foto/foto-img-9795-opt-d2cbd654.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9801-opt-1d7f6155",
+      "src": "../Media/Portfolio/Foto/foto-img-9801-opt-1d7f6155.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9838-enhanced-nr-opt-59771e2d",
+      "src": "../Media/Portfolio/Foto/foto-img-9838-enhanced-nr-opt-59771e2d.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9839-enhanced-nr-edit-opt-3eab5b57",
+      "src": "../Media/Portfolio/Foto/foto-img-9839-enhanced-nr-edit-opt-3eab5b57.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9860-enhanced-nr-edit-opt-7ebaf1b5",
+      "src": "../Media/Portfolio/Foto/foto-img-9860-enhanced-nr-edit-opt-7ebaf1b5.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9861-opt-906b90c6",
+      "src": "../Media/Portfolio/Foto/foto-img-9861-opt-906b90c6.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9861-edit-opt-2cee9431",
+      "src": "../Media/Portfolio/Foto/foto-img-9861-edit-opt-2cee9431.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9865-opt-d2190a36",
+      "src": "../Media/Portfolio/Foto/foto-img-9865-opt-d2190a36.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9874-opt-bf176950",
+      "src": "../Media/Portfolio/Foto/foto-img-9874-opt-bf176950.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9881-opt-a86d8c3a",
+      "src": "../Media/Portfolio/Foto/foto-img-9881-opt-a86d8c3a.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9885-opt-1-7c6016e4",
+      "src": "../Media/Portfolio/Foto/foto-img-9885-opt-1-7c6016e4.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9899-enhanced-nr-opt-2ad844eb",
+      "src": "../Media/Portfolio/Foto/foto-img-9899-enhanced-nr-opt-2ad844eb.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9904-opt-ef1e3cbf",
+      "src": "../Media/Portfolio/Foto/foto-img-9904-opt-ef1e3cbf.webp",
+      "projectId": "project-heaven-333-regina-milla-35525d4e",
+      "categoryIds": [
+        "producto",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9875-opt-304370b7",
+      "src": "../Media/Portfolio/Foto/foto-img-9875-opt-304370b7.webp",
+      "projectId": "project-killing-zkr-e9ecc109",
+      "categoryIds": [
+        "retrato",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9877-opt-3c9ef5b5",
+      "src": "../Media/Portfolio/Foto/foto-img-9877-opt-3c9ef5b5.webp",
+      "projectId": "project-killing-zkr-e9ecc109",
+      "categoryIds": [
+        "retrato",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9878-opt-9eea354f",
+      "src": "../Media/Portfolio/Foto/foto-img-9878-opt-9eea354f.webp",
+      "projectId": "project-killing-zkr-e9ecc109",
+      "categoryIds": [
+        "retrato",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9862-opt-b96fc960",
+      "src": "../Media/Portfolio/Foto/foto-img-9862-opt-b96fc960.webp",
+      "projectId": "project-killing-zkr-e9ecc109",
+      "categoryIds": [
+        "retrato",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9863-opt-e9b64b7e",
+      "src": "../Media/Portfolio/Foto/foto-img-9863-opt-e9b64b7e.webp",
+      "projectId": "project-killing-zkr-e9ecc109",
+      "categoryIds": [
+        "retrato",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9867-opt-32bf4fce",
+      "src": "../Media/Portfolio/Foto/foto-img-9867-opt-32bf4fce.webp",
+      "projectId": "project-killing-zkr-e9ecc109",
+      "categoryIds": [
+        "retrato",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9870-opt-0d2b80db",
+      "src": "../Media/Portfolio/Foto/foto-img-9870-opt-0d2b80db.webp",
+      "projectId": "project-killing-zkr-e9ecc109",
+      "categoryIds": [
+        "retrato",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9887-edit-opt-1732162b",
+      "src": "../Media/Portfolio/Foto/foto-img-9887-edit-opt-1732162b.webp",
+      "projectId": "project-asi-se-siente-2b3cefec",
+      "categoryIds": [
+        "retrato",
+        "conceptual",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9896-opt-32e93a7e",
+      "src": "../Media/Portfolio/Foto/foto-img-9896-opt-32e93a7e.webp",
+      "projectId": "project-asi-se-siente-2b3cefec",
+      "categoryIds": [
+        "retrato",
+        "conceptual",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9896-2-opt-9d0cb323",
+      "src": "../Media/Portfolio/Foto/foto-img-9896-2-opt-9d0cb323.webp",
+      "projectId": "project-asi-se-siente-2b3cefec",
+      "categoryIds": [
+        "retrato",
+        "conceptual",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9897-opt-72d0a559",
+      "src": "../Media/Portfolio/Foto/foto-img-9897-opt-72d0a559.webp",
+      "projectId": "project-asi-se-siente-2b3cefec",
+      "categoryIds": [
+        "retrato",
+        "conceptual",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9900-opt-cd7c665e",
+      "src": "../Media/Portfolio/Foto/foto-img-9900-opt-cd7c665e.webp",
+      "projectId": "project-asi-se-siente-2b3cefec",
+      "categoryIds": [
+        "retrato",
+        "conceptual",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9885-opt-5bddd861",
+      "src": "../Media/Portfolio/Foto/foto-img-9885-opt-5bddd861.webp",
+      "projectId": "project-asi-se-siente-2b3cefec",
+      "categoryIds": [
+        "retrato",
+        "conceptual",
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9577-opt-673ec966",
+      "src": "../Media/Portfolio/Foto/foto-img-9577-opt-673ec966.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9600-opt-4c839507",
+      "src": "../Media/Portfolio/Foto/foto-img-9600-opt-4c839507.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9631-opt-a7ef94ae",
+      "src": "../Media/Portfolio/Foto/foto-img-9631-opt-a7ef94ae.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9634-opt-317dafed",
+      "src": "../Media/Portfolio/Foto/foto-img-9634-opt-317dafed.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento",
+        "street"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9647-opt-89086e0b",
+      "src": "../Media/Portfolio/Foto/foto-img-9647-opt-89086e0b.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9648-opt-30247a7f",
+      "src": "../Media/Portfolio/Foto/foto-img-9648-opt-30247a7f.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9664-opt-3cd4d53b",
+      "src": "../Media/Portfolio/Foto/foto-img-9664-opt-3cd4d53b.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9666-opt-a743c6ec",
+      "src": "../Media/Portfolio/Foto/foto-img-9666-opt-a743c6ec.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9679-opt-ac978f02",
+      "src": "../Media/Portfolio/Foto/foto-img-9679-opt-ac978f02.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9759-opt-a3244671",
+      "src": "../Media/Portfolio/Foto/foto-img-9759-opt-a3244671.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9543-opt-2bb0fdef",
+      "src": "../Media/Portfolio/Foto/foto-img-9543-opt-2bb0fdef.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-9556-opt-d1ce98e4",
+      "src": "../Media/Portfolio/Foto/foto-img-9556-opt-d1ce98e4.webp",
+      "projectId": "project-dreamfields-8ae3df95",
+      "categoryIds": [
+        "evento"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07289-opt-62f0795d",
+      "src": "../Media/Portfolio/Foto/foto-dsc07289-opt-62f0795d.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07292-opt-50552c25",
+      "src": "../Media/Portfolio/Foto/foto-dsc07292-opt-50552c25.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07298-edit-opt-c4ecd142",
+      "src": "../Media/Portfolio/Foto/foto-dsc07298-edit-opt-c4ecd142.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07310-opt-1b4b166a",
+      "src": "../Media/Portfolio/Foto/foto-dsc07310-opt-1b4b166a.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07318-opt-6df08440",
+      "src": "../Media/Portfolio/Foto/foto-dsc07318-opt-6df08440.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07331-opt-840d10c0",
+      "src": "../Media/Portfolio/Foto/foto-dsc07331-opt-840d10c0.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07359-opt-944b9670",
+      "src": "../Media/Portfolio/Foto/foto-dsc07359-opt-944b9670.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07370-edit-opt-c0f02e41",
+      "src": "../Media/Portfolio/Foto/foto-dsc07370-edit-opt-c0f02e41.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07373-opt-a3e3dbbf",
+      "src": "../Media/Portfolio/Foto/foto-dsc07373-opt-a3e3dbbf.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07384-opt-ef6b3992",
+      "src": "../Media/Portfolio/Foto/foto-dsc07384-opt-ef6b3992.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07388-opt-d7a7a422",
+      "src": "../Media/Portfolio/Foto/foto-dsc07388-opt-d7a7a422.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07398-opt-94b72184",
+      "src": "../Media/Portfolio/Foto/foto-dsc07398-opt-94b72184.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda",
+        "beauty-makeup"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07417-opt-857d2dd0",
+      "src": "../Media/Portfolio/Foto/foto-dsc07417-opt-857d2dd0.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07418-opt-eb8ab39d",
+      "src": "../Media/Portfolio/Foto/foto-dsc07418-opt-eb8ab39d.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07437-opt-fdc5456b",
+      "src": "../Media/Portfolio/Foto/foto-dsc07437-opt-fdc5456b.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07445-opt-6ae706e5",
+      "src": "../Media/Portfolio/Foto/foto-dsc07445-opt-6ae706e5.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07449-opt-84d24dbc",
+      "src": "../Media/Portfolio/Foto/foto-dsc07449-opt-84d24dbc.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07455-opt-779b3629",
+      "src": "../Media/Portfolio/Foto/foto-dsc07455-opt-779b3629.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07466-opt-f34162f5",
+      "src": "../Media/Portfolio/Foto/foto-dsc07466-opt-f34162f5.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07467-opt-f30f3721",
+      "src": "../Media/Portfolio/Foto/foto-dsc07467-opt-f30f3721.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07500-opt-c1ca8556",
+      "src": "../Media/Portfolio/Foto/foto-dsc07500-opt-c1ca8556.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07506-opt-47e34229",
+      "src": "../Media/Portfolio/Foto/foto-dsc07506-opt-47e34229.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda",
+        "conceptual",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07512-opt-6ffdf3ab",
+      "src": "../Media/Portfolio/Foto/foto-dsc07512-opt-6ffdf3ab.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "editorial",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07519-opt-5bb906bd",
+      "src": "../Media/Portfolio/Foto/foto-dsc07519-opt-5bb906bd.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "conceptual",
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07526-opt-219ce3fd",
+      "src": "../Media/Portfolio/Foto/foto-dsc07526-opt-219ce3fd.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "editorial",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07533-opt-a92aff12",
+      "src": "../Media/Portfolio/Foto/foto-dsc07533-opt-a92aff12.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07536-opt-a1c7b0ad",
+      "src": "../Media/Portfolio/Foto/foto-dsc07536-opt-a1c7b0ad.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07537-opt-f2f5b7b0",
+      "src": "../Media/Portfolio/Foto/foto-dsc07537-opt-f2f5b7b0.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07554-opt-4a30a7d1",
+      "src": "../Media/Portfolio/Foto/foto-dsc07554-opt-4a30a7d1.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07558-opt-e8d0c7af",
+      "src": "../Media/Portfolio/Foto/foto-dsc07558-opt-e8d0c7af.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "conceptual",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07561-opt-866feeab",
+      "src": "../Media/Portfolio/Foto/foto-dsc07561-opt-866feeab.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07213-opt-d3faf13c",
+      "src": "../Media/Portfolio/Foto/foto-dsc07213-opt-d3faf13c.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07236-opt-5aabfdcc",
+      "src": "../Media/Portfolio/Foto/foto-dsc07236-opt-5aabfdcc.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07251-opt-6b3b5c9c",
+      "src": "../Media/Portfolio/Foto/foto-dsc07251-opt-6b3b5c9c.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07255-opt-ba24e9e7",
+      "src": "../Media/Portfolio/Foto/foto-dsc07255-opt-ba24e9e7.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07260-opt-a4c961e5",
+      "src": "../Media/Portfolio/Foto/foto-dsc07260-opt-a4c961e5.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "beauty-makeup",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07263-opt-2ab32fc6",
+      "src": "../Media/Portfolio/Foto/foto-dsc07263-opt-2ab32fc6.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07268-opt-7c7a1a3b",
+      "src": "../Media/Portfolio/Foto/foto-dsc07268-opt-7c7a1a3b.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "conceptual",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-dsc07278-opt-a5e6c50e",
+      "src": "../Media/Portfolio/Foto/foto-dsc07278-opt-a5e6c50e.webp",
+      "projectId": "project-fashion-cup-a1c3137e",
+      "categoryIds": [
+        "retrato",
+        "beauty-makeup",
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false
+    },
+    {
+      "id": "foto-img-6100-edit-opt-904c6620",
+      "src": "../Media/Portfolio/Foto/foto-img-6100-edit-opt-904c6620.webp",
+      "projectId": "project-lugares-c08ad951",
+      "categoryIds": [
+        "paisaje"
       ],
       "description": "",
       "alt": "",

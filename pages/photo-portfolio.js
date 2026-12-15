@@ -44,6 +44,28 @@ const categoryIconShapes = {
     { tagName: "path", attributes: { d: "M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2V4Z" } },
     { tagName: "path", attributes: { d: "M8 8h6M8 12h6M8 16h6" } },
   ],
+  retrato: [
+    { tagName: "rect", attributes: { x: "4", y: "3", width: "16", height: "18", rx: "2" } },
+    { tagName: "circle", attributes: { cx: "12", cy: "9.5", r: "2.5" } },
+    { tagName: "path", attributes: { d: "M7.5 18a4.5 4.5 0 0 1 9 0" } },
+  ],
+  conceptual: [
+    { tagName: "path", attributes: { d: "M9 18h6M10 21h4" } },
+    { tagName: "path", attributes: { d: "M12 3a6 6 0 0 0-3.8 10.6c.6.5 1.1 1.4 1.3 2.4h5c.2-1 .7-1.9 1.3-2.4A6 6 0 0 0 12 3Z" } },
+  ],
+  "behind-the-scenes": [
+    { tagName: "path", attributes: { d: "M4 11h16v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8Z" } },
+    { tagName: "path", attributes: { d: "M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" } },
+    { tagName: "path", attributes: { d: "m8 5 2 6M14 5l2 6" } },
+  ],
+  evento: [
+    { tagName: "path", attributes: { d: "M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8Z" } },
+    { tagName: "path", attributes: { d: "M13 6v2M13 11v2M13 16v2" } },
+  ],
+  street: [
+    { tagName: "path", attributes: { d: "M4 20 8 4M20 20 16 4" } },
+    { tagName: "path", attributes: { d: "M12 5v2.5M12 11v3M12 17.5V20" } },
+  ],
 };
 
 let portfolio;
@@ -57,6 +79,8 @@ let lightboxIndex = -1;
 let lightboxSlideAnimation;
 let lightboxEntranceAnimation;
 let lightboxEntranceTimer;
+let pinboardResizeObserver;
+let pinboardLayoutFrame = 0;
 const viewStates = {
   projects: { scrollY: 0, projectId: null },
   categories: { scrollY: 0, categoryId: null },
@@ -171,7 +195,7 @@ function createCategoryIcon(categoryId) {
 
   const shapes = Object.prototype.hasOwnProperty.call(categoryIconShapes, categoryId)
     ? categoryIconShapes[categoryId]
-    : categoryIconShapes.todas;
+    : categoryIconShapes.tag;
   shapes.forEach(({ tagName, attributes }) => {
     const shape = document.createElementNS(svgNamespace, tagName);
     Object.entries(attributes).forEach(([name, value]) => shape.setAttribute(name, value));
@@ -385,11 +409,20 @@ function moveLightboxPhoto(direction) {
   showLightboxPhoto(nextIndex, direction);
 }
 
+function disconnectLayoutObservers() {
+  if (pinboardResizeObserver) {
+    pinboardResizeObserver.disconnect();
+    pinboardResizeObserver = null;
+  }
+}
+
 function showEmptyState(message) {
+  disconnectLayoutObservers();
   results.replaceChildren(createElement("p", "photo-empty-state", message));
 }
 
 function renderProjectGallery(project) {
+  disconnectLayoutObservers();
   const projectPhotos = portfolio.photos.filter((photo) => photo.projectId === project.id);
   const heading = createElement("div", "photo-section-heading");
   const backButton = createElement("button", "photo-back-button");
@@ -464,29 +497,335 @@ function animateProjectGallery(gallery, previewRects) {
   });
 }
 
+function hashSeed(text) {
+  let hash = 2166136261;
+  for (let index = 0; index < text.length; index += 1) {
+    hash ^= text.charCodeAt(index);
+    hash = Math.imul(hash, 16777619);
+  }
+  return hash >>> 0;
+}
+
+function createSeededRandom(seed) {
+  let state = seed >>> 0;
+  return () => {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let value = Math.imul(state ^ (state >>> 15), 1 | state);
+    value ^= value + Math.imul(value ^ (value >>> 7), 61 | value);
+    return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function createCardPinboardStyle(project, index) {
+  const rand = createSeededRandom(hashSeed(`${project.id}-${index}`));
+  const tiltDirection = index % 2 === 0 ? -1 : 1;
+  const cardRotation = tiltDirection * (1.8 + rand() * 3.8);
+  const cardScale = 0.91 + rand() * 0.16;
+  const pinOffset = (rand() - 0.5) * 6;
+  const fanFlip = rand() > 0.5 ? 1 : -1;
+
+  return {
+    cardRotation,
+    cardScale,
+    pinOffset,
+    photos: [
+      {
+        dx: (rand() - 0.5) * 2.5,
+        dy: (rand() - 0.5) * 2,
+        rotate: (rand() - 0.5) * 4.2,
+      },
+      {
+        dx: fanFlip * (4.5 + rand() * 3.5),
+        dy: (rand() - 0.5) * 3,
+        rotate: fanFlip * (5.5 + rand() * 5.5),
+      },
+      {
+        dx: -fanFlip * (4.5 + rand() * 3.5),
+        dy: (rand() - 0.5) * 3,
+        rotate: -fanFlip * (5.5 + rand() * 5.5),
+      },
+    ],
+    jitterX: rand() - 0.5,
+    jitterY: rand() - 0.5,
+  };
+}
+
+function layoutProjectPinboard(board) {
+  if (!board || !board.isConnected) {
+    return;
+  }
+
+  const cards = Array.from(board.querySelectorAll(".photo-project-card"));
+  if (cards.length === 0) {
+    board.style.removeProperty("height");
+    return;
+  }
+
+  const boardWidth = board.clientWidth;
+  if (boardWidth <= 0) {
+    return;
+  }
+
+  const isCompact = boardWidth < 560;
+  const isMedium = boardWidth >= 560 && boardWidth < 860;
+  const padX = isCompact ? 6 : 20;
+  const topPad = isCompact ? 10 : 18;
+  const bottomPad = isCompact ? 20 : 30;
+  const usableWidth = Math.max(boardWidth - padX * 2, 160);
+  const bandWidth = isCompact
+    ? usableWidth
+    : isMedium
+      ? Math.min(usableWidth, 640)
+      : Math.min(usableWidth, 860);
+  const bandLeft = (boardWidth - bandWidth) / 2;
+
+  const gapX = isCompact ? 10 : isMedium ? 12 : 14;
+  const gapY = isCompact ? 12 : isMedium ? 14 : 15;
+
+  const baseCardWidth = isCompact
+    ? Math.min(Math.max((bandWidth - gapX) * 0.45, 118), 152)
+    : isMedium
+      ? Math.min(Math.max(bandWidth * 0.295, 162), 196)
+      : Math.min(Math.max(bandWidth * 0.245, 185), 218);
+
+  const items = cards.map((card, index) => {
+    const scale = Number(card.dataset.pinScale) || 1;
+    const maxCompactWidth = Math.max((bandWidth - gapX) * 0.475, 112);
+    const width = isCompact
+      ? Math.min(baseCardWidth * (0.95 + (scale - 0.91) * 0.45), maxCompactWidth)
+      : baseCardWidth * scale;
+    card.style.width = `${width.toFixed(1)}px`;
+    return {
+      card,
+      index,
+      width,
+      height: 0,
+      x: 0,
+      y: 0,
+      jitterX: Number(card.dataset.pinJitterX) || 0,
+      jitterY: Number(card.dataset.pinJitterY) || 0,
+    };
+  });
+
+  // Measure rendered heights after setting widths
+  items.forEach((item) => {
+    item.height = Math.max(item.card.offsetHeight, item.width * 0.72);
+  });
+
+  const avgHeight = items.reduce((sum, item) => sum + item.height, 0) / items.length;
+  const stepY = isCompact
+    ? avgHeight * 0.52
+    : isMedium
+      ? avgHeight * 0.36
+      : avgHeight * 0.27;
+
+  // Place cards using a non-columnar golden-ratio horizontal weave + organic jitter
+  const goldenRatio = 0.61803398875;
+  const phaseOffset = 0.14;
+  items.forEach((item, index) => {
+    const maxCardX = Math.max(bandWidth - item.width, 0);
+    let normX;
+    if (isCompact) {
+      const side = index % 2 === 0 ? 0.04 : 0.96;
+      normX = side + item.jitterX * 0.14;
+    } else {
+      const goldenX = (phaseOffset + index * goldenRatio) % 1;
+      normX = 0.03 + goldenX * 0.94 + item.jitterX * 0.1;
+    }
+    normX = Math.min(Math.max(normX, 0), 1);
+
+    item.x = bandLeft + normX * maxCardX;
+    item.y = topPad + index * stepY + item.jitterY * (isCompact ? 16 : 36);
+    if (item.y < topPad) {
+      item.y = topPad;
+    }
+  });
+
+  // Deterministic relaxation to prevent overlap and avoid flat horizontal rows
+  const bandRight = bandLeft + bandWidth;
+  const iterations = 48;
+  for (let iteration = 0; iteration < iterations; iteration += 1) {
+    let moved = false;
+    for (let firstIndex = 0; firstIndex < items.length; firstIndex += 1) {
+      const first = items[firstIndex];
+      for (let secondIndex = firstIndex + 1; secondIndex < items.length; secondIndex += 1) {
+        const second = items[secondIndex];
+        const firstCenterX = first.x + first.width / 2;
+        const firstCenterY = first.y + first.height / 2;
+        const secondCenterX = second.x + second.width / 2;
+        const secondCenterY = second.y + second.height / 2;
+
+        const minDistX = (first.width + second.width) / 2 + gapX;
+        const minDistY = (first.height + second.height) / 2 + gapY;
+        const deltaX = secondCenterX - firstCenterX;
+        const deltaY = secondCenterY - firstCenterY;
+        const overlapX = minDistX - Math.abs(deltaX);
+        const overlapY = minDistY - Math.abs(deltaY);
+
+        if (overlapX > 0 && overlapY > 0) {
+          moved = true;
+          const maxFirstX = Math.max(bandLeft, bandRight - first.width);
+          const maxSecondX = Math.max(bandLeft, bandRight - second.width);
+          const canSeparateHorizontally = iteration < 28 && overlapX < overlapY * 1.15;
+
+          if (canSeparateHorizontally) {
+            const directionX = deltaX >= 0 ? 1 : -1;
+            const shiftX = overlapX * 0.54;
+            const prevFirstX = first.x;
+            const prevSecondX = second.x;
+            first.x = Math.min(Math.max(first.x - directionX * shiftX, bandLeft), maxFirstX);
+            second.x = Math.min(Math.max(second.x + directionX * shiftX, bandLeft), maxSecondX);
+
+            // If band clamping prevented sufficient horizontal clearance, separate vertically
+            const actualGainX = Math.abs(first.x - prevFirstX) + Math.abs(second.x - prevSecondX);
+            if (actualGainX < overlapX * 0.6) {
+              const directionY = deltaY >= 0 ? 1 : -1;
+              const shiftY = overlapY * 0.58;
+              first.y = Math.max(topPad, first.y - directionY * shiftY * 0.25);
+              second.y = Math.max(topPad, second.y + directionY * shiftY * 0.75);
+            }
+          } else {
+            const directionY = deltaY >= 0 ? 1 : -1;
+            const shiftY = overlapY * 0.58;
+            first.y = Math.max(topPad, first.y - directionY * shiftY * 0.25);
+            second.y = Math.max(topPad, second.y + directionY * shiftY * 0.75);
+          }
+        } else if (iteration < 20 && Math.abs(deltaY) < (isCompact ? 16 : 22) && Math.abs(deltaX) < minDistX * 1.65) {
+          // Gently break accidental row alignment between side-by-side cards
+          const targetStagger = isCompact ? 16 : 22;
+          const nudge = (targetStagger - Math.abs(deltaY)) * 0.35;
+          const nudgeDir = (secondIndex % 2 === 0 ? 1 : -1);
+          second.y = Math.max(topPad, second.y + nudge * nudgeDir);
+        }
+      }
+    }
+    if (!moved) {
+      break;
+    }
+  }
+
+  // Center the entire chaotic composition horizontally and normalize top padding
+  let minX = Infinity;
+  let maxX = -Infinity;
+  let minY = Infinity;
+  let maxY = -Infinity;
+  items.forEach((item) => {
+    minX = Math.min(minX, item.x);
+    maxX = Math.max(maxX, item.x + item.width);
+    minY = Math.min(minY, item.y);
+    maxY = Math.max(maxY, item.y + item.height);
+  });
+
+  const groupWidth = maxX - minX;
+  const centerShiftX = (boardWidth - groupWidth) / 2 - minX;
+  const shiftY = topPad - minY;
+
+  items.forEach((item) => {
+    const finalX = Math.min(
+      Math.max(item.x + centerShiftX, padX * 0.5),
+      Math.max(padX * 0.5, boardWidth - padX * 0.5 - item.width),
+    );
+    const finalY = item.y + shiftY;
+    item.card.style.left = `${finalX.toFixed(1)}px`;
+    item.card.style.top = `${finalY.toFixed(1)}px`;
+  });
+
+  board.style.height = `${Math.ceil(maxY - minY + topPad + bottomPad)}px`;
+  board.dataset.pinboardReady = "true";
+}
+
+function schedulePinboardLayout(board) {
+  if (pinboardLayoutFrame) {
+    cancelAnimationFrame(pinboardLayoutFrame);
+  }
+  pinboardLayoutFrame = requestAnimationFrame(() => {
+    pinboardLayoutFrame = 0;
+    layoutProjectPinboard(board);
+  });
+}
+
+function observePinboard(board) {
+  if (pinboardResizeObserver) {
+    pinboardResizeObserver.disconnect();
+    pinboardResizeObserver = null;
+  }
+
+  if (typeof ResizeObserver === "function") {
+    pinboardResizeObserver = new ResizeObserver(() => schedulePinboardLayout(board));
+    pinboardResizeObserver.observe(board);
+  }
+}
+
+function syncProjectStackAspect(stack, board) {
+  const images = Array.from(stack.querySelectorAll(".photo-project-card__image"));
+  const loaded = images.filter((image) => image.complete && image.naturalWidth > 0 && image.naturalHeight > 0);
+  if (loaded.length === 0) {
+    return;
+  }
+
+  const maxHeightRatio = Math.max(
+    ...loaded.map((image) => 0.9 / (image.naturalWidth / image.naturalHeight)),
+  );
+
+  if (maxHeightRatio < 0.82) {
+    const fittedHeightRatio = Math.min(Math.max(maxHeightRatio + 0.08, 0.54), 0.87);
+    const nextAspect = (1 / fittedHeightRatio).toFixed(3);
+    if (stack.style.aspectRatio !== nextAspect) {
+      stack.style.aspectRatio = nextAspect;
+      if (board && board.isConnected) {
+        schedulePinboardLayout(board);
+      }
+    }
+  } else if (stack.style.aspectRatio) {
+    stack.style.removeProperty("aspect-ratio");
+    if (board && board.isConnected) {
+      schedulePinboardLayout(board);
+    }
+  }
+}
+
 function renderProjectCards() {
+  disconnectLayoutObservers();
+
   if (portfolio.projects.length === 0) {
     showEmptyState("Pronto encontrarás aquí proyectos de fotografía.");
     return;
   }
 
-  const grid = createElement("div", "photo-project-grid");
-  portfolio.projects.forEach((project) => {
+  const grid = createElement("div", "photo-project-grid photo-project-board");
+  portfolio.projects.forEach((project, projectIndex) => {
     const card = createElement("button", "photo-project-card");
+    const pinStyle = createCardPinboardStyle(project, projectIndex);
     card.type = "button";
     card.setAttribute("aria-label", `${project.title}, ${project.year}. Ver proyecto.`);
+    card.dataset.pinScale = pinStyle.cardScale.toFixed(3);
+    card.dataset.pinJitterX = pinStyle.jitterX.toFixed(3);
+    card.dataset.pinJitterY = pinStyle.jitterY.toFixed(3);
+    card.style.setProperty("--card-rotation", `${pinStyle.cardRotation.toFixed(2)}deg`);
+    card.style.setProperty("--pin-offset", `${pinStyle.pinOffset.toFixed(1)}px`);
+
+    const pin = createElement("span", "photo-project-card__pin");
+    pin.setAttribute("aria-hidden", "true");
 
     const stack = createElement("span", "photo-project-card__stack");
+    const onPreviewLoad = () => syncProjectStackAspect(stack, grid);
     projectPreviewPhotos(project).forEach((photo, index) => {
       const image = createElement("img", "photo-project-card__image");
-      image.src = photoUrl(photo);
+      const photoOffset = pinStyle.photos[index] || pinStyle.photos[0];
       image.alt = "";
       image.loading = "lazy";
       image.decoding = "async";
       image.dataset.stackIndex = String(index);
       image.dataset.photoId = photo.id;
+      image.style.setProperty("--stack-dx", `${photoOffset.dx.toFixed(1)}%`);
+      image.style.setProperty("--stack-dy", `${photoOffset.dy.toFixed(1)}%`);
+      image.style.setProperty("--stack-rotate", `${photoOffset.rotate.toFixed(2)}deg`);
+      image.addEventListener("load", onPreviewLoad, { once: true });
+      image.src = photoUrl(photo);
       stack.append(image);
     });
+    stack.append(pin);
+    syncProjectStackAspect(stack, grid);
 
     const copy = createElement("span", "photo-project-card__copy");
     copy.append(createElement("span", "photo-project-card__title", project.title));
@@ -510,6 +849,15 @@ function renderProjectCards() {
   });
 
   results.replaceChildren(grid);
+  layoutProjectPinboard(grid);
+  observePinboard(grid);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => {
+      if (grid.isConnected) {
+        schedulePinboardLayout(grid);
+      }
+    });
+  }
 }
 
 function createCategoryFilterButton(category, count, isAll, isMenuItem) {
@@ -557,6 +905,7 @@ function renderCategoryFilters() {
 }
 
 function renderCategoryGallery() {
+  disconnectLayoutObservers();
   const category = portfolio.categories.find((item) => item.id === activeCategoryId);
   const photos = activeCategoryId === null
     ? portfolio.photos
@@ -571,7 +920,11 @@ function renderCategoryGallery() {
 
   const title = category ? category.label : "Todas las fotografías";
   const heading = createElement("h2", "photo-section-title photo-section-title--category", title);
-  const gallery = createElement("div", "photo-gallery");
+  const gallery = createElement("div", "photo-gallery photo-gallery--category");
+  if (photos.length < 5) {
+    gallery.classList.add("photo-gallery--compact-count");
+    gallery.style.setProperty("--category-columns", String(photos.length));
+  }
   photos.forEach((photo) => gallery.append(createPhotoButton(photo, photos)));
   results.replaceChildren(heading, gallery);
 }
@@ -621,7 +974,13 @@ window.addEventListener("scroll", () => {
   viewStates[activeView].scrollY = window.scrollY;
   syncStickyControls();
 }, { passive: true });
-window.addEventListener("resize", syncStickyControls);
+window.addEventListener("resize", () => {
+  syncStickyControls();
+  const board = results.querySelector(".photo-project-board");
+  if (board) {
+    schedulePinboardLayout(board);
+  }
+});
 
 lightboxClose.addEventListener("click", () => lightbox.close());
 lightboxPrevious.addEventListener("click", () => moveLightboxPhoto(-1));
