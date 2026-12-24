@@ -86,6 +86,10 @@ let lightboxEntranceAnimation;
 let lightboxEntranceTimer;
 let pinboardResizeObserver;
 let pinboardLayoutFrame = 0;
+let galleryResizeObserver;
+let galleryImageObserver;
+let galleryLayoutFrame = 0;
+let galleryScrollUnlockCleanup = null;
 let deferredImageTimers = [];
 const viewStates = {
   projects: { scrollY: 0, projectId: null },
@@ -149,6 +153,12 @@ function validatePortfolio(data) {
       || typeof photo.featured !== "boolean"
     ) {
       throw new Error(`La fotografía "${photo.id}" tiene metadatos incompletos.`);
+    }
+    if (photo.width !== undefined && (!Number.isInteger(photo.width) || photo.width <= 0)) {
+      throw new Error(`La fotografía "${photo.id}" tiene un ancho inválido.`);
+    }
+    if (photo.height !== undefined && (!Number.isInteger(photo.height) || photo.height <= 0)) {
+      throw new Error(`La fotografía "${photo.id}" tiene un alto inválido.`);
     }
     const sourceUrl = new URL(photo.src, portfolioDataUrl);
     if (
@@ -272,7 +282,7 @@ function setActiveView(nextView) {
 
   if (portfolio) {
     renderCategoryFilters();
-    renderResults();
+    renderResults(nextState.scrollY);
     window.scrollTo(0, nextState.scrollY);
     requestAnimationFrame(syncStickyControls);
   }
@@ -310,17 +320,127 @@ function scheduleDeferredTask(callback, delayMs) {
   return timerId;
 }
 
-function estimateGalleryColumnCount(gallery) {
+function hasPhotoDimensions(photo) {
+  return Number.isInteger(photo.width) && photo.width > 0
+    && Number.isInteger(photo.height) && photo.height > 0;
+}
+
+function parseCssLengthToPx(value, fallbackPx) {
+  if (!value) {
+    return fallbackPx;
+  }
+  const trimmed = value.trim();
+  const numeric = Number.parseFloat(trimmed);
+  if (!Number.isFinite(numeric)) {
+    return fallbackPx;
+  }
+  if (trimmed.endsWith("rem")) {
+    const rootFontSize = Number.parseFloat(window.getComputedStyle(document.documentElement).fontSize) || 16;
+    return numeric * rootFontSize;
+  }
+  return numeric;
+}
+
+function calculateGalleryColumnCount(gallery, itemCount) {
   const styles = window.getComputedStyle(gallery);
-  const maxCols = Number.parseInt(styles.columnCount, 10) || 5;
-  const minColWidth = Number.parseFloat(styles.columnWidth) || 160;
-  const gap = Number.parseFloat(styles.columnGap) || 10;
+  const maxCols = Math.max(1, Number.parseInt(styles.getPropertyValue("--gallery-max-columns"), 10) || 5);
+  const minColWidth = parseCssLengthToPx(styles.getPropertyValue("--gallery-min-column-width"), 168);
+  const gap = parseCssLengthToPx(styles.columnGap || styles.getPropertyValue("--gallery-gap"), 11.2);
   const width = gallery.clientWidth;
-  if (width <= 0) {
-    return maxCols;
+
+  let cols = maxCols;
+  if (width > 0) {
+    cols = Math.max(1, Math.min(maxCols, Math.floor((width + gap) / (minColWidth + gap))));
   }
 
-  return Math.max(1, Math.min(maxCols, Math.floor((width + gap) / (minColWidth + gap))));
+  return Math.max(1, Math.min(cols, itemCount || 1));
+}
+
+function getEntryHeightRatio(entry) {
+  if (hasPhotoDimensions(entry.photo)) {
+    return entry.photo.height / entry.photo.width;
+  }
+  if (entry.image.naturalWidth > 0 && entry.image.naturalHeight > 0) {
+    return entry.image.naturalHeight / entry.image.naturalWidth;
+  }
+  return 1.25;
+}
+
+function layoutMasonryGallery(gallery, entries, force = false) {
+  if (!gallery || !gallery.isConnected || entries.length === 0) {
+    return false;
+  }
+
+  const colCount = calculateGalleryColumnCount(gallery, entries.length);
+  if (!force && Number(gallery.dataset.masonryColumns) === colCount) {
+    return false;
+  }
+
+  const styles = window.getComputedStyle(gallery);
+  const gapPx = parseCssLengthToPx(styles.columnGap || styles.getPropertyValue("--gallery-gap"), 11.2);
+  const rowGapPx = parseCssLengthToPx(styles.getPropertyValue("--gallery-row-gap"), gapPx);
+  const availableWidth = gallery.clientWidth > 0 ? gallery.clientWidth : 1000;
+  const colWidth = Math.max((availableWidth - gapPx * (colCount - 1)) / colCount, 100);
+
+  gallery.dataset.masonryColumns = String(colCount);
+  gallery.style.setProperty("--gallery-columns", String(colCount));
+
+  const columnElements = Array.from({ length: colCount }, () => createElement("div", "photo-gallery__column"));
+  const columnHeights = new Array(colCount).fill(0);
+
+  entries.forEach((entry) => {
+    let bestCol = 0;
+    for (let col = 1; col < colCount; col += 1) {
+      if (columnHeights[col] < columnHeights[bestCol]) {
+        bestCol = col;
+      }
+    }
+
+    const rowInCol = columnElements[bestCol].childElementCount;
+    entry.colIndex = bestCol;
+    entry.rowInCol = rowInCol;
+    entry.estimatedTop = columnHeights[bestCol];
+    entry.tile.dataset.masonryCol = String(bestCol);
+    entry.tile.dataset.masonryRow = String(rowInCol);
+
+    columnElements[bestCol].append(entry.tile);
+    columnHeights[bestCol] += colWidth * getEntryHeightRatio(entry) + rowGapPx;
+  });
+
+  gallery.replaceChildren(...columnElements);
+
+  if (galleryImageObserver) {
+    entries.forEach((entry) => {
+      if (!entry.image.getAttribute("src")) {
+        galleryImageObserver.unobserve(entry.tile);
+        galleryImageObserver.observe(entry.tile);
+      }
+    });
+  }
+
+  return true;
+}
+
+function scheduleMasonryRelayout(gallery, entries) {
+  if (galleryLayoutFrame) {
+    cancelAnimationFrame(galleryLayoutFrame);
+  }
+  galleryLayoutFrame = requestAnimationFrame(() => {
+    galleryLayoutFrame = 0;
+    layoutMasonryGallery(gallery, entries, false);
+  });
+}
+
+function observeMasonryGallery(gallery, entries) {
+  if (galleryResizeObserver) {
+    galleryResizeObserver.disconnect();
+    galleryResizeObserver = null;
+  }
+
+  if (typeof ResizeObserver === "function") {
+    galleryResizeObserver = new ResizeObserver(() => scheduleMasonryRelayout(gallery, entries));
+    galleryResizeObserver.observe(gallery);
+  }
 }
 
 function startPrioritizedGalleryLoad(gallery, entries, prioritizedIds = null) {
@@ -328,43 +448,44 @@ function startPrioritizedGalleryLoad(gallery, entries, prioritizedIds = null) {
     return;
   }
 
-  const cols = estimateGalleryColumnCount(gallery);
-  const itemsPerCol = Math.max(1, Math.ceil(entries.length / cols));
+  const viewportHeight = window.innerHeight || 900;
+  const entryByTile = new Map();
+  const highWave = [];
+  const deferredWave = [];
 
-  const ranked = entries.map((entry) => {
-    const rowInCol = entry.index % itemsPerCol;
-    const colIndex = Math.floor(entry.index / itemsPerCol);
+  entries.forEach((entry) => {
+    entryByTile.set(entry.tile, entry);
+    const rect = entry.tile.getBoundingClientRect();
     const isBoosted = Boolean(prioritizedIds && prioritizedIds.has(entry.photo.id));
-    return {
-      ...entry,
-      rowInCol,
-      colIndex,
-      isBoosted,
-    };
+    const isNearViewport = rect.bottom >= -200 && rect.top <= viewportHeight * 1.15;
+    if (isBoosted || isNearViewport) {
+      highWave.push({ entry, isBoosted, rectTop: rect.top });
+    } else {
+      deferredWave.push(entry);
+    }
   });
 
-  ranked.sort((first, second) => {
+  if (highWave.length === 0) {
+    const remaining = [];
+    deferredWave.forEach((entry) => {
+      if (entry.rowInCol <= 1) {
+        highWave.push({ entry, isBoosted: false, rectTop: entry.estimatedTop });
+      } else {
+        remaining.push(entry);
+      }
+    });
+    deferredWave.length = 0;
+    deferredWave.push(...remaining);
+  }
+
+  highWave.sort((first, second) => {
     if (first.isBoosted !== second.isBoosted) {
       return Number(second.isBoosted) - Number(first.isBoosted);
     }
-    if (first.rowInCol !== second.rowInCol) {
-      return first.rowInCol - second.rowInCol;
+    if (Math.abs(first.rectTop - second.rectTop) > 1) {
+      return first.rectTop - second.rectTop;
     }
-    return first.colIndex - second.colIndex;
-  });
-
-  const highWave = [];
-  const midWave = [];
-  const lowWave = [];
-
-  ranked.forEach((entry) => {
-    if (entry.isBoosted || entry.rowInCol <= 1) {
-      highWave.push(entry);
-    } else if (entry.rowInCol <= 3) {
-      midWave.push(entry);
-    } else {
-      lowWave.push(entry);
-    }
+    return first.entry.colIndex - second.entry.colIndex;
   });
 
   const assignEntry = (entry, loading, priority) => {
@@ -374,49 +495,120 @@ function startPrioritizedGalleryLoad(gallery, entries, prioritizedIds = null) {
     entry.image.loading = loading;
     setImageFetchPriority(entry.image, priority);
     entry.image.src = photoUrl(entry.photo);
+    if (entry.image.complete && entry.image.naturalWidth > 0) {
+      entry.tile.classList.remove("is-image-loading");
+    }
   };
 
-  let remainingHigh = highWave.length;
-  let midStarted = false;
-  let lowStarted = false;
-
-  const startLowWave = () => {
-    if (lowStarted || !gallery.isConnected) {
+  let observerStarted = false;
+  const startProgressiveObserver = () => {
+    if (observerStarted || !gallery.isConnected) {
       return;
     }
-    lowStarted = true;
-    lowWave.forEach((entry) => assignEntry(entry, "lazy", "low"));
-  };
+    observerStarted = true;
+    if (galleryScrollUnlockCleanup) {
+      galleryScrollUnlockCleanup();
+      galleryScrollUnlockCleanup = null;
+    }
 
-  const startMidWave = () => {
-    if (midStarted || !gallery.isConnected) {
+    if (deferredWave.length === 0) {
       return;
     }
-    midStarted = true;
-    midWave.forEach((entry) => assignEntry(entry, "eager", "auto"));
-    scheduleDeferredTask(startLowWave, 140);
+
+    if (typeof IntersectionObserver !== "function") {
+      deferredWave.forEach((entry) => assignEntry(entry, "lazy", "low"));
+      return;
+    }
+
+    if (galleryImageObserver) {
+      galleryImageObserver.disconnect();
+    }
+
+    galleryImageObserver = new IntersectionObserver(
+      (ioEntries) => {
+        const intersecting = ioEntries
+          .filter((ioEntry) => ioEntry.isIntersecting)
+          .sort((first, second) => {
+            const topDiff = first.boundingClientRect.top - second.boundingClientRect.top;
+            return Math.abs(topDiff) > 1
+              ? topDiff
+              : first.boundingClientRect.left - second.boundingClientRect.left;
+          });
+
+        intersecting.forEach((ioEntry) => {
+          const entry = entryByTile.get(ioEntry.target);
+          if (!entry) {
+            return;
+          }
+          galleryImageObserver?.unobserve(ioEntry.target);
+          assignEntry(entry, "eager", "auto");
+        });
+      },
+      { rootMargin: "800px 0px" },
+    );
+
+    deferredWave.forEach((entry) => {
+      if (!entry.image.getAttribute("src")) {
+        galleryImageObserver.observe(entry.tile);
+      }
+    });
   };
 
   if (highWave.length === 0) {
-    startMidWave();
+    startProgressiveObserver();
     return;
   }
 
+  let remainingHigh = highWave.length;
   const onHighSettled = () => {
     remainingHigh -= 1;
     if (remainingHigh <= 0) {
-      startMidWave();
+      startProgressiveObserver();
     }
   };
 
-  highWave.forEach((entry) => {
+  const onEarlyScroll = () => startProgressiveObserver();
+  window.addEventListener("scroll", onEarlyScroll, { passive: true, once: true });
+  galleryScrollUnlockCleanup = () => {
+    window.removeEventListener("scroll", onEarlyScroll);
+  };
+
+  highWave.forEach(({ entry }) => {
     entry.image.addEventListener("load", onHighSettled, { once: true });
     entry.image.addEventListener("error", onHighSettled, { once: true });
     assignEntry(entry, "eager", "high");
   });
 
-  scheduleDeferredTask(startMidWave, 220);
-  scheduleDeferredTask(startLowWave, 420);
+  scheduleDeferredTask(startProgressiveObserver, 180);
+}
+
+function mountMasonryGallery(gallery, photos, prioritizedIds = null, targetScrollY = null) {
+  if (photos.length < 5) {
+    gallery.classList.add("photo-gallery--compact-count");
+    gallery.style.setProperty("--category-columns", String(photos.length));
+  }
+
+  const entries = photos.map((photo, index) => {
+    const tile = createPhotoButton(photo, photos, true);
+    return {
+      tile,
+      image: tile.querySelector(".photo-tile__image"),
+      photo,
+      index,
+      colIndex: 0,
+      rowInCol: 0,
+      estimatedTop: 0,
+    };
+  });
+
+  layoutMasonryGallery(gallery, entries, true);
+  observeMasonryGallery(gallery, entries);
+
+  if (typeof targetScrollY === "number") {
+    window.scrollTo(0, targetScrollY);
+  }
+
+  startPrioritizedGalleryLoad(gallery, entries, prioritizedIds);
 }
 
 function createPhotoButton(photo, galleryPhotos, deferSrc = false) {
@@ -427,16 +619,36 @@ function createPhotoButton(photo, galleryPhotos, deferSrc = false) {
     ? `Ampliar fotografía: ${photo.alt}`
     : "Ampliar fotografía");
 
+  const media = createElement("span", "photo-tile__media");
   const image = createElement("img", "photo-tile__image");
   image.alt = "";
   image.loading = deferSrc ? "lazy" : "eager";
   image.decoding = "async";
+
+  if (hasPhotoDimensions(photo)) {
+    button.classList.add("has-known-aspect");
+    button.style.setProperty("--photo-aspect", `${photo.width} / ${photo.height}`);
+    image.width = photo.width;
+    image.height = photo.height;
+  }
+
   button.classList.add("is-image-loading");
-  image.addEventListener("load", () => button.classList.remove("is-image-loading"), { once: true });
+  image.addEventListener("load", () => {
+    if (!button.classList.contains("has-known-aspect") && image.naturalWidth > 0 && image.naturalHeight > 0) {
+      button.classList.add("has-known-aspect");
+      button.style.setProperty("--photo-aspect", `${image.naturalWidth} / ${image.naturalHeight}`);
+    }
+    button.classList.remove("is-image-loading");
+  }, { once: true });
   image.addEventListener("error", () => button.classList.remove("is-image-loading"), { once: true });
-  button.append(image);
+
+  media.append(image);
+  button.append(media);
   if (!deferSrc) {
     image.src = photoUrl(photo);
+    if (image.complete && image.naturalWidth > 0) {
+      button.classList.remove("is-image-loading");
+    }
   }
 
   if (photo.featured) {
@@ -546,6 +758,22 @@ function moveLightboxPhoto(direction) {
 
 function disconnectLayoutObservers() {
   clearDeferredImageTimers();
+  if (galleryLayoutFrame) {
+    cancelAnimationFrame(galleryLayoutFrame);
+    galleryLayoutFrame = 0;
+  }
+  if (galleryScrollUnlockCleanup) {
+    galleryScrollUnlockCleanup();
+    galleryScrollUnlockCleanup = null;
+  }
+  if (galleryResizeObserver) {
+    galleryResizeObserver.disconnect();
+    galleryResizeObserver = null;
+  }
+  if (galleryImageObserver) {
+    galleryImageObserver.disconnect();
+    galleryImageObserver = null;
+  }
   if (pinboardResizeObserver) {
     pinboardResizeObserver.disconnect();
     pinboardResizeObserver = null;
@@ -625,7 +853,7 @@ function renderTextWithInstagramMentions(container, text) {
   }
 }
 
-function renderProjectGallery(project) {
+function renderProjectGallery(project, targetScrollY = null) {
   disconnectLayoutObservers();
   const projectPhotos = getProjectPhotos(project.id);
   const heading = createElement("div", "photo-section-heading");
@@ -648,15 +876,9 @@ function renderProjectGallery(project) {
   heading.append(backButton, titleGroup);
 
   const gallery = createElement("div", "photo-gallery photo-gallery--project");
-  const loadEntries = [];
-  projectPhotos.forEach((photo, index) => {
-    const tile = createPhotoButton(photo, projectPhotos, true);
-    gallery.append(tile);
-    loadEntries.push({ image: tile.querySelector(".photo-tile__image"), photo, index });
-  });
   results.replaceChildren(heading, gallery);
   const previewIds = new Set(projectPreviewPhotos(project).map((photo) => photo.id));
-  startPrioritizedGalleryLoad(gallery, loadEntries, previewIds);
+  mountMasonryGallery(gallery, projectPhotos, previewIds, targetScrollY);
 }
 
 function projectPreviewPhotos(project) {
@@ -675,15 +897,13 @@ function animateProjectGallery(gallery, previewRects) {
   }
 
   const tiles = Array.from(gallery.querySelectorAll(".photo-tile"));
-  const cols = estimateGalleryColumnCount(gallery);
-  const itemsPerCol = Math.max(1, Math.ceil(tiles.length / cols));
 
   const measured = tiles.map((tile, index) => ({
     tile,
     index,
     rect: tile.getBoundingClientRect(),
-    rowInCol: index % itemsPerCol,
-    colIndex: Math.floor(index / itemsPerCol),
+    rowInCol: Number(tile.dataset.masonryRow) || 0,
+    colIndex: Number(tile.dataset.masonryCol) || 0,
   }));
 
   measured.forEach(({ tile, rect: targetRect, rowInCol, colIndex }) => {
@@ -1340,7 +1560,7 @@ function renderCategoryFilters() {
   categoryMenu.replaceChildren(...createButtons(true));
 }
 
-function renderCategoryGallery() {
+function renderCategoryGallery(targetScrollY = null) {
   disconnectLayoutObservers();
   const category = portfolio.categories.find((item) => item.id === activeCategoryId);
   const photos = activeCategoryId === null
@@ -1357,21 +1577,11 @@ function renderCategoryGallery() {
   const title = category ? category.label : "Todas las fotografías";
   const heading = createElement("h2", "photo-section-title photo-section-title--category", title);
   const gallery = createElement("div", "photo-gallery photo-gallery--category");
-  if (photos.length < 5) {
-    gallery.classList.add("photo-gallery--compact-count");
-    gallery.style.setProperty("--category-columns", String(photos.length));
-  }
-  const loadEntries = [];
-  photos.forEach((photo, index) => {
-    const tile = createPhotoButton(photo, photos, true);
-    gallery.append(tile);
-    loadEntries.push({ image: tile.querySelector(".photo-tile__image"), photo, index });
-  });
   results.replaceChildren(heading, gallery);
-  startPrioritizedGalleryLoad(gallery, loadEntries);
+  mountMasonryGallery(gallery, photos, null, targetScrollY);
 }
 
-function renderResults() {
+function renderResults(targetScrollY = null) {
   results.setAttribute("aria-busy", "false");
   const projectIsOpen = activeView === "projects" && activeProjectId !== null;
   portfolioIntro.hidden = projectIsOpen;
@@ -1383,13 +1593,13 @@ function renderResults() {
   if (activeView === "projects") {
     categoryFilters.hidden = true;
     if (activeProjectId) {
-      renderProjectGallery(projectsById.get(activeProjectId));
+      renderProjectGallery(projectsById.get(activeProjectId), targetScrollY);
     } else {
       renderProjectCards();
     }
   } else {
     categoryFilters.hidden = false;
-    renderCategoryGallery();
+    renderCategoryGallery(targetScrollY);
   }
   syncStickyControls();
 }

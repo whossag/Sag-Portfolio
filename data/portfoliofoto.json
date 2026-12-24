@@ -111,6 +111,13 @@
       "description": "Fotos casuales que no encajaban dentro de \"Lugares\"",
       "year": 2026,
       "coverPhotoId": "foto-dsc07575-opt-0f6d87ab"
+    },
+    {
+      "id": "project-dosamantes-9c4de6fe",
+      "title": "DOSAMANTES",
+      "description": "BTS de Salvatore, y shoot para @dosamantes___, con @ximeena_m, e @irenepyn como modelos.",
+      "year": 2026,
+      "coverPhotoId": "foto-dsc01900-opt-60993eb4"
     }
   ],
   "photos": [
@@ -123,7 +130,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 600,
+      "height": 900
     },
     {
       "id": "foto-img-9919-edit-opt-1d3699b4",
@@ -135,7 +144,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9932-enhanced-nr-opt-fd1f60da",
@@ -147,7 +158,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9942-opt-758f5895",
@@ -159,7 +172,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9965-opt-ad50780d",
@@ -171,7 +186,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-img-9967-opt-71daac01",
@@ -183,7 +200,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-img-9975-opt-39dec3ff",
@@ -195,7 +214,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-img-9976-opt-15adaa24",
@@ -206,7 +227,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9544-enhanced-nr-opt-9384d922",
@@ -218,7 +241,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9553-enhanced-nr-opt-7543b6f6",
@@ -230,7 +255,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9559-opt-471f1975",
@@ -242,7 +269,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9575-enhanced-nr-opt-9a34bb92",
@@ -254,7 +283,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1125
     },
     {
       "id": "foto-img-9576-opt-2b0166c9",
@@ -266,7 +297,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9579-edit-2-opt-0d3e70f0",
@@ -278,7 +311,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9585-edit-opt-04539ab6",
@@ -290,7 +325,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1513,
+      "height": 2000
     },
     {
       "id": "foto-img-9592-enhanced-nr-opt-17c12357",
@@ -302,7 +339,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1546,
+      "height": 2000
     },
     {
       "id": "foto-img-9596-enhanced-nr-2-opt-44d7a3ab",
@@ -314,7 +353,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9597-enhanced-nr-opt-2a53964c",
@@ -326,7 +367,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9601-enhanced-nr-opt-92de8def",
@@ -338,7 +381,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9614-opt-34645f27",
@@ -350,7 +395,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9620-enhanced-nr-edit-opt-e0f6b129",
@@ -364,7 +411,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9637-opt-a1f13d03",
@@ -376,7 +425,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-img-9644-enhanced-nr-opt-22797d86",
@@ -388,7 +439,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9645-opt-d3541a69",
@@ -400,7 +453,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9649-edit-edit-opt-7dc7a121",
@@ -412,7 +467,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9658-opt-960b61b0",
@@ -424,7 +481,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9662-enhanced-nr-edit-opt-b8b1c06d",
@@ -436,7 +495,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9678-enhanced-nr-opt-353d0174",
@@ -448,7 +509,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9724-enhanced-nr-opt-37ecfb5a",
@@ -460,7 +523,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9728-enhanced-nr-opt-4cd4c692",
@@ -472,7 +537,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9733-enhanced-nr-opt-44b620b9",
@@ -484,7 +551,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9737-opt-147cde2d",
@@ -496,7 +565,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9767-opt-3488f23d",
@@ -508,7 +579,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9770-enhanced-nr-edit-opt-41601048",
@@ -520,7 +593,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9774-enhanced-nr-opt-1ce68c5d",
@@ -532,7 +607,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9780-enhanced-nr-edit-opt-7099981c",
@@ -544,7 +621,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9786-enhanced-nr-opt-a067dfa6",
@@ -557,7 +636,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9795-opt-d2cbd654",
@@ -569,7 +650,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9801-opt-1d7f6155",
@@ -581,7 +664,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9838-enhanced-nr-opt-59771e2d",
@@ -593,7 +678,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9839-enhanced-nr-edit-opt-3eab5b57",
@@ -606,7 +693,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9860-enhanced-nr-edit-opt-7ebaf1b5",
@@ -618,7 +707,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-img-9861-opt-906b90c6",
@@ -630,7 +721,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9861-edit-opt-2cee9431",
@@ -642,7 +735,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1125
     },
     {
       "id": "foto-img-9865-opt-d2190a36",
@@ -654,7 +749,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9874-opt-bf176950",
@@ -666,7 +763,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9881-opt-a86d8c3a",
@@ -679,7 +778,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9885-opt-1-7c6016e4",
@@ -691,7 +792,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9899-enhanced-nr-opt-2ad844eb",
@@ -703,7 +806,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9904-opt-ef1e3cbf",
@@ -715,7 +820,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9875-opt-304370b7",
@@ -727,7 +834,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9877-opt-3c9ef5b5",
@@ -739,7 +848,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9878-opt-9eea354f",
@@ -751,7 +862,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-img-9862-opt-b96fc960",
@@ -763,7 +876,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9863-opt-e9b64b7e",
@@ -775,7 +890,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-img-9867-opt-32bf4fce",
@@ -787,7 +904,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9870-opt-0d2b80db",
@@ -799,7 +918,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-img-9887-edit-opt-1732162b",
@@ -812,7 +933,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9896-opt-32e93a7e",
@@ -825,7 +948,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9896-2-opt-9d0cb323",
@@ -838,7 +963,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9897-opt-72d0a559",
@@ -851,7 +978,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9900-opt-cd7c665e",
@@ -864,7 +993,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9885-opt-5bddd861",
@@ -877,7 +1008,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9577-opt-673ec966",
@@ -888,7 +1021,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9600-opt-4c839507",
@@ -899,7 +1034,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9631-opt-a7ef94ae",
@@ -910,7 +1047,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9634-opt-317dafed",
@@ -922,7 +1061,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9647-opt-89086e0b",
@@ -933,7 +1074,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9648-opt-30247a7f",
@@ -944,7 +1087,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9664-opt-3cd4d53b",
@@ -955,7 +1100,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9666-opt-a743c6ec",
@@ -966,7 +1113,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-img-9679-opt-ac978f02",
@@ -977,7 +1126,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9759-opt-a3244671",
@@ -988,7 +1139,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-9543-opt-2bb0fdef",
@@ -999,7 +1152,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-img-9556-opt-d1ce98e4",
@@ -1010,7 +1165,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07289-opt-62f0795d",
@@ -1021,7 +1178,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07292-opt-50552c25",
@@ -1032,7 +1191,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07298-edit-opt-c4ecd142",
@@ -1044,7 +1205,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07310-opt-1b4b166a",
@@ -1056,7 +1219,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07318-opt-6df08440",
@@ -1068,7 +1233,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1545,
+      "height": 2000
     },
     {
       "id": "foto-dsc07331-opt-840d10c0",
@@ -1081,7 +1248,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07359-opt-944b9670",
@@ -1092,7 +1261,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07370-edit-opt-c0f02e41",
@@ -1104,7 +1275,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07373-opt-a3e3dbbf",
@@ -1116,7 +1289,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07384-opt-ef6b3992",
@@ -1128,7 +1303,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07388-opt-d7a7a422",
@@ -1140,7 +1317,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07398-opt-94b72184",
@@ -1153,7 +1332,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07417-opt-857d2dd0",
@@ -1165,7 +1346,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07418-opt-eb8ab39d",
@@ -1177,7 +1360,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07437-opt-fdc5456b",
@@ -1188,7 +1373,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07445-opt-6ae706e5",
@@ -1200,7 +1387,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07449-opt-84d24dbc",
@@ -1212,7 +1401,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07455-opt-779b3629",
@@ -1225,7 +1416,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07466-opt-f34162f5",
@@ -1236,7 +1429,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07467-opt-f30f3721",
@@ -1248,7 +1443,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07500-opt-c1ca8556",
@@ -1261,7 +1458,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07506-opt-47e34229",
@@ -1275,7 +1474,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07512-opt-6ffdf3ab",
@@ -1288,7 +1489,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07519-opt-5bb906bd",
@@ -1302,7 +1505,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07526-opt-219ce3fd",
@@ -1315,7 +1520,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-dsc07533-opt-a92aff12",
@@ -1326,7 +1533,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07536-opt-a1c7b0ad",
@@ -1338,7 +1547,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07537-opt-f2f5b7b0",
@@ -1351,7 +1562,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07554-opt-4a30a7d1",
@@ -1363,7 +1576,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07558-opt-e8d0c7af",
@@ -1376,7 +1591,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07561-opt-866feeab",
@@ -1387,7 +1604,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07213-opt-d3faf13c",
@@ -1398,7 +1617,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07236-opt-5aabfdcc",
@@ -1409,7 +1630,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07251-opt-6b3b5c9c",
@@ -1422,7 +1645,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07255-opt-ba24e9e7",
@@ -1435,7 +1660,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07260-opt-a4c961e5",
@@ -1448,7 +1675,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07263-opt-2ab32fc6",
@@ -1460,7 +1689,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07268-opt-7c7a1a3b",
@@ -1473,7 +1704,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1545,
+      "height": 2000
     },
     {
       "id": "foto-dsc07278-opt-a5e6c50e",
@@ -1487,7 +1720,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-img-6100-edit-opt-904c6620",
@@ -1498,7 +1733,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1125
     },
     {
       "id": "foto-dsc07570-opt-d849431f",
@@ -1509,7 +1746,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07575-opt-0f6d87ab",
@@ -1520,7 +1759,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07576-opt-ef127c54",
@@ -1532,7 +1773,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07579-opt-f2a2a4fe",
@@ -1543,7 +1786,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07583-opt-1efb1769",
@@ -1556,7 +1801,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07586-opt-087a10ef",
@@ -1568,7 +1815,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07603-opt-54dd6389",
@@ -1579,7 +1828,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07605-opt-541d769c",
@@ -1590,7 +1841,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07607-opt-71e7fe6c",
@@ -1601,7 +1854,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": true
+      "featured": true,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07612-opt-9461dbbc",
@@ -1612,7 +1867,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07613-opt-652ee50c",
@@ -1623,7 +1880,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07616-opt-c99849b1",
@@ -1634,7 +1893,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07620-opt-92bf171a",
@@ -1645,7 +1906,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07621-opt-7b7482ea",
@@ -1656,7 +1919,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07639-opt-ac73afb2",
@@ -1667,7 +1932,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07665-opt-bacdb9f8",
@@ -1678,7 +1945,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07670-opt-5374ba69",
@@ -1689,7 +1958,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc07788-opt-7cba50c5",
@@ -1700,7 +1971,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07792-opt-0f981915",
@@ -1711,7 +1984,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-dsc07795-opt-7392e734",
@@ -1722,7 +1997,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07796-opt-e534c840",
@@ -1733,7 +2010,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07797-opt-9f82c7ed",
@@ -1744,7 +2023,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07802-opt-6cbdf527",
@@ -1755,7 +2036,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07850-opt-c2fa1aed",
@@ -1768,7 +2051,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07852-opt-8628b8f3",
@@ -1779,7 +2064,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1125,
+      "height": 2000
     },
     {
       "id": "foto-dsc07853-opt-6b509ac5",
@@ -1792,7 +2079,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc07856-opt-9943443b",
@@ -1803,7 +2092,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1600
     },
     {
       "id": "foto-dsc07568-opt-a3139fa2",
@@ -1814,7 +2105,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc09779-opt-5707ddbe",
@@ -1825,7 +2118,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09780-opt-8c85872f",
@@ -1836,7 +2131,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09786-opt-8639d435",
@@ -1847,7 +2144,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09789-opt-cc16fcff",
@@ -1858,7 +2157,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09792-opt-7e453f3a",
@@ -1869,7 +2170,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09795-opt-2f7a13ed",
@@ -1880,7 +2183,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": true
+      "featured": true,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09800-opt-bc4629f7",
@@ -1891,7 +2196,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09801-opt-81aa3272",
@@ -1902,7 +2209,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09802-opt-0313a210",
@@ -1913,7 +2222,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09804-opt-f0e42785",
@@ -1924,7 +2235,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09812-opt-3a7f6bcc",
@@ -1935,7 +2248,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09813-opt-a5cf6e86",
@@ -1946,7 +2261,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09814-opt-6eebbdf8",
@@ -1957,7 +2274,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09815-opt-d5b6be41",
@@ -1968,7 +2287,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09816-opt-0b14460b",
@@ -1979,7 +2300,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09817-opt-872f9c41",
@@ -1990,7 +2313,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09818-opt-16b084c3",
@@ -2001,7 +2326,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09820-opt-3396be5e",
@@ -2012,7 +2339,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09825-opt-00b73798",
@@ -2023,7 +2352,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09831-opt-8997dbda",
@@ -2034,7 +2365,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09833-opt-f91a1b0e",
@@ -2045,7 +2378,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09836-opt-f905b783",
@@ -2056,7 +2391,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09839-opt-fd2860a0",
@@ -2067,7 +2404,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09841-opt-19bc722a",
@@ -2078,7 +2417,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09845-opt-6d9105b9",
@@ -2089,7 +2430,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09846-opt-6a96a140",
@@ -2100,7 +2443,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09968-opt-f8f22254",
@@ -2113,7 +2458,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09976-opt-5a15329d",
@@ -2126,7 +2473,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc09987-opt-4a3dc95d",
@@ -2139,7 +2488,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09994-opt-97371053",
@@ -2152,7 +2503,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1125
     },
     {
       "id": "foto-dsc09997-opt-019d8fc6",
@@ -2165,7 +2518,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1334,
+      "height": 2000
     },
     {
       "id": "foto-dsc00017-opt-10120cc8",
@@ -2177,7 +2532,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1125
     },
     {
       "id": "foto-dsc00025-opt-a54c58d6",
@@ -2188,7 +2545,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc00026-opt-bc8002a1",
@@ -2199,7 +2558,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc00027-opt-6cf1fa12",
@@ -2210,7 +2571,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc00028-opt-9f9c3ec3",
@@ -2222,7 +2585,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc00037-opt-a8024bec",
@@ -2234,7 +2599,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": true
+      "featured": true,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc00038-opt-dfe69298",
@@ -2245,7 +2612,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc00038-2-opt-4187d4ac",
@@ -2257,7 +2626,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc00039-opt-cefea208",
@@ -2268,7 +2639,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc00041-opt-31c97c1c",
@@ -2279,7 +2652,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc00045-opt-4ca43424",
@@ -2290,7 +2665,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09778-opt-c273d703",
@@ -2301,7 +2678,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09847-opt-9655b018",
@@ -2313,7 +2692,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09848-opt-5167de88",
@@ -2324,7 +2705,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09849-opt-55179cf6",
@@ -2335,7 +2718,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09851-opt-8d0c0137",
@@ -2346,7 +2731,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09854-opt-aa9b1e6d",
@@ -2357,7 +2744,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc09856-opt-e56d90a3",
@@ -2368,7 +2757,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09857-opt-0171cd8b",
@@ -2381,7 +2772,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09860-opt-8f92a7ce",
@@ -2392,7 +2785,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09865-opt-ae178688",
@@ -2403,7 +2798,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09867-opt-769801a0",
@@ -2414,7 +2811,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09868-opt-da1efeaf",
@@ -2426,7 +2825,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09870-opt-fc386fa8",
@@ -2438,7 +2839,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09876-opt-3e3653b3",
@@ -2449,7 +2852,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09877-opt-59fde5ac",
@@ -2461,7 +2866,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09890-opt-c3314e95",
@@ -2473,7 +2880,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09892-opt-ead70f5b",
@@ -2485,7 +2894,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09897-opt-767f1fbc",
@@ -2497,7 +2908,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09899-opt-94ee974f",
@@ -2509,7 +2922,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc09907-opt-7e91dc8b",
@@ -2522,7 +2937,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": true
+      "featured": true,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09911-opt-4ddeef21",
@@ -2534,7 +2951,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc09912-opt-a51cb2c7",
@@ -2546,7 +2965,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09915-opt-7606b3ba",
@@ -2557,7 +2978,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09917-opt-839e9bf5",
@@ -2570,7 +2993,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09917-edit-2-opt-9bf6d4f2",
@@ -2583,7 +3008,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09919-opt-72b25238",
@@ -2594,7 +3021,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09922-opt-52289193",
@@ -2605,7 +3034,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc09927-opt-7a14ddf7",
@@ -2616,7 +3047,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc09928-opt-b8e8c4d6",
@@ -2627,7 +3060,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09934-opt-862f023c",
@@ -2638,7 +3073,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09937-opt-d7679935",
@@ -2649,7 +3086,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc09938-opt-8784cd98",
@@ -2662,7 +3101,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1125
     },
     {
       "id": "foto-dsc09941-opt-c8cc9e63",
@@ -2674,7 +3115,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc09953-opt-8bf88b17",
@@ -2686,7 +3129,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc09885-opt-05351a87",
@@ -2698,7 +3143,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc09889-opt-d8a51d76",
@@ -2711,7 +3158,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02978-opt-8509917c",
@@ -2722,7 +3171,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02979-opt-542cfa96",
@@ -2734,7 +3185,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02990-opt-de268ede",
@@ -2746,7 +3199,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc03015-edit-opt-4c91d513",
@@ -2758,7 +3213,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc03030-edit-opt-8e66694b",
@@ -2770,7 +3227,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc03036-edit-opt-fb605bd6",
@@ -2781,7 +3240,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc03040-opt-d88cd880",
@@ -2792,7 +3253,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc03080-opt-24ccede0",
@@ -2804,7 +3267,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc03099-opt-a28ef13b",
@@ -2815,7 +3280,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc03101-opt-f04abb51",
@@ -2826,7 +3293,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc03109-edit-opt-9cff5425",
@@ -2838,7 +3307,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc03116-edit-opt-de48877b",
@@ -2850,7 +3321,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc03147-edit-opt-91c46e8e",
@@ -2861,7 +3334,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc03167-edit-opt-48b678c3",
@@ -2872,7 +3347,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02269-edit-opt-d5efbdd3",
@@ -2883,7 +3360,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02281-edit-opt-9e12687f",
@@ -2894,7 +3373,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02288-edit-opt-5595b644",
@@ -2905,7 +3386,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02290-edit-opt-f1b1aed4",
@@ -2916,7 +3399,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02301-opt-aae8fb04",
@@ -2928,7 +3413,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02319-edit-opt-e8732b69",
@@ -2940,7 +3427,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02322-opt-c42b8999",
@@ -2953,7 +3442,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02327-edit-opt-55cf163a",
@@ -2966,7 +3457,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02332-opt-00875f21",
@@ -2979,7 +3472,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02334-opt-7ce8cd91",
@@ -2991,7 +3486,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02349-opt-3803fd41",
@@ -3003,7 +3500,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-dsc02357-opt-b45fee94",
@@ -3014,7 +3513,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02382-opt-1e7e4264",
@@ -3025,7 +3526,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02388-edit-opt-e4f39f8c",
@@ -3036,7 +3539,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02393-opt-4efe5e95",
@@ -3048,7 +3553,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02396-edit-opt-cbb5f446",
@@ -3059,7 +3566,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02409-edit-opt-f721a6b3",
@@ -3070,7 +3579,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02416-edit-opt-f9fde2be",
@@ -3082,7 +3593,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02419-edit-opt-2eb7999a",
@@ -3093,7 +3606,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02423-opt-a0f5cbe1",
@@ -3105,7 +3620,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02424-opt-e682c587",
@@ -3116,7 +3633,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02432-opt-df575177",
@@ -3128,7 +3647,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02438-edit-opt-312bc450",
@@ -3139,7 +3660,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02440-opt-67cb9886",
@@ -3151,7 +3674,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02453-edit-opt-9b943d8c",
@@ -3162,7 +3687,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02472-edit-opt-7012451a",
@@ -3173,7 +3700,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02805-edit-opt-cec515d0",
@@ -3184,7 +3713,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02808-opt-3cd87dd7",
@@ -3196,7 +3727,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02838-edit-opt-5af32bda",
@@ -3208,7 +3741,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02844-opt-a8b5e7c3",
@@ -3222,7 +3757,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02848-edit-opt-d55ae4ad",
@@ -3234,7 +3771,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02855-edit-opt-3cf09733",
@@ -3246,7 +3785,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02867-opt-5e753875",
@@ -3259,7 +3800,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02871-opt-4b50927e",
@@ -3272,7 +3815,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02874-opt-4961d1fe",
@@ -3284,7 +3829,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02888-edit-opt-b3e55d30",
@@ -3295,7 +3842,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02892-opt-3fc3b525",
@@ -3306,7 +3855,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02905-opt-75030d10",
@@ -3318,7 +3869,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02907-edit-opt-a082c218",
@@ -3329,7 +3882,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02926-edit-opt-927b1100",
@@ -3340,7 +3895,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02929-edit-opt-befcfc16",
@@ -3351,7 +3908,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02951-edit-opt-e95b79a9",
@@ -3364,7 +3923,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02963-edit-opt-b8f0e546",
@@ -3375,7 +3936,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02966-edit-opt-c0a0e5c5",
@@ -3386,7 +3949,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02971-opt-568e8542",
@@ -3397,7 +3962,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02973-edit-opt-25f5b036",
@@ -3408,7 +3975,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02975-opt-b90b16ec",
@@ -3419,7 +3988,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02475-opt-16ed6d9d",
@@ -3430,7 +4001,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02477-opt-23e888d1",
@@ -3443,7 +4016,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02502-opt-6929dd0d",
@@ -3455,7 +4030,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02505-opt-248ee0fb",
@@ -3466,7 +4043,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02513-opt-1c39c6b3",
@@ -3479,7 +4058,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02519-opt-75ad74f5",
@@ -3490,7 +4071,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02538-edit-opt-35b89d66",
@@ -3502,7 +4085,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02547-opt-d3fc8002",
@@ -3513,7 +4098,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02551-opt-3bc3359b",
@@ -3524,7 +4111,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02562-edit-opt-1ef92928",
@@ -3535,7 +4124,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02565-edit-opt-ed5448d6",
@@ -3546,7 +4137,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02612-edit-opt-d89912ad",
@@ -3558,7 +4151,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02617-edit-opt-1220126c",
@@ -3571,7 +4166,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02626-edit-opt-a263d45f",
@@ -3583,7 +4180,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02628-edit-opt-a135890e",
@@ -3596,7 +4195,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02656-edit-opt-ae8db44f",
@@ -3608,7 +4209,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-dsc02656-edit-edit-opt-f01aebc5",
@@ -3621,7 +4224,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-dsc02662-opt-f6d114a0",
@@ -3632,7 +4237,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02668-opt-0fff4b1d",
@@ -3643,7 +4250,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02668-edit-opt-45ef52d1",
@@ -3655,7 +4264,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02714-edit-opt-d32434a1",
@@ -3666,7 +4277,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02717-opt-6e04267d",
@@ -3677,7 +4290,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02722-opt-7bfb7009",
@@ -3688,7 +4303,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02729-opt-2ff71876",
@@ -3699,7 +4316,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 2000,
+      "height": 1333
     },
     {
       "id": "foto-dsc02738-opt-6b5d87ea",
@@ -3711,7 +4330,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02756-opt-06d94d23",
@@ -3723,7 +4344,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02766-opt-bd8f8b9d",
@@ -3735,7 +4358,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02776-opt-998735fa",
@@ -3746,7 +4371,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02789-edit-opt-51d6b0d4",
@@ -3759,7 +4386,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1333,
+      "height": 2000
     },
     {
       "id": "foto-dsc02792-edit-opt-7741bdc6",
@@ -3770,7 +4399,9 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
     },
     {
       "id": "foto-dsc02698-edit-opt-89869c93",
@@ -3782,7 +4413,822 @@
       ],
       "description": "",
       "alt": "",
-      "featured": false
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc02038-opt-4e6dd107",
+      "src": "../Media/Portfolio/Foto/foto-dsc02038-opt-4e6dd107.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc02060-opt-abdd6602",
+      "src": "../Media/Portfolio/Foto/foto-dsc02060-opt-abdd6602.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "id": "foto-dsc02063-opt-986c4a04",
+      "src": "../Media/Portfolio/Foto/foto-dsc02063-opt-986c4a04.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc02063-2-opt-8b905596",
+      "src": "../Media/Portfolio/Foto/foto-dsc02063-2-opt-8b905596.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc02091-opt-41d58790",
+      "src": "../Media/Portfolio/Foto/foto-dsc02091-opt-41d58790.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "conceptual",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "id": "foto-dv2-1674b577",
+      "src": "../Media/Portfolio/Foto/foto-dv2-1674b577.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01655-opt-7c034f5c",
+      "src": "../Media/Portfolio/Foto/foto-dsc01655-opt-7c034f5c.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01656-opt-cd0d2a3f",
+      "src": "../Media/Portfolio/Foto/foto-dsc01656-opt-cd0d2a3f.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01662-opt-7aa94bda",
+      "src": "../Media/Portfolio/Foto/foto-dsc01662-opt-7aa94bda.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "retrato",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01670-opt-2713425f",
+      "src": "../Media/Portfolio/Foto/foto-dsc01670-opt-2713425f.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01673-opt-74d6b6b3",
+      "src": "../Media/Portfolio/Foto/foto-dsc01673-opt-74d6b6b3.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "moda",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01679-opt-65d432da",
+      "src": "../Media/Portfolio/Foto/foto-dsc01679-opt-65d432da.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01682-opt-4fccb921",
+      "src": "../Media/Portfolio/Foto/foto-dsc01682-opt-4fccb921.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01703-opt-76260721",
+      "src": "../Media/Portfolio/Foto/foto-dsc01703-opt-76260721.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01728-opt-c5ea7bbe",
+      "src": "../Media/Portfolio/Foto/foto-dsc01728-opt-c5ea7bbe.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "moda"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01739-opt-7328f101",
+      "src": "../Media/Portfolio/Foto/foto-dsc01739-opt-7328f101.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato",
+        "conceptual",
+        "beauty-makeup"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01744-opt-ec7a1097",
+      "src": "../Media/Portfolio/Foto/foto-dsc01744-opt-ec7a1097.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01754-opt-ed418c71",
+      "src": "../Media/Portfolio/Foto/foto-dsc01754-opt-ed418c71.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "id": "foto-dsc01760-opt-834e400d",
+      "src": "../Media/Portfolio/Foto/foto-dsc01760-opt-834e400d.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01768-opt-4809d5b8",
+      "src": "../Media/Portfolio/Foto/foto-dsc01768-opt-4809d5b8.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "id": "foto-dsc01776-opt-42d0b013",
+      "src": "../Media/Portfolio/Foto/foto-dsc01776-opt-42d0b013.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01816-opt-abbf7c0c",
+      "src": "../Media/Portfolio/Foto/foto-dsc01816-opt-abbf7c0c.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01822-opt-4914bdbb",
+      "src": "../Media/Portfolio/Foto/foto-dsc01822-opt-4914bdbb.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01827-opt-2ac5b177",
+      "src": "../Media/Portfolio/Foto/foto-dsc01827-opt-2ac5b177.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01833-opt-1fe492ad",
+      "src": "../Media/Portfolio/Foto/foto-dsc01833-opt-1fe492ad.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01858-opt-4ad22e19",
+      "src": "../Media/Portfolio/Foto/foto-dsc01858-opt-4ad22e19.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01889-opt-f7caf8ed",
+      "src": "../Media/Portfolio/Foto/foto-dsc01889-opt-f7caf8ed.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01893-opt-a7026674",
+      "src": "../Media/Portfolio/Foto/foto-dsc01893-opt-a7026674.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato",
+        "beauty-makeup"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01897-opt-4f51f627",
+      "src": "../Media/Portfolio/Foto/foto-dsc01897-opt-4f51f627.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01900-opt-60993eb4",
+      "src": "../Media/Portfolio/Foto/foto-dsc01900-opt-60993eb4.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01906-opt-b065bdc3",
+      "src": "../Media/Portfolio/Foto/foto-dsc01906-opt-b065bdc3.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01926-opt-8a4bfc85",
+      "src": "../Media/Portfolio/Foto/foto-dsc01926-opt-8a4bfc85.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01932-opt-27dfe932",
+      "src": "../Media/Portfolio/Foto/foto-dsc01932-opt-27dfe932.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01939-opt-5053ec42",
+      "src": "../Media/Portfolio/Foto/foto-dsc01939-opt-5053ec42.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01971-opt-081b55a9",
+      "src": "../Media/Portfolio/Foto/foto-dsc01971-opt-081b55a9.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01975-opt-1d3e892a",
+      "src": "../Media/Portfolio/Foto/foto-dsc01975-opt-1d3e892a.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc01986-opt-5f628bc6",
+      "src": "../Media/Portfolio/Foto/foto-dsc01986-opt-5f628bc6.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato",
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc02014-opt-02184e43",
+      "src": "../Media/Portfolio/Foto/foto-dsc02014-opt-02184e43.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc02033-opt-91055a5a",
+      "src": "../Media/Portfolio/Foto/foto-dsc02033-opt-91055a5a.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato",
+        "conceptual",
+        "beauty-makeup"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc02035-opt-d8d86fa3",
+      "src": "../Media/Portfolio/Foto/foto-dsc02035-opt-d8d86fa3.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "editorial",
+        "retrato",
+        "conceptual",
+        "beauty-makeup"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dv4-926082e8",
+      "src": "../Media/Portfolio/Foto/foto-dv4-926082e8.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": true,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dv5-b407a430",
+      "src": "../Media/Portfolio/Foto/foto-dv5-b407a430.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dv6-8deead67",
+      "src": "../Media/Portfolio/Foto/foto-dv6-8deead67.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": true,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dv7-ecccb6f2",
+      "src": "../Media/Portfolio/Foto/foto-dv7-ecccb6f2.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dv8-dd448fbc",
+      "src": "../Media/Portfolio/Foto/foto-dv8-dd448fbc.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dv9-8423665a",
+      "src": "../Media/Portfolio/Foto/foto-dv9-8423665a.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": true,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dv10-fa754835",
+      "src": "../Media/Portfolio/Foto/foto-dv10-fa754835.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual",
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1125,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc07679-opt-1b5cd769",
+      "src": "../Media/Portfolio/Foto/foto-dsc07679-opt-1b5cd769.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "retrato",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc07681-opt-eda3d0c1",
+      "src": "../Media/Portfolio/Foto/foto-dsc07681-opt-eda3d0c1.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "retrato",
+        "editorial"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc07691-opt-69765eaf",
+      "src": "../Media/Portfolio/Foto/foto-dsc07691-opt-69765eaf.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc07693-opt-3afe5fb4",
+      "src": "../Media/Portfolio/Foto/foto-dsc07693-opt-3afe5fb4.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc07699-opt-5f8ff594",
+      "src": "../Media/Portfolio/Foto/foto-dsc07699-opt-5f8ff594.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "id": "foto-dsc07701-opt-cc905f29",
+      "src": "../Media/Portfolio/Foto/foto-dsc07701-opt-cc905f29.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc07707-opt-96aca484",
+      "src": "../Media/Portfolio/Foto/foto-dsc07707-opt-96aca484.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "retrato"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc07708-opt-4a50f097",
+      "src": "../Media/Portfolio/Foto/foto-dsc07708-opt-4a50f097.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1600,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc07714-edit-opt-68d9b46b",
+      "src": "../Media/Portfolio/Foto/foto-dsc07714-edit-opt-68d9b46b.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 2000,
+      "height": 1600
+    },
+    {
+      "id": "foto-dv3-22e85708",
+      "src": "../Media/Portfolio/Foto/foto-dv3-22e85708.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "conceptual"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": true,
+      "width": 1333,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc07720-opt-f3fe7eb6",
+      "src": "../Media/Portfolio/Foto/foto-dsc07720-opt-f3fe7eb6.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1125,
+      "height": 2000
+    },
+    {
+      "id": "foto-dsc07721-opt-b0272b30",
+      "src": "../Media/Portfolio/Foto/foto-dsc07721-opt-b0272b30.webp",
+      "projectId": "project-dosamantes-9c4de6fe",
+      "categoryIds": [
+        "behind-the-scenes"
+      ],
+      "description": "",
+      "alt": "",
+      "featured": false,
+      "width": 1125,
+      "height": 2000
     }
   ]
 }
